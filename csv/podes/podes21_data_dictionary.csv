@@ -1,0 +1,858 @@
+module,var_name,label,type,values,source
+1:KETERANGAN TEMPAT,r101,Kode Provinsi,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r101n,Nama Provinsi,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r102,Kode Kabupaten,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r102n,Nama Kabupaten,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r103,Kode Kecamatan,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r103n,Nama Kecamatan,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r104,Kode Desa,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r104n,Nama Desa,string,-,layout_label+dta
+1:KETERANGAN TEMPAT,r105,Status Daerah Saat Pencacahan,categorical,1:Perkotaan;2:Perdesaan,questionnaire+dta
+1:KETERANGAN TEMPAT,r106b,Kode desa Permendagri,numeric,numeric,layout_label+dta
+1:KETERANGAN TEMPAT,r107a,Ada wilayah desa dengan batas yang jelas,categorical,1:Ya;2:Tidak,questionnaire+dta
+1:KETERANGAN TEMPAT,r107b,Ada penduduk yang menetap di wilayah desa,categorical,3:Ya;4:Tidak,questionnaire+dta
+1:KETERANGAN TEMPAT,r107c,Ada pemerintah desa,categorical,5:Ya;6:Tidak,questionnaire+dta
+1:KETERANGAN TEMPAT,r108c,Alamat email kantor kepala desa,string,-,layout_label+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r301,Status pemerintahan,categorical,1:Desa;2:Kelurahan;3:UPT/SPT;4:Nagari,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r302,Ada peta desa kelurahan yang ditetapkan dalam Peraturan Bupati Walikota,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r303a,Keberadaan Satuan Lingkungan Setempat (SLS) di bawah desa kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r303b,Banyaknya jenjang SLS di bawah desa kelurahan,numeric,numeric,layout_label+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r303c,Banyaknya SLS terkecil di desa kelurahan,string,-,layout_label+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r305a,Topografi wilayah desa kelurahan,categorical,1:Puncak/Tebing;2:Lereng;3:Dataran;4:Lembah,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r305b,Keberadaan permukiman penduduk di lereng puncak,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r306a,Keberadaan kantor kepala desa lurah,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r306b,Status kantor kepala desa lurah,categorical,1:Aset desa/kelurahan;2:Bukan aset desa/kelurahan,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r306c,Kondisi kantor kepala desa lurah,categorical,1:Layak;2:Tidak layak,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r306d,Lokasi kantor kepala desa lurah,categorical,1:Di dalam wilayah desa/kelurahan;2:Di luar wilayah desa/kelurahan,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r307a,Kegiatan pemerintah desa kelurahan utamanya dilaksanakan di,categorical,1:Kantor kepala desa/lurah;2:Bukan kantor kepala desa/lurah,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r307b1_lat,Koordinat garis lintang (latitude),numeric,numeric,layout_label+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r307b1_la0,Garis lintang,categorical,1:Lintang Utara (LU);2:Lintang Selatan (LS),questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r307b1_lon,Koordinat garis bujur (longitude),numeric,numeric,layout_label+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r307b2,Ketinggian (Altitude) letak kantor kepala desa lurah dari permukaan air laut (dpal) (meter),numeric,numeric,layout_label+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308a,Ada wilayah desa kelurahan yang berbatasan langsung dengan laut,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308b1a,Pemanfaatan laut untuk: Perikanan tangkap (mencakup seluruh biota laut),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308b1b,Pemanfaatan laut untuk: Perikanan budidaya (mencakup seluruh biota laut),categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308b1c,Pemanfaatan laut untuk: Tambak garam,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308b1d,Pemanfaatan laut untuk: Wisata bahari,categorical,7:Ada;8:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308b1e,Pemanfaatan laut untuk: Transportasi umum,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308b2,"Keberadaan tanaman mangrove (misalnya: bakau, api-api, pedada, tanjang, dll.) di wilayah desa kelurahan",categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r308b3,Kondisi mangrove,categorical,1:Baik;2:Sebagian rusak;3:Rusak,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r309a,Lokasi wilayah desa kelurahan terhadap hutan,categorical,1:Di dalam kawasan hutan;2:Di tepi/sekitar kawasan hutan;3:Di luar kawasan hutan,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r309b,Fungsi kawasan hutan hutan,categorical,1:Konservasi;2:Lindung;4:Produksi;[multi-select: value is the sum of the codes chosen],questionnaire_vision+dta_bitmask
+3:KETERANGAN UMUM DESA/KELURAHAN,r309c,Ketergantungan penduduk terhadap kawasan hutan hutan,categorical,1:Tinggi;2:Sedang;3:Rendah;4:Tidak tergantung,questionnaire_vision+dta
+3:KETERANGAN UMUM DESA/KELURAHAN,r309d,Program Perhutanan Sosial tahun 2020,categorical,1:Ada;2:Tidak,questionnaire_vision+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r402a,Keberadaan warga desa kelurahan yang sedang bekerja sebagai PMI(Pekerja Migran) TKI di luar negeri,categorical,1:Ada;2:Tidak ada;3:Tidak tahu,questionnaire+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r402b1,Jumlah TKI laki-laki,string,-,layout_label+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r402b2,Jumlah TKI perempuan,string,-,layout_label+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r402c,Keberadaan agen pengerahan PMI TKI ke luar negeri di desa kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r402d,Keberadaan warga negara asing (WNA) di desa kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403a,Sumber penghasilan utama sebagian besar penduduk desa kelurahan berasal dari lapangan usaha,categorical,"1:Pertanian, Kehutanan, dan Perikanan;2:Pertambangan dan penggalian;3:Industri pengolahan (pabrik, kerajinan, dll.);4:Pengadaan Listrik, Gas;5:Pengadaan Air, Pengelolaan Sampah, Limbah dan Daur Ulang;6:Konstruksi;7:Perdagangan Besar dan Eceran, Reparasi Mobil dan Sepeda Motor;8:Transportasi dan Pergudangan;9:Penyediaan Akomodasi dan Makan Minum;10:Informasi dan Komunikasi;11:Jasa Keuangan dan Asuransi;12:Real Estat;13:Jasa Perusahaan;14:Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib;15:Jasa Pendidikan;16:Jasa Kesehatan dan Kegiatan Sosial;17:Jasa Lainnya",questionnaire+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403b,Jenis komoditi/sub sektor utama sebagian besar penduduk desa/kelurahan,categorical,"1:Padi;2:Palawija (jagung, kacang-kacangan, ubi-ubian, dll.);3:Hortikultura (buah-buahan, sayur-sayuran, tanaman hias, tanaman obat-obatan, dll);4:Karet;5:Kelapa sawit;6:Kopi;7:Kakao;8:Kelapa;9:Lada;10:Cengkeh;11:Tembakau;12:Tebu;13:Peternakan (sapi, domba, ayam, susu, telur, dll);14:Perikanan tangkap (termasuk biota lainnya);15:Perikanan budidaya (termasuk biota lainnya);16:Budidaya tanaman kehutanan (jati, mahoni, sengon, bambu, dll);17:Pemungutan hasil hutan (madu, gaharu, buah-buahan, kayu bakar, dll);18:Penangkapan satwa liar (babi, ayam hutan, kijang, dll);19:Penangkaran satwa/tumbuhan liar (arwana, buaya, anggrek, dll);20:Jasa pertanian (pembenihan, sewa traktor, rotan, dll);21:[not explained on the form]",questionnaire_vision+dta_extra_codes
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403c1,Jenis prasarana transportasi dari ke lokasi sentra produksi pertanian ke jalan utama desa kelurahan,categorical,"1:Aspal/beton;2:Diperkeras (kerikil, batu, dll);3:Tanah;4:Air;5:Lainnya",questionnaire+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403c2,Jalan darat dari/ke lokasi sentra produksi pertanian ke jalan utama desa/kelurahan dapat dilalui kendaraan bermotor roda 4 atau lebih,categorical,1:Sepanjang tahun;2:Sepanjang tahun kecuali saat tertentu;3:Selama musim kemarau;4:Tidak dapat dilalui sepanjang tahun,questionnaire_vision+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403d1k2,Jumlah pabrik kelapa sawit (PKS),numeric,numeric,layout_label+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403d1k3,Jarak ke pabrik kelapa sawit (PKS) terdekat (km),numeric,numeric,layout_label+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403d2k2,Jumlah pabrik gula (PG),numeric,numeric,layout_label+dta
+4:KEPENDUDUKAN DAN KETENAGAKERJAAN,r403d2k3,Jarak ke pabrik gula (PG) terdekat (km),numeric,numeric,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r501a1,Jumlah keluarga pengguna listrik PLN,numeric,numeric,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r501a2,Jumlah keluarga pengguna listrik non-PLN,numeric,numeric,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r501b,Jumlah keluarga bukan pengguna listrik,numeric,numeric,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r501c,Keluarga yang menggunakan lampu tenaga surya,categorical,"1:Ada, sebagian besar;2:Ada, sebagian kecil;3:Tidak ada",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r502a,Penerangan di jalan utama desa kelurahan yang menggunakan lampu tenaga surya,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r502b,Penerangan di jalan utama desa kelurahan,categorical,"1:Ada, sebagian besar;2:Ada, sebagian kecil;3:Tidak ada",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r502c,Sumber penerangan di jalan utama desa kelurahan,categorical,1:Listrik diusahakan oleh pemerintah;2:Listrik diusahakan oleh non pemerintah;3:Non listrik,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a1,Bahan bakar untuk memasak yang digunakan oleh keluarga: Listrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a2,"Bahan bakar untuk memasak yang digunakan oleh keluarga: Elpiji 5,5 kg/blue gaz",categorical,3:Ya;4:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a3,Bahan bakar untuk memasak yang digunakan oleh keluarga: Elpiji 12 kg,categorical,5:Ya;6:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a4,Bahan bakar untuk memasak yang digunakan oleh keluarga: Elpiji 3 kg,categorical,7:Ya;8:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a5,Bahan bakar untuk memasak yang digunakan oleh keluarga: Gas kota,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a6,Bahan bakar untuk memasak yang digunakan oleh keluarga: Biogas,categorical,3:Ya;4:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a7,Bahan bakar untuk memasak yang digunakan oleh keluarga: Minyak tanah,categorical,5:Ya;6:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a8,Bahan bakar untuk memasak yang digunakan oleh keluarga: Briket,categorical,7:Ya;8:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a9,Bahan bakar untuk memasak yang digunakan oleh keluarga: Arang,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a10,Bahan bakar untuk memasak yang digunakan oleh keluarga: Kayu bakar,categorical,3:Ya;4:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503a11,Bahan bakar untuk memasak yang digunakan oleh keluarga: Lainnya,categorical,5:Ya;6:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503b,Bahan bakar untuk memasak sebagian besar keluarga,categorical,"1:Listrik;2:Elpiji 5,5 kg/blue gaz;3:Elpiji 12 kg;4:Elpiji 3 kg;5:Gas kota;6:Biogas;7:Minyak tanah;8:Briket;9:Arang;10:Kayu bakar;11:Lainnya;12:Tidak memasak di rumah",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r503c,Cara memperoleh kayu bakar oleh sebagian besar keluarga,categorical,1:Pembelian;2:Pengambilan dari kawasan hutan/hutan;3:Pengambilan dari luar kawasan hutan/hutan;4:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504a1,"Tempat buang sampah keluarga: Tempat sampah, kemudian diangkut",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504a2,Tempat buang sampah keluarga: Dalam lubang atau dibakar,categorical,3:Ya;4:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504a3,Tempat buang sampah keluarga: Sungai/saluran irigasi/danau/laut,categorical,5:Ya;6:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504a4,Tempat buang sampah keluarga: Drainase (got/selokan),categorical,7:Ya;8:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504a5,Tempat buang sampah keluarga: Lainnya,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504b,Tempat buang sampah sebagian besar keluarga,categorical,"1:Tempat sampah, kemudian diangkut;2:Dalam lubang atau dibakar;3:Sungai/saluran irigasi/danau/laut;4:Drainase (got/selokan);5:Lainnya",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504c,Tempat penampungan sampah sementara (TPS),categorical,"1:Ada, digunakan;2:Ada, tidak digunakan;3:Tidak ada",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r504d,Keberadaan bank sampah di desa kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r505a,Penggunaan fasilitas buang air besar sebagian besar keluarga di desa kelurahan,categorical,1:Jamban sendiri;2:Jamban bersama;3:Jamban umum;4:Bukan jamban,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r505b,Tempat pembuangan akhir tinja sebagian besar keluarga,categorical,1:Tangki septik;2:IPAL;3:Kolam/sawah/sungai/danau/laut;4:Lubang tanah;5:Pantai/tanah lapang/kebun;6:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r506,Tempat saluran pembuangan limbah cair dari air mandi cuci sebagian besar keluarga,categorical,1:Lubang resapan;2:Drainase (got/selokan);3:Sungai/saluran irigasi/danau/laut;4:Dalam lubang atau tanah terbuka;5:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r507a,Sumber air untuk minum sebagian besar keluarga berasal dari,categorical,1:Air kemasan bermerek;2:Air isi ulang;3:Ledeng dengan meteran (PAM/PDAM);4:Ledeng tanpa meteran;5:Sumur bor atau pompa;6:Sumur;7:Mata air;8:Sungai/danau/kolam/waduk/situ/embung/bendungan;9:Air hujan;10:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r507b,Sumber air untuk mandi cuci sebagian besar keluarga berasal dari,categorical,1:Ledeng dengan meteran (PAM/PDAM);2:Ledeng tanpa meteran;3:Sumur bor atau pompa;4:Sumur;5:Mata air;6:Sungai/danau/kolam/waduk/situ/embung/bendungan;7:Air hujan;8:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r508a,"Wilayah desa kelurahan dilalui SUTET, SUTT, SUTTAS",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r508b,"Jika dilalui SUTET SUTT SUTTAS, keberadaan permukiman dibawah SUTET SUTT SUTTAS",categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r508c1,Jumlah lokasi permukiman di bawah SUTET SUTT SUTTAS,numeric,numeric,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r508c2,Perkiraan jumlah bangunan rumah permukiman di bawah SUTET SUTT SUTTAS,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r508c3,Perkiraan jumlah keluarga permukiman di bawah SUTET SUTT SUTTAS,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509ak2,Keberadaan sungai,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509ak3,Keberadaan saluran irigasi,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509ak4,Keberadaan danau/waduk/situ/bendungan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509ak5,Keberadaan embung,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b1k2,Penggunaan sungai: Mandi/cuci,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b1k3,Penggunaan saluran irigasi: Mandi/cuci,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b1k4,Penggunaan danau/waduk/situ/bendungan: Mandi/cuci,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b1k5,Penggunaan embung: Mandi/cuci,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b2k2,Penggunaan sungai: Sumber air minum/masak,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b2k3,Penggunaan saluran irigasi: Sumber air minum/masak,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b2k4,Penggunaan danau/waduk/situ/bendungan: Sumber air minum/masak,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b2k5,Penggunaan embung: Sumber air minum/masak,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b3k2,Penggunaan sungai: Bahan baku air minum,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b3k3,Penggunaan saluran irigasi: Bahan baku air minum,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b3k4,Penggunaan danau/waduk/situ/bendungan: Bahan baku air minum,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b3k5,Penggunaan embung: Bahan baku air minum,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b4k2,Penggunaan sungai: Pengairan/irigasi lahan pertanian,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b4k3,Penggunaan saluran irigasi: Pengairan/irigasi lahan pertanian,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b4k4,Penggunaan danau/waduk/situ/bendungan: Pengairan/irigasi lahan pertanian,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b4k5,Penggunaan embung: Pengairan/irigasi lahan pertanian,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b5k2,Penggunaan sungai: Pariwisata (komersial),categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b5k3,Penggunaan saluran irigasi: Pariwisata (komersial),categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b5k4,Penggunaan danau/waduk/situ/bendungan: Pariwisata (komersial),categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b5k5,Penggunaan embung: Pariwisata (komersial),categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b6k2,Penggunaan sungai: Perikanan,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b6k3,Penggunaan saluran irigasi: Perikanan,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b6k4,Penggunaan danau/waduk/situ/bendungan: Perikanan,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b6k5,Penggunaan embung: Perikanan,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b7k2,Penggunaan sungai: Transportasi,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b7k3,Penggunaan saluran irigasi: Transportasi,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b7k4,Penggunaan danau/waduk/situ/bendungan: Transportasi,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b8k2,Penggunaan sungai: Pembangkit listrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b8k3,Penggunaan saluran irigasi: Pembangkit listrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b8k4,Penggunaan danau/waduk/situ/bendungan: Pembangkit listrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b8k5,Penggunaan embung: Pembangkit listrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b9k2,Penggunaan sungai: Industri/pabrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b9k4,Penggunaan danau/waduk/situ/bendungan: Industri/pabrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b9k5,Penggunaan embung: Industri/pabrik,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b10k2,Penggunaan sungai: Lainnya,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b10k4,Penggunaan danau/waduk/situ/bendungan: Lainnya,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r509b10k5,Penggunaan embung: Lainnya,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510a,Keberadaan permukiman di bantaran sungai,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510b1,Jumlah lokasi permukiman di bantaran sungai,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510b2,Perkiraan jumlah bangunan rumah permukiman di bantaran sungai,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510b3,Perkiraan jumlah keluarga permukiman di bantaran sungai,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510c1,Air sungai tercemar limbah,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510c2a,Sumber limbah air sungai tercemar: Pabrik/industri/usaha,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510c2b,Sumber limbah air sungai tercemar: Rumah tangga,categorical,3:Ya;4:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510c2c,Sumber limbah air sungai tercemar: Lainnya,categorical,5:Ya;6:Tidak,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r510c3,Sumber limbah adalah dari pabrik industri usaha yang berlokasi di,categorical,1:Dalam desa/kelurahan ini;2:Luar desa/kelurahan ini;3:Dalam dan luar desa/kelurahan,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r511a,Keberadaan mata air di desa kelurahan,categorical,"1:Ada, dikelola;2:Ada, tidak dikelola;3:Tidak ada",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r511b,Jumlah embung di desa kelurahan,numeric,numeric,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r512a,Keberadaan permukiman kumuh,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r512b1,Jumlah lokasi permukiman kumuh,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r512b2,Jumlah bangunan permukiman kumuh,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r512b3,Jumlah keluarga permukiman kumuh,string,-,layout_label+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513ak2,Kejadian pencemaran lingkungan : Air,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513ak3,Sumber pencemaran Air,categorical,1:Rumah tangga;2:Pabrik/industri/usaha;3:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513ak4,Pengaduan warga ke aparat desa kelurahan : Kejadian pencemaran Air,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513bk2,Kejadian pencemaran lingkungan : Tanah,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513bk3,Sumber pencemaran Tanah,categorical,1:Rumah tangga;2:Pabrik/industri/usaha;3:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513bk4,Pengaduan warga ke aparat desa kelurahan : Kejadian pencemaran Tanah,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513ck2,Kejadian pencemaran lingkungan : Udara,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513ck3,Sumber pencemaran Udara,categorical,1:Rumah tangga;2:Pabrik/industri/usaha;3:Lainnya,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r513ck4,Pengaduan warga ke aparat desa kelurahan : Kejadian pencemaran Udara,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r514a,"Penanaman pemeliharaan pepohonan di lahan kritis, penanaman mangrove, dan sejenisnya oleh masyarakat desa kelurahan",categorical,"1:Ada, sebagian warga terlibat;2:Ada, warga tidak terlibat;3:Tidak ada kegiatan",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r514b,"Pengolahan daur ulang sampah (reuse, recycle) oleh masyarakat desa kelurahan",categorical,"1:Ada, sebagian warga terlibat;2:Ada, warga tidak terlibat;3:Tidak ada kegiatan",questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r515,Kebiasaan masyarakat membakar ladang kebun di desa kelurahan untuk proses usaha pertanian selama setahun terakhir,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+5:PERUMAHAN DAN LINGKUNGAN HIDUP,r516,"Keberadaan lokasi penggalian Golongan C (misalnya: batu kali, pasir, kapur, kaolin, pasir kuarsa, tanah liat, dll.) di desa kelurahan",categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ak2,Kejadian/bencana alam: Tanah longsor,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ak3,Banyaknya kejadian bencana alam tahun 2020: Tanah longsor,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ak4,Jumlah korban jiwa bencana alam tahun 2020: Tanah longsor,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ak5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Tanah longsor,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ak6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Tanah longsor,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601bk2,Kejadian/bencana alam: Banjir,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601bk3,Banyaknya kejadian bencana alam tahun 2020: Banjir,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601bk4,Jumlah korban jiwa bencana alam tahun 2020: Banjir,string,-,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601bk5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Banjir,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601bk6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Banjir,string,-,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ck2,Kejadian/bencana alam: Banjir bandang,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ck3,Banyaknya kejadian bencana alam tahun 2020: Banjir bandang,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ck4,Jumlah korban jiwa bencana alam tahun 2020: Banjir bandang,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ck5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Banjir bandang,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ck6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Banjir bandang,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601dk2,Kejadian/bencana alam: Gempa bumi,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601dk3,Banyaknya kejadian bencana alam tahun 2020: Gempa bumi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601dk4,Jumlah korban jiwa bencana alam tahun 2020: Gempa bumi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601dk5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Gempa bumi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601dk6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Gempa bumi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ek2,Kejadian/bencana alam: Tsunami,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ek3,Banyaknya kejadian bencana alam tahun 2020: Tsunami,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ek4,Jumlah korban jiwa bencana alam tahun 2020: Tsunami,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ek5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Tsunami,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ek6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Tsunami,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601fk2,Kejadian/bencana alam: Gelombang pasang laut,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601fk3,Banyaknya kejadian bencana alam tahun 2020: Gelombang pasang laut,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601fk4,Jumlah korban jiwa bencana alam tahun 2020: Gelombang pasang laut,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601fk5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Gelombang pasang laut,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601fk6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Gelombang pasang laut,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601gk2,Kejadian/bencana alam: Angin puyuh/puting beliung/topan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601gk3,Banyaknya kejadian bencana alam tahun 2020: Angin puyuh/puting beliung/topan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601gk4,Jumlah korban jiwa bencana alam tahun 2020: Angin puyuh/puting beliung/topan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601gk5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Angin puyuh/puting beliung/topan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601gk6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Angin puyuh/puting beliung/topan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601hk2,Kejadian/bencana alam: Gunung meletus,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601hk3,Banyaknya kejadian bencana alam tahun 2020: Gunung meletus,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601hk4,Jumlah korban jiwa bencana alam tahun 2020: Gunung meletus,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601hk5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Gunung meletus,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601hk6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Gunung meletus,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ik2,Kejadian/bencana alam: Kebakaran hutan dan lahan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ik3,Banyaknya kejadian bencana alam tahun 2020: Kebakaran hutan dan lahan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ik4,Jumlah korban jiwa bencana alam tahun 2020: Kebakaran hutan dan lahan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ik5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Kebakaran hutan dan lahan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601ik6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Kebakaran hutan dan lahan,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601jk2,Kejadian/bencana alam: Kekeringan (lahan),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601jk3,Banyaknya kejadian bencana alam tahun 2020: Kekeringan (lahan),numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601jk4,Jumlah korban jiwa bencana alam tahun 2020: Kekeringan (lahan),numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601jk5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Kekeringan (lahan),numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601jk6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Kekeringan (lahan),numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601kk2,Kejadian/bencana alam: Abrasi,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601kk3,Banyaknya kejadian bencana alam tahun 2020: Abrasi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601kk4,Jumlah korban jiwa bencana alam tahun 2020: Abrasi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601kk5,Banyaknya kejadian bencana alam tahun 2021 (Jan-Mei): Abrasi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r601kk6,Jumlah korban jiwa bencana alam tahun 2021 (Jan-Mei): Abrasi,numeric,numeric,questionnaire_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r602,Jumlah penduduk yang terdampak bencana tahun 2020,string,-,layout_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r603,Luas areal pertanian yang terdampak rusak tahun 2020,numeric,numeric,layout_label+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r604a,Fasilitas/upaya antisipasi/mitigasi bencana alam: Sistem peringatan dini bencana alam,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r604b,Fasilitas/upaya antisipasi/mitigasi bencana alam: Sistem peringatan dini khusus tsunami,categorical,0:Bukan wilayah potensi tsunami;3:Ada;4:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r604c,"Fasilitas/upaya antisipasi/mitigasi bencana alam: Perlengkapan keselamatan (perahu karet, tenda, masker, dll.)",categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r604d,Fasilitas/upaya antisipasi/mitigasi bencana alam: Rambu-rambu dan jalur evakuasi bencana,categorical,7:Ada;8:Tidak ada,questionnaire_vision+dta
+6:BENCANA ALAM DAN MITIGASI BENCANA ALAM,r604e,"Fasilitas/upaya antisipasi/mitigasi bencana alam: Pembuatan, perawatan, atau normalisasi: sungai, kanal, tanggul, parit, drainase, waduk, pantai, dll.",categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ak2,Jumlah lembaga pendidikan negeri: Pos Pendidikan Anak Usia Dini (Pos PAUD),numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ak3,Jumlah lembaga pendidikan swasta: Pos Pendidikan Anak Usia Dini (Pos PAUD),numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ak4,Jarak ke sarana pendidikan terdekat (km): Pos Pendidikan Anak Usia Dini (Pos PAUD),numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ak5,Biaya transportasi < Rp 500 ribu untuk mencapai Pos Pendidikan Anak Usia Dini (Pos PAUD) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ak6,Ada transportasi umum untuk mencapai Pos Pendidikan Anak Usia Dini (Pos PAUD) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ak7,"Jika tidak ada transportasi umum ke Pos Pendidikan Anak Usia Dini (Pos PAUD) terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ak8,Kemudahan untuk mencapai Pos Pendidikan Anak Usia Dini (Pos PAUD) terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701bk2,Jumlah lembaga pendidikan negeri: TK,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701bk3,Jumlah lembaga pendidikan swasta: TK,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701bk4,Jarak ke sarana pendidikan terdekat (km): TK,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701bk5,Biaya transportasi < Rp 500 ribu untuk mencapai TK terdekat,categorical,0:[missing/not-applicable];1:Ya;2:Tidak,questionnaire_vision+dta_zero_flagged
+7:PENDIDIKAN DAN KESEHATAN,r701bk6,Ada transportasi umum untuk mencapai TK terdekat,categorical,0:[missing/not-applicable];1:Ya;2:Tidak,questionnaire_vision+dta_zero_flagged
+7:PENDIDIKAN DAN KESEHATAN,r701bk7,"Jika tidak ada transportasi umum ke TK terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701bk8,Kemudahan untuk mencapai TK terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ck2,Jumlah lembaga pendidikan negeri: RA/BA,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ck3,Jumlah lembaga pendidikan swasta: RA/BA,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ck4,Jarak ke sarana pendidikan terdekat (km): RA/BA,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ck5,Biaya transportasi < Rp 500 ribu untuk mencapai RA/BA terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ck6,Ada transportasi umum untuk mencapai RA/BA terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ck7,"Jika tidak ada transportasi umum ke RA/BA terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ck8,Kemudahan untuk mencapai RA/BA terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701dk2,Jumlah lembaga pendidikan negeri: SD,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701dk3,Jumlah lembaga pendidikan swasta: SD,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701dk4,Jarak ke sarana pendidikan terdekat (km): SD,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701dk5,Biaya transportasi < Rp 500 ribu untuk mencapai SD terdekat,categorical,1:Ya;2:Tidak;6:[not explained on the form],questionnaire_vision+dta_extra_codes
+7:PENDIDIKAN DAN KESEHATAN,r701dk6,Ada transportasi umum untuk mencapai SD terdekat,categorical,1:Ya;2:Tidak;10:[not explained on the form],questionnaire_vision+dta_extra_codes
+7:PENDIDIKAN DAN KESEHATAN,r701dk7,"Jika tidak ada transportasi umum ke SD terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701dk8,Kemudahan untuk mencapai SD terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ek2,Jumlah lembaga pendidikan negeri: MI,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ek3,Jumlah lembaga pendidikan swasta: MI,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ek4,Jarak ke sarana pendidikan terdekat (km): MI,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ek5,Biaya transportasi < Rp 500 ribu untuk mencapai MI terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ek6,Ada transportasi umum untuk mencapai MI terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ek7,"Jika tidak ada transportasi umum ke MI terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ek8,Kemudahan untuk mencapai MI terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701fk2,Jumlah lembaga pendidikan negeri: SMP,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701fk3,Jumlah lembaga pendidikan swasta: SMP,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701fk4,Jarak ke sarana pendidikan terdekat (km): SMP,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701fk5,Biaya transportasi < Rp 500 ribu untuk mencapai SMP terdekat,categorical,1:Ya;2:Tidak;20:[not explained on the form],questionnaire_vision+dta_extra_codes
+7:PENDIDIKAN DAN KESEHATAN,r701fk6,Ada transportasi umum untuk mencapai SMP terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701fk7,"Jika tidak ada transportasi umum ke SMP terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701fk8,Kemudahan untuk mencapai SMP terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701gk2,Jumlah lembaga pendidikan negeri: MTs,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701gk3,Jumlah lembaga pendidikan swasta: MTs,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701gk4,Jarak ke sarana pendidikan terdekat (km): MTs,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701gk5,Biaya transportasi < Rp 500 ribu untuk mencapai MTs terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701gk6,Ada transportasi umum untuk mencapai MTs terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701gk7,"Jika tidak ada transportasi umum ke MTs terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701gk8,Kemudahan untuk mencapai MTs terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701hk2,Jumlah lembaga pendidikan negeri: SMA,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701hk3,Jumlah lembaga pendidikan swasta: SMA,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701hk4,Jarak ke sarana pendidikan terdekat (km): SMA,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701hk5,Biaya transportasi < Rp 500 ribu untuk mencapai SMA terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701hk6,Ada transportasi umum untuk mencapai SMA terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701hk7,"Jika tidak ada transportasi umum ke SMA terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701hk8,Kemudahan untuk mencapai SMA terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ik2,Jumlah lembaga pendidikan negeri: MA,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ik3,Jumlah lembaga pendidikan swasta: MA,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ik4,Jarak ke sarana pendidikan terdekat (km): MA,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ik5,Biaya transportasi < Rp 500 ribu untuk mencapai MA terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ik6,Ada transportasi umum untuk mencapai MA terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ik7,"Jika tidak ada transportasi umum ke MA terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701ik8,Kemudahan untuk mencapai MA terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701jk2,Jumlah lembaga pendidikan negeri: SMK,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701jk3,Jumlah lembaga pendidikan swasta: SMK,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701jk4,Jarak ke sarana pendidikan terdekat (km): SMK,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701jk5,Biaya transportasi < Rp 500 ribu untuk mencapai SMK terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701jk6,Ada transportasi umum untuk mencapai SMK terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701jk7,"Jika tidak ada transportasi umum ke SMK terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701jk8,Kemudahan untuk mencapai SMK terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701kk2,Jumlah lembaga pendidikan negeri: Akademi/Perguruan Tinggi,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701kk3,Jumlah lembaga pendidikan swasta: Akademi/Perguruan Tinggi,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701kk4,Jarak ke sarana pendidikan terdekat (km): Akademi/Perguruan Tinggi,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r701kk5,Biaya transportasi < Rp 500 ribu untuk mencapai Akademi/Perguruan Tinggi terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701kk6,Ada transportasi umum untuk mencapai Akademi/Perguruan Tinggi terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701kk7,"Jika tidak ada transportasi umum ke Akademi/Perguruan Tinggi terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701kk8,Kemudahan untuk mencapai Akademi/Perguruan Tinggi terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r701lk2,Jumlah lembaga pendidikan negeri: SDLB,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701lk3,Jumlah lembaga pendidikan swasta: SDLB,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701mk2,Jumlah lembaga pendidikan negeri: SMPLB,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701mk3,Jumlah lembaga pendidikan swasta: SMPLB,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701nk2,Jumlah lembaga pendidikan negeri: SMALB,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701nk3,Jumlah lembaga pendidikan swasta: SMALB,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ok2,Jumlah lembaga pendidikan negeri: Pondok Pesantren,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701ok3,Jumlah lembaga pendidikan swasta: Pondok Pesantren,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701pk3,Jumlah lembaga pendidikan swasta: Madrasah Diniyah,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r701qk3,Jumlah lembaga pendidikan swasta: Seminari/sejenisnya,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r702a,Kegiatan pendidikan keaksaraan dasar lanjutan selama 1 tahun terakhir,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r702b,Kegiatan pendidikan Paket A B C selama setahun terakhir,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r702c,Taman Bacaan Masyarakat (TBM),categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r703ak2,Jumlah lembaga pendidikan keterampilan Bahasa asing milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703ak3,Jumlah lembaga pendidikan keterampilan Bahasa asing bukan milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703bk2,Jumlah lembaga pendidikan keterampilan Komputer milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703bk3,Jumlah lembaga pendidikan keterampilan Komputer bukan milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703ck2,Jumlah lembaga pendidikan keterampilan Menjahit tata busana milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703ck3,Jumlah lembaga pendidikan keterampilan Menjahit tata busana bukan milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703dk2,Jumlah lembaga pendidikan keterampilan Kecantikan milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703dk3,Jumlah lembaga pendidikan keterampilan Kecantikan bukan milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703ek2,Jumlah lembaga pendidikan keterampilan Montir mobil motor milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703ek3,Jumlah lembaga pendidikan keterampilan Montir mobil motor bukan milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703fk2,Jumlah lembaga pendidikan keterampilan Elektronika milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703fk3,Jumlah lembaga pendidikan keterampilan Elektronika bukan milik desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703gk2,"Jumlah lembaga pendidikan keterampilan Lainnya milik desa kelurahan (misalnya: tataboga, stir mobil, dll )",numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r703gk3,"Jumlah lembaga pendidikan keterampilan Lainnya bukan milik desa kelurahan (misalnya: tataboga, stir mobil, dll )",numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ak2,Jumlah Rumah sakit,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704ak3,Jarak terdekat menuju Rumah sakit,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ak4,Biaya transportasi < Rp 500 ribu untuk mencapai Rumah sakit terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ak5,Ada transportasi umum untuk mencapai Rumah sakit terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ak6,"Jika tidak ada transportasi umum ke Rumah sakit terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ak7,Kemudahan untuk mencapai Rumah sakit terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704bk2,Jumlah Rumah sakit bersalin,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704bk3,Jarak terdekat menuju Rumah sakit bersalin,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704bk4,Biaya transportasi < Rp 500 ribu untuk mencapai Rumah sakit bersalin terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704bk5,Ada transportasi umum untuk mencapai Rumah sakit bersalin terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704bk6,"Jika tidak ada transportasi umum ke Rumah sakit bersalin terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704bk7,Kemudahan untuk mencapai Rumah sakit bersalin terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ck2,Jumlah Puskesmas dengan rawat inap,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704ck3,Jarak terdekat menuju Puskesmas dengan rawat inap,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ck4,Biaya transportasi < Rp 500 ribu untuk mencapai Puskesmas dengan rawat inap terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ck5,Ada transportasi umum untuk mencapai Puskesmas dengan rawat inap terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ck6,"Jika tidak ada transportasi umum ke Puskesmas dengan rawat inap terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ck7,Kemudahan untuk mencapai Puskesmas dengan rawat inap terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704dk2,Jumlah Puskesmas tanpa rawat inap,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704dk3,Jarak terdekat menuju Puskesmas tanpa rawat inap,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704dk4,Biaya transportasi < Rp 500 ribu untuk mencapai Puskesmas tanpa rawat inap terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704dk5,Ada transportasi umum untuk mencapai Puskesmas tanpa rawat inap terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704dk6,"Jika tidak ada transportasi umum ke Puskesmas tanpa rawat inap terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704dk7,Kemudahan untuk mencapai Puskesmas tanpa rawat inap terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ek2,Jumlah Puskesmas pembantu,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704ek3,Jarak terdekat menuju Puskesmas pembantu,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ek4,Biaya transportasi < Rp 500 ribu untuk mencapai Puskesmas pembantu terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ek5,Ada transportasi umum untuk mencapai Puskesmas pembantu terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ek6,"Jika tidak ada transportasi umum ke Puskesmas pembantu terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ek7,Kemudahan untuk mencapai Puskesmas pembantu terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704fk2,Jumlah Poliklinik balai pengobatan,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704fk3,Jarak terdekat menuju Poliklinik balai pengobatan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704fk4,Biaya transportasi < Rp 500 ribu untuk mencapai Poliklinik/balai pengobatan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704fk5,Ada transportasi umum untuk mencapai Poliklinik/balai pengobatan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704fk6,"Jika tidak ada transportasi umum ke Poliklinik/balai pengobatan terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704fk7,Kemudahan untuk mencapai Poliklinik/balai pengobatan terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704gk2,Jumlah Tempat praktek dokter,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704gk3,Jarak terdekat menuju Tempat praktek dokter,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704gk4,Biaya transportasi < Rp 500 ribu untuk mencapai Tempat praktik dokter terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704gk5,Ada transportasi umum untuk mencapai Tempat praktik dokter terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704gk6,"Jika tidak ada transportasi umum ke Tempat praktik dokter terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704gk7,Kemudahan untuk mencapai Tempat praktik dokter terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704hk2,Jumlah Rumah bersalin,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704hk3,Jarak terdekat menuju Rumah bersalin,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704hk4,Biaya transportasi < Rp 500 ribu untuk mencapai Rumah bersalin terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704hk5,Ada transportasi umum untuk mencapai Rumah bersalin terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704hk6,"Jika tidak ada transportasi umum ke Rumah bersalin terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704hk7,Kemudahan untuk mencapai Rumah bersalin terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ik2,Jumlah Tempat praktek bidan,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704ik3,Jarak terdekat menuju Tempat praktek bidan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ik4,Biaya transportasi < Rp 500 ribu untuk mencapai Tempat praktik bidan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ik5,Ada transportasi umum untuk mencapai Tempat praktik bidan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ik6,"Jika tidak ada transportasi umum ke Tempat praktik bidan terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704ik7,Kemudahan untuk mencapai Tempat praktik bidan terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704jk2,Jumlah Poskesdes (pos kesehatan desa),numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704jk3,Jarak terdekat menuju Poskesdes (pos kesehatan desa),numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704jk4,Biaya transportasi < Rp 500 ribu untuk mencapai Poskesdes (pos kesehatan desa) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704jk5,Ada transportasi umum untuk mencapai Poskesdes (pos kesehatan desa) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704jk6,"Jika tidak ada transportasi umum ke Poskesdes (pos kesehatan desa) terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704jk7,Kemudahan untuk mencapai Poskesdes (pos kesehatan desa) terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704kk2,Jumlah Polindes (pondok bersalin desa),numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704kk3,Jarak terdekat menuju Polindes (pondok bersalin desa),numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704kk4,Biaya transportasi < Rp 500 ribu untuk mencapai Polindes (pondok bersalin desa) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704kk5,Ada transportasi umum untuk mencapai Polindes (pondok bersalin desa) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704kk6,"Jika tidak ada transportasi umum ke Polindes (pondok bersalin desa) terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704kk7,Kemudahan untuk mencapai Polindes (pondok bersalin desa) terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704lk2,Jumlah Apotek,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704lk3,Jarak terdekat menuju Apotek,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704lk4,Biaya transportasi < Rp 500 ribu untuk mencapai Apotek terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704lk5,Ada transportasi umum untuk mencapai Apotek terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704lk6,"Jika tidak ada transportasi umum ke Apotek terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704lk7,Kemudahan untuk mencapai Apotek terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704mk2,Jumlah Toko khusus obat jamu,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r704mk3,Jarak terdekat menuju Toko khusus obat jamu,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r704mk4,Biaya transportasi < Rp 500 ribu untuk mencapai Toko khusus obat/jamu terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704mk5,Ada transportasi umum untuk mencapai Toko khusus obat/jamu terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704mk6,"Jika tidak ada transportasi umum ke Toko khusus obat/jamu terdekat, dapat ditempuh berjalan kaki < 4 jam",categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r704mk7,Kemudahan untuk mencapai Toko khusus obat/jamu terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r705a,Jumlah posyandu aktif,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r705b,Jumlah posyandu dengan kegiatan pelayanan setiap sebulan sekali,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r705c,Jumlah posyandu dengan kegiatan pelayanan setiap 2 bulan sekali atau lebih,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r705d,Jumlah pos pembinaan terpadu,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r706a1,Tenaga dokter pria yang tinggal menetap di desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r706a2,Tenaga dokter wanita yang tinggal menetap di desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r706b,Tenaga dokter gigi yang tinggal menetap di desa kelurahan,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r706c,Tenaga bidan yang tinggal menetap di desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r706d,Tenaga kesehatan lain yang tinggal menetap di desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r707,Keberadaan bidan desa (BDD),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r708,Dukun bayi dukun bersalin paraji yang tinggal menetap di desa kelurahan,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ak2,Kejadian luar biasa (KLB)/wabah penyakit: Muntaber/diare,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ak3,Jumlah penderita KLB/wabah: Muntaber/diare,string,-,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ak4,Jumlah penderita KLB/wabah yang meninggal: Muntaber/diare,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709bk2,Kejadian luar biasa (KLB)/wabah penyakit: Demam berdarah,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709bk3,Jumlah penderita KLB/wabah: Demam berdarah,string,-,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709bk4,Jumlah penderita KLB/wabah yang meninggal: Demam berdarah,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ck2,Kejadian luar biasa (KLB)/wabah penyakit: Campak,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ck3,Jumlah penderita KLB/wabah: Campak,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ck4,Jumlah penderita KLB/wabah yang meninggal: Campak,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709dk2,Kejadian luar biasa (KLB)/wabah penyakit: Malaria,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709dk3,Jumlah penderita KLB/wabah: Malaria,string,-,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709dk4,Jumlah penderita KLB/wabah yang meninggal: Malaria,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ek2,Kejadian luar biasa (KLB)/wabah penyakit: Flu burung/SARS,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ek3,Jumlah penderita KLB/wabah: Flu burung/SARS,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ek4,Jumlah penderita KLB/wabah yang meninggal: Flu burung/SARS,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r709fk2,Kejadian luar biasa (KLB)/wabah penyakit: Hepatitis E,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709fk3,Jumlah penderita KLB/wabah: Hepatitis E,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709fk4,Jumlah penderita KLB/wabah yang meninggal: Hepatitis E,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709gk2,Kejadian luar biasa (KLB)/wabah penyakit: Difteri,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709gk3,Jumlah penderita KLB/wabah: Difteri,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709gk4,Jumlah penderita KLB/wabah yang meninggal: Difteri,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r709hk2,Kejadian luar biasa (KLB)/wabah penyakit: Corona/COVID-19,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709hk3,Jumlah penderita KLB/wabah: Corona/COVID-19,string,-,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709hk4,Jumlah penderita KLB/wabah yang meninggal: Corona/COVID-19,string,-,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ik2,Kejadian luar biasa (KLB)/wabah penyakit: Lainnya,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ik3,Jumlah penderita KLB/wabah: Lainnya,string,-,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709ik4,Jumlah penderita KLB/wabah yang meninggal: Lainnya,numeric,numeric,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709jk2,Kejadian luar biasa (KLB)/wabah penyakit: Kerawanan Pangan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+7:PENDIDIKAN DAN KESEHATAN,r709jk3,Jumlah penderita KLB/wabah: Kerawanan Pangan,string,-,questionnaire_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r709jk4,Jumlah penderita KLB/wabah yang meninggal: Kerawanan Pangan,numeric,numeric,questionnaire_vision+dta_count
+7:PENDIDIKAN DAN KESEHATAN,r710,Jumlah warga penderita gizi buruk (marasmus dan kwashiorkor) selama tahun 2020 : Orang,numeric,numeric,layout_label+dta
+7:PENDIDIKAN DAN KESEHATAN,r711,Jumlah surat miskin SKTM yang dikeluarkan desa kelurahan selama tahun 2020 : Surat,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r801_1,Keberadaan warga yang menganut agama/kepercayaan: Islam,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r801_2,Keberadaan warga yang menganut agama/kepercayaan: Kristen,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r801_3,Keberadaan warga yang menganut agama/kepercayaan: Katolik,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r801_4,Keberadaan warga yang menganut agama/kepercayaan: Buddha,categorical,7:Ada;8:Tidak ada,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r801_5,Keberadaan warga yang menganut agama/kepercayaan: Hindu,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r801_6,Keberadaan warga yang menganut agama/kepercayaan: Konghucu,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r801_7,Keberadaan warga yang menganut agama/kepercayaan: Aliran penghayat kepercayaan,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r802,Agama/kepercayaan yang dianut oleh sebagian besar warga di desa/kelurahan,categorical,1:Islam;2:Kristen;3:Katolik;4:Buddha;5:Hindu;6:Konghucu;7:Aliran penghayat kepercayaan,questionnaire_vision+dta
+8:SOSIAL BUDAYA,r803a,Jumlah Masjid,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803b,Jumlah Surau Langgar,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803c,Jumlah Gereja Kristen,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803d,Jumlah Gereja Katolik,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803e,Jumlah Kapel,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803f,Jumlah Pura,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803g,Jumlah Wihara,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803h,Jumlah Klenteng,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803i,Jumlah Balai Basarah,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r803j,Jumlah lainnya,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r804a1,Warga desa kelurahan terdiri dari beberapa suku etnis,categorical,1:Ya;2:Tidak,questionnaire+dta
+8:SOSIAL BUDAYA,r804a2a,Suku 1,string,-,layout_label+dta
+8:SOSIAL BUDAYA,r804a2b,Suku 2,string,-,layout_label+dta
+8:SOSIAL BUDAYA,r804a2c,Suku 3,string,-,layout_label+dta
+8:SOSIAL BUDAYA,r804b1,Warga desa kelurahan berkomunikasi sehari-hari menggunakan beberapa bahasa,categorical,1:Ya;2:Tidak,questionnaire+dta
+8:SOSIAL BUDAYA,r804b2_1,Bahasa sehari-hari sebagian besar warga di desa kelurahan,categorical,[INCOMPLETE - VERIFY],layout_label+dta
+8:SOSIAL BUDAYA,r804b2_2,Bahasa sehari-hari sebagian besar warga di desa kelurahan,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r805a,Banyaknya penyandang Tunanetra (buta),numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805b,Banyaknya penyandang Tunarungu (tuli),numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805c,Banyaknya penyandang Tunawicara (bisu),numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805d,Banyaknya penyandang Tunarungu-wicara (tuli-bisu),numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805e,Banyaknya penyandang Tunadaksa (cacat tubuh fisik) : kelumpuhan kelainan ketidaklengkapan anggota gerak,numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805f,Banyaknya penyandang Tunagrahita (keterbelakangan mental),numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805g,"Banyaknya penyandang Tunalaras (eks-sakit jiwa, mengalami hambatan gangguan dalam mengendalikan emosi dan kontrol sosial)",numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805h,Banyaknya penyandang Cacat eks-sakit kusta : pernah mengalami sakit kusta dan telah dinyatakan sembuh oleh dokter,numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r805i,"Banyaknya penyandang Banyaknya penyandang Cacat ganda (cacat fisik-mental) : cacat fisik (buta, tuli, bisu, bisu-tuli atau cacat tubuh) dan cacat mental (tunagrahita atau tunalaras)",numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r806,Jumlah orang yang dipasung di desa kelurahan,numeric,numeric,questionnaire_vision+dta_count
+8:SOSIAL BUDAYA,r807a,"Ruang publik terbuka yang peruntukan utamanya sebagai tempat bagi warga desa kelurahan untuk bersantai bermain tanpa perlu membayar (misalnya: lapangan terbuka alun-alun, taman, dll.)",categorical,"1:Ada, dikelola;2:Ada, tidak dikelola;3:Tidak ada",questionnaire+dta
+8:SOSIAL BUDAYA,r807b1,Ruang terbuka hijau,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+8:SOSIAL BUDAYA,r807b2,Ruang terbuka non hijau,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+8:SOSIAL BUDAYA,r808a,Kebiasaan gotong royong warga di desa kelurahan untuk kepentingan umum komunitas,categorical,"1:Ada, sebagian besar warga terlibat;2:Ada, sebagian kecil warga terlibat;3:Tidak ada kebiasaan",questionnaire+dta
+8:SOSIAL BUDAYA,r808b,Kegiatan gotong royong warga untuk membantu warga yang sedang mengalami musibah,categorical,"1:Ada, sebagian besar warga terlibat;2:Ada, sebagian kecil warga terlibat;3:Tidak ada kebiasaan",questionnaire+dta
+8:SOSIAL BUDAYA,r809a,Jumlah jenis-jenis lembaga kemasyarakatan desa: PKK,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r809b,Jumlah jenis-jenis lembaga kemasyarakatan desa: Karang taruna,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r809c,Jumlah jenis-jenis lembaga kemasyarakatan desa: Lembaga adat,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r809d,Jumlah jenis-jenis lembaga kemasyarakatan desa: Kelompok tani,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r809e,Jumlah jenis-jenis lembaga kemasyarakatan desa: Lembaga pengelolaan air,numeric,numeric,layout_label+dta
+8:SOSIAL BUDAYA,r809f,Jumlah jenis-jenis lembaga kemasyarakatan desa: Kelompok masyarakat (pokmas),numeric,numeric,layout_label+dta
+9:OLAHRAGA DAN HIBURAN,r901ak2,Fasilitas/lapangan olahraga: Sepak bola,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901ak3,Kelompok kegiatan olahraga: Sepak bola,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901bk2,Fasilitas/lapangan olahraga: Bola voli,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901bk3,Kelompok kegiatan olahraga: Bola voli,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901ck2,Fasilitas/lapangan olahraga: Bulu tangkis,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901ck3,Kelompok kegiatan olahraga: Bulu tangkis,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901dk2,Fasilitas/lapangan olahraga: Bola basket,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901dk3,Kelompok kegiatan olahraga: Bola basket,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901ek2,Fasilitas/lapangan olahraga: Tenis lapangan,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901ek3,Kelompok kegiatan olahraga: Tenis lapangan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901fk2,Fasilitas/lapangan olahraga: Tenis meja,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901fk3,Kelompok kegiatan olahraga: Tenis meja,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901gk2,Fasilitas/lapangan olahraga: Futsal,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901gk3,Kelompok kegiatan olahraga: Futsal,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901hk2,Fasilitas/lapangan olahraga: Renang,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901hk3,Kelompok kegiatan olahraga: Renang,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901ik2,"Fasilitas/lapangan olahraga: Bela diri (pencak silat, karate, dll.)",categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901ik3,"Kelompok kegiatan olahraga: Bela diri (pencak silat, karate, dll.)",categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901jk2,Fasilitas/lapangan olahraga: Bilyard,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901jk3,Kelompok kegiatan olahraga: Bilyard,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901kk2,"Fasilitas/lapangan olahraga: Fitnes, aerobik, dll.",categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901kk3,"Kelompok kegiatan olahraga: Fitnes, aerobik, dll.",categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901lk2,Fasilitas/lapangan olahraga: Lainnya,categorical,"1:Ada, baik;2:Ada, rusak sedang;3:Ada, rusak parah;4:Tidak ada",questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r901lk3,Kelompok kegiatan olahraga: Lainnya,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r902a,Keberadaan pub diskotik tempat karaoke yang masih berfungsi,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+9:OLAHRAGA DAN HIBURAN,r902b,"Jika tidak ada pub diskotik tempat karaoke (R902a berkode 2), perkiraan jarak ke pub diskotik tempat karaoke terdekat",numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1001a,Lalu lintas dari ke desa kelurahan melalui,categorical,1:Darat;2:Air;3:Darat dan air;4:Udara,questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1001b1,Jenis permukaan jalan yang terluas,categorical,"1:Aspal/beton;2:Diperkeras (kerikil, batu, dll.);3:Tanah;4:Lainnya",questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1001b2,Jalan darat dapat dilalui kendaraan bermotor roda 4 atau lebih,categorical,"1:Sepanjang tahun;2:Sepanjang tahun kecuali saat tertentu (ketika turun hujan, pasang, dll.);3:Selama musim kemarau;4:Tidak dapat dilalui sepanjang tahun",questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1001c1,Keberadaan angkutan umum,categorical,"1:Ada, dengan trayek tetap;2:Ada, tanpa trayek tetap;3:Tidak ada angkutan umum",questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1001c2,Operasional angkutan umum yang utama,categorical,1:Setiap hari;2:Tidak setiap hari,questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1001c3,Jam operasi angkutan umum yang utama,categorical,1:Siang dan malam hari;2:Hanya siang hari,questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ak2,Sarana transportasi yang biasa digunakan dari kantor kepala desa/lurah ke Kantor camat,categorical,"1:Angkutan umum;2:Kendaraan pribadi;4:Jalan kaki, sepeda, dll;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ak3,Jenis angkutan umum dari kantor kepala desa/lurah ke Kantor camat,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;4:Perahu (bermotor maupun tidak bermotor);8:Pesawat terbang;16:Lainnya (becak, delman, pedati, dll);[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ak4,Angkutan umum yang utama dari kantor kepala desa/lurah ke Kantor camat,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;3:Perahu (bermotor maupun tidak bermotor);4:Pesawat terbang;5:Lainnya (becak, delman, pedati, dll)",questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ak5,Jarak tempuh dari kantor kepala desa lurah ke Kantor camat,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ak6j,Waktu tempuh dari kantor kepala desa lurah ke Kantor camat (Jam),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ak6m,Waktu tempuh dari kantor kepala desa lurah ke Kantor camat (Menit),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ak7,Biaya transportasi dari kantor kepala desa lurah ke Kantor camat,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002bk2,Sarana transportasi yang biasa digunakan dari kantor kepala desa/lurah ke Kantor bupati/walikota,categorical,"1:Angkutan umum;2:Kendaraan pribadi;4:Jalan kaki, sepeda, dll;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002bk3,Jenis angkutan umum dari kantor kepala desa/lurah ke Kantor bupati/walikota,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;4:Perahu (bermotor maupun tidak bermotor);8:Pesawat terbang;16:Lainnya (becak, delman, pedati, dll);[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002bk4,Angkutan umum yang utama dari kantor kepala desa/lurah ke Kantor bupati/walikota,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;3:Perahu (bermotor maupun tidak bermotor);4:Pesawat terbang;5:Lainnya (becak, delman, pedati, dll)",questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002bk5,Jarak tempuh dari kantor kepala desa lurah ke Kantor bupati walikota,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002bk6j,Waktu tempuh dari kantor kepala desa lurah ke Kantor bupati walikota (Jam),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002bk6m,Waktu tempuh dari kantor kepala desa lurah ke Kantor bupati walikota (Menit),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002bk7,Biaya transportasi dari kantor kepala desa lurah ke Kantor bupati walikota,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ck2,Sarana transportasi yang biasa digunakan dari kantor kepala desa/lurah ke Kantor camat lain terdekat,categorical,"1:Angkutan umum;2:Kendaraan pribadi;4:Jalan kaki, sepeda, dll;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ck3,Jenis angkutan umum dari kantor kepala desa/lurah ke Kantor camat lain terdekat,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;4:Perahu (bermotor maupun tidak bermotor);8:Pesawat terbang;16:Lainnya (becak, delman, pedati, dll);[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ck4,Angkutan umum yang utama dari kantor kepala desa/lurah ke Kantor camat lain terdekat,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;3:Perahu (bermotor maupun tidak bermotor);4:Pesawat terbang;5:Lainnya (becak, delman, pedati, dll)",questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ck5,Jarak tempuh dari kantor kepala desa lurah ke Kantor camat lain terdekat,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ck6j,Waktu tempuh dari kantor kepala desa lurah ke Kantor camat lain terdekat (Jam),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ck6m,Waktu tempuh dari kantor kepala desa lurah ke Kantor camat lain terdekat (Menit),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002ck7,Biaya transportasi dari kantor kepala desa lurah ke Kantor camat lain terdekat,string,-,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002dk2,Sarana transportasi yang biasa digunakan dari kantor kepala desa/lurah ke Kantor bupati/walikota lain terdekat,categorical,"1:Angkutan umum;2:Kendaraan pribadi;4:Jalan kaki, sepeda, dll;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002dk3,Jenis angkutan umum dari kantor kepala desa/lurah ke Kantor bupati/walikota lain terdekat,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;4:Perahu (bermotor maupun tidak bermotor);8:Pesawat terbang;16:Lainnya (becak, delman, pedati, dll);[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002dk4,Angkutan umum yang utama dari kantor kepala desa/lurah ke Kantor bupati/walikota lain terdekat,categorical,"1:Ojek sepeda motor;2:Kendaraan bermotor roda 3 atau lebih;3:Perahu (bermotor maupun tidak bermotor);4:Pesawat terbang;5:Lainnya (becak, delman, pedati, dll)",questionnaire_vision+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002dk5,Jarak tempuh dari kantor kepala desa lurah ke Kantor bupati walikota lain terdekat,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002dk6j,Waktu tempuh dari kantor kepala desa lurah ke Kantor bupati walikota lain terdekat (Jam),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002dk6m,Waktu tempuh dari kantor kepala desa lurah ke Kantor bupati walikota lain terdekat (Menit),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1002dk7,Biaya transportasi dari kantor kepala desa lurah ke Kantor bupati walikota lain terdekat,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1003a,Jumlah keluarga yang berlangganan telepon kabel,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1003b,Keberadaan warga yang menggunakan telepon seluler handphone HP,categorical,1:Sebagian besar warga;2:Sebagian kecil warga;3:Tidak ada,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1004,"Keberadaan internet untuk warnet, game online, dan fasilitas lainnya di desa kelurahan",categorical,1:Ada;2:Tidak ada,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1005a,Jumlah menara Base Transceiver Station (BTS),numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1005b,Jumlah operator layanan komunikasi telepon seluler handphone yang menjangkau,numeric,numeric,layout_label+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1005c,Sinyal telepon seluler handphone di sebagian besar wilayah desa kelurahan,categorical,1:Sinyal sangat kuat;2:Sinyal kuat;3:Sinyal lemah;4:Tidak ada sinyal,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1005d,Sinyal internet telepon seluler handphone di sebagian besar wilayah di desa kelurahan,categorical,"1:4G/LTE;2:3G/H/H+/EVDO;3:2,5G/E/GPRS;4:Tidak ada sinyal internet",questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1006a,Komputer PC laptop yang masih berfungsi di kantor kepada desa lurah,categorical,1:Digunakan;2:Jarang digunakan;3:Tidak digunakan;4:Tidak ada,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1006b,Fasilitas internet di kantor kepala desa lurah,categorical,1:Berfungsi;2:Jarang berfungsi;3:Tidak berfungsi;4:Tidak ada,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1007a,Keberadaan kantor pos pos pembantu rumah pos,categorical,1:Beroperasi;2:Jarang beroperasi;3:Tidak beroperasi;4:Tidak ada,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1007b,Layanan pos keliling,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1007c,Perusahaan agen jasa ekspedisi (pengiriman barang dokumen) swasta,categorical,1:Beroperasi;2:Jarang beroperasi;3:Tidak beroperasi;4:Tidak ada,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008ak2,Program siaran televisi : TVRI,categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008ak3,"Jika program siaran televisi TVRI dapat diterima (kolom 2 berkode 1), apakah harus menggunakan parabola TV kabel?",categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008bk2,Program siaran televisi : TVRI daerah,categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008bk3,"Jika program siaran televisi TVRI daerah dapat diterima (kolom 2 berkode 1), apakah harus menggunakan parabola TV kabel?",categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008ck2,Program siaran televisi : TV swasta,categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008ck3,"Jika program siaran televisi TV swasta dapat diterima (kolom 2 berkode 1), apakah harus menggunakan parabola TV kabel?",categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008dk2,Program siaran televisi : TV luar negeri,categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008dk3,"Jika program siaran televisi TV luar negeri dapat diterima (kolom 2 berkode 1), apakah harus menggunakan parabola TV kabel?",categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008ek2,Program siaran televisi : RRI,categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008fk2,Program siaran televisi : RRI daerah,categorical,1:Ya;2:Tidak,questionnaire+dta
+"10:ANGKUTAN, KOMUNIKASI DAN INFORMASI",r1008gk2,Program siaran televisi : Radio swasta komunitas,categorical,1:Ya;2:Tidak,questionnaire+dta
+12:EKONOMI,r1201a,"Industri mikro dan kecil kulit, dan barang dari kulit (tas, sepatu, sandal, dll.)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201b,"Industri mikro dan kecil furnitur dari kayu, rotan bambu, plastik, logam (meja, kursi, tempat tidur, lemari, dll)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201c,"Industri mikro dan kecil barang logam, bukan mesin dan peralatannya (teralis, pagar, sabit, pisau, dll",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201d,"Industri mikro dan kecil tekstil (kain ulos, kain songket, kain tenun, dan percetakan batik, dll)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201e,"Industri mikro dan kecil pakaian jadi (konveksi, pakaian, kemeja, rok, celana, mukena bordir)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201f,"Industri mikro dan kecil barang galian bukan logam industri gerabah keramik batu bata (genteng, batu bata, porselin, dll",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201g,"Industri mikro dan kecil kayu, barang dari kayu, barang anyaman dari bambu, rotan dan sejenisnya (reng kayu, papan, dll",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201h,"Industri mikro dan kecil makanan (pengolahan dan pengawetan daging, ikan, buah,sayuran, minyak dan lemak, susu, dll",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201i,"Industri mikro dan kecil minuman (minuman kemasan, air mineral, air isi ulang, sopi dll)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201j,"Industri mikro dan kecil pengolahan tembakau (industri rokok, pengeringan dan perajangan tembakau)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201k,"Industri mikro dan kecil kertas dan barang dari kertas (kantong kertas, post card, kardus, sak semen)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201l,"Industri mikro dan kecil percetakan dan reproduksi media rekaman (buku, brosur, kartu nama, kalender, spanduk, dll)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201m,"Industri mikro dan kecil alat angkutan lainnya (perahu, klotok, rakit, kursi roda, dll)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201n,"Industri mikro dan kecil kerajinan dan lainnya (kerajinan tangan, mainan anak-anak, batu akik, perhiasan emas imitasi,)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201o,"Reparasi dan pemasangan mesin dan peralatan (las keliling, reparasi dinamo, reparasi mesin penggiling padi, dll",numeric,numeric,layout_label+dta
+12:EKONOMI,r1201p,Industri mikro dan kecil lainnya,numeric,numeric,layout_label+dta
+12:EKONOMI,r1202a,Jumlah Sentra Industri,numeric,numeric,layout_label+dta
+12:EKONOMI,r1202b,Jumlah Lingkungan Industri Kecil (LIK),numeric,numeric,layout_label+dta
+12:EKONOMI,r1202c,Jumlah Perkampungan Industri Kecil (PIK),numeric,numeric,layout_label+dta
+12:EKONOMI,r1203a,Keberadaan produk barang unggulan utama di desa kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+12:EKONOMI,r1203b1,Produk unggalan makanan,string,-,layout_label+dta
+12:EKONOMI,r1203b2,Produk unggalan non makanan,string,-,layout_label+dta
+12:EKONOMI,r1203c,Produk unggulan utama desa kelurahan ada yang diekspor ke negara lain,categorical,"1:Ada, sebagian besar;2:Ada, sebagian kecil;3:Tidak ada",questionnaire+dta
+12:EKONOMI,r1204a,Keberadaan pangkalan agen penjual minyak tanah (termasuk penjual minyak tanah keliling),categorical,1:Ada;2:Tidak ada,questionnaire+dta
+12:EKONOMI,r1204b,"Keberadaan pangkalan/agen/penjual LPG (warung, toko, supermarket, penjual gas keliling)",categorical,3:Ada;4:Tidak ada,questionnaire+dta
+12:EKONOMI,r1205a1,"Jumlah Bank Umum Pemerintah (misalnya: BRI, BNI, MANDIRI, BPD, dll.) yang beroperasi di wilayah desa kelurahan",numeric,numeric,layout_label+dta
+12:EKONOMI,r1205a2,"Jumlah Bank Umum Swasta (misalnya: Danamon, BCA, Niaga, dll.) yang beroperasi di wilayah desa kelurahan",numeric,numeric,layout_label+dta
+12:EKONOMI,r1205a3,Jumlah Bank Perkreditan Rakyat (BPR) yang beroperasi di wilayah desa kelurahan,numeric,numeric,layout_label+dta
+12:EKONOMI,r1205b,"Jika tidak ada sarana lembaga keuangan, jarak ke sarana keuangan terdekat : km",numeric,numeric,layout_label+dta
+12:EKONOMI,r1206a1,Jumlah KUD,numeric,numeric,layout_label+dta
+12:EKONOMI,r1206a2,Jumlah koperasi Industri Kecil dan Kerajinan Rakyat (Kopinkra) yang masih aktif beroperasi,numeric,numeric,layout_label+dta
+12:EKONOMI,r1206a3,Jumlah koperasi Simpan Pinjam (Kospin) yang masih aktif beroperasi (unit),numeric,numeric,layout_label+dta
+12:EKONOMI,r1206a4,"Jumlah koperasi lainnya (misalnya koperasi: pegawai, karyawan, pensiunan, sekolah, dll ) yang masih aktif beroperasi (unit)",numeric,numeric,layout_label+dta
+12:EKONOMI,r1206b1,Keberadaan toko/kios yang menjual sarana produksi pertanian: Milik KUD,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1206b2,Keberadaan toko/kios yang menjual sarana produksi pertanian: Milik BUM Desa,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1206b3,Keberadaan toko/kios yang menjual sarana produksi pertanian: Selain milik KUD/BUM Desa,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1207ak2,Jumlah sarana dan prasarana ekonomi: Kelompok pertokoan (minimal 10 toko dan mengelompok dalam satu lokasi),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207ak3,Jarak ke Kelompok pertokoan (minimal 10 toko dan mengelompok dalam satu lokasi) terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207ak4,Biaya transportasi ke Kelompok pertokoan (minimal 10 toko dan mengelompok dalam satu lokasi) terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ak5,Ada transportasi umum ke Kelompok pertokoan (minimal 10 toko dan mengelompok dalam satu lokasi) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ak6,Kelompok pertokoan (minimal 10 toko dan mengelompok dalam satu lokasi) terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ak7,Kemudahan untuk mencapai Kelompok pertokoan (minimal 10 toko dan mengelompok dalam satu lokasi) terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207bk2,Jumlah sarana dan prasarana ekonomi: Pasar dengan bangunan permanen,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207bk3,Jarak ke Pasar dengan bangunan permanen terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207bk4,Biaya transportasi ke Pasar dengan bangunan permanen terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207bk5,Ada transportasi umum ke Pasar dengan bangunan permanen terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207bk6,Pasar dengan bangunan permanen terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207bk7,Kemudahan untuk mencapai Pasar dengan bangunan permanen terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207ck2,Jumlah sarana dan prasarana ekonomi: Pasar dengan bangunan semi permanen,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207ck3,Jarak ke Pasar dengan bangunan semi permanen terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207ck4,Biaya transportasi ke Pasar dengan bangunan semi permanen terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ck5,Ada transportasi umum ke Pasar dengan bangunan semi permanen terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ck6,Pasar dengan bangunan semi permanen terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ck7,Kemudahan untuk mencapai Pasar dengan bangunan semi permanen terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207dk2,Jumlah sarana dan prasarana ekonomi: Pasar tanpa bangunan,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207dk3,Jarak ke Pasar tanpa bangunan terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207dk4,Biaya transportasi ke Pasar tanpa bangunan terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207dk5,Ada transportasi umum ke Pasar tanpa bangunan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207dk6,Pasar tanpa bangunan terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207dk7,Kemudahan untuk mencapai Pasar tanpa bangunan terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207ek2,Jumlah sarana dan prasarana ekonomi: Minimarket/swalayan/supermarket,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207ek3,Jarak ke Minimarket/swalayan/supermarket terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207ek4,Biaya transportasi ke Minimarket/swalayan/supermarket terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ek5,Ada transportasi umum ke Minimarket/swalayan/supermarket terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ek6,Minimarket/swalayan/supermarket terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ek7,Kemudahan untuk mencapai Minimarket/swalayan/supermarket terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207fk2,Jumlah sarana dan prasarana ekonomi: Restoran/rumah makan,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207fk3,Jarak ke Restoran/rumah makan terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207fk4,Biaya transportasi ke Restoran/rumah makan terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207fk5,Ada transportasi umum ke Restoran/rumah makan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207fk6,Restoran/rumah makan terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207fk7,Kemudahan untuk mencapai Restoran/rumah makan terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207gk2,Jumlah sarana dan prasarana ekonomi: Warung/kedai makanan minuman,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207gk3,Jarak ke Warung/kedai makanan minuman terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207gk4,Biaya transportasi ke Warung/kedai makanan minuman terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207gk5,Ada transportasi umum ke Warung/kedai makanan minuman terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207gk6,Warung/kedai makanan minuman terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207gk7,Kemudahan untuk mencapai Warung/kedai makanan minuman terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207hk2,Jumlah sarana dan prasarana ekonomi: Hotel,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207hk3,Jarak ke Hotel terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207hk4,Biaya transportasi ke Hotel terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207hk5,Ada transportasi umum ke Hotel terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207hk6,Hotel terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207hk7,Kemudahan untuk mencapai Hotel terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207ik2,Jumlah sarana dan prasarana ekonomi: Penginapan: hostel/motel/losmen/wisma,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207ik3,Jarak ke Penginapan: hostel/motel/losmen/wisma terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207ik4,Biaya transportasi ke Penginapan: hostel/motel/losmen/wisma terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ik5,Ada transportasi umum ke Penginapan: hostel/motel/losmen/wisma terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ik6,Penginapan: hostel/motel/losmen/wisma terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207ik7,Kemudahan untuk mencapai Penginapan: hostel/motel/losmen/wisma terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1207jk2,Jumlah sarana dan prasarana ekonomi: Toko/warung kelontong,numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1207jk3,Jarak ke Toko/warung kelontong terdekat (km),string,-,questionnaire_label+dta
+12:EKONOMI,r1207jk4,Biaya transportasi ke Toko/warung kelontong terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207jk5,Ada transportasi umum ke Toko/warung kelontong terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207jk6,Toko/warung kelontong terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1207jk7,Kemudahan untuk mencapai Toko/warung kelontong terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1208a,Fasilitas kredit yang diterima warga desa/kelurahan: Kredit Usaha Rakyat (KUR),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1208b,Fasilitas kredit yang diterima warga desa/kelurahan: Kredit Ketahanan Pangan dan Energi (KPP-E),categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1208c,Fasilitas kredit yang diterima warga desa/kelurahan: Kredit Usaha Kecil (KUK),categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1208d,Fasilitas kredit yang diterima warga desa/kelurahan: Kelompok Usaha Bersama (KUBE),categorical,7:Ada;8:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209ak2,Keberadaan sarana penunjang ekonomi: Baitul Maal Wa Tamwil (BMT),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209ak3,Jarak ke Baitul Maal Wa Tamwil (BMT) terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1209ak4,Biaya transportasi ke Baitul Maal Wa Tamwil (BMT) terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ak5,Ada transportasi umum ke Baitul Maal Wa Tamwil (BMT) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ak6,Baitul Maal Wa Tamwil (BMT) terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ak7,Kemudahan untuk mencapai Baitul Maal Wa Tamwil (BMT) terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1209bk2,Keberadaan sarana penunjang ekonomi: Pegadaian,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209bk3,Jarak ke Pegadaian terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1209bk4,Biaya transportasi ke Pegadaian terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209bk5,Ada transportasi umum ke Pegadaian terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209bk6,Pegadaian terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209bk7,Kemudahan untuk mencapai Pegadaian terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1209ck2,Keberadaan sarana penunjang ekonomi: Anjungan Tunai Mandiri (ATM),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209ck3,Jarak ke Anjungan Tunai Mandiri (ATM) terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1209ck4,Biaya transportasi ke Anjungan Tunai Mandiri (ATM) terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ck5,Ada transportasi umum ke Anjungan Tunai Mandiri (ATM) terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ck6,Anjungan Tunai Mandiri (ATM) terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ck7,Kemudahan untuk mencapai Anjungan Tunai Mandiri (ATM) terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1209dk2,Keberadaan sarana penunjang ekonomi: Bengkel mobil/motor,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209dk3,Jarak ke Bengkel mobil/motor terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1209dk4,Biaya transportasi ke Bengkel mobil/motor terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209dk5,Ada transportasi umum ke Bengkel mobil/motor terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209dk6,Bengkel mobil/motor terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209dk7,Kemudahan untuk mencapai Bengkel mobil/motor terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1209ek2,Keberadaan sarana penunjang ekonomi: Salon Kecantikan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209ek3,Jarak ke Salon Kecantikan terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1209ek4,Biaya transportasi ke Salon Kecantikan terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ek5,Ada transportasi umum ke Salon Kecantikan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ek6,Salon Kecantikan terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209ek7,Kemudahan untuk mencapai Salon Kecantikan terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1209fk2,Keberadaan sarana penunjang ekonomi: Agen Tiket/Travel/Biro Perjalanan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209fk3,Jarak ke Agen Tiket/Travel/Biro Perjalanan terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1209fk4,Biaya transportasi ke Agen Tiket/Travel/Biro Perjalanan terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209fk5,Ada transportasi umum ke Agen Tiket/Travel/Biro Perjalanan terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209fk6,Agen Tiket/Travel/Biro Perjalanan terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209fk7,Kemudahan untuk mencapai Agen Tiket/Travel/Biro Perjalanan terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+12:EKONOMI,r1209gk2,Keberadaan sarana penunjang ekonomi: Agen Bank,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+12:EKONOMI,r1209gk3,Jarak ke Agen Bank terdekat (km),numeric,numeric,questionnaire_label+dta
+12:EKONOMI,r1209gk4,Biaya transportasi ke Agen Bank terdekat < Rp 500 ribu,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209gk5,Ada transportasi umum ke Agen Bank terdekat,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209gk6,Agen Bank terdekat ditempuh dengan berjalan kaki < 4 jam,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+12:EKONOMI,r1209gk7,Kemudahan untuk mencapai Agen Bank terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+13:KEAMANAN,r1301a,Kejadian perkelahian massal di desa kelurahan selama setahun terakhir,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b1k2,Jumlah kejadian perkelahian massal: Antar kelompok masyarakat,numeric,numeric,questionnaire_label+dta
+13:KEAMANAN,r1301b1k3,Korban meninggal akibat perkelahian massal: Antar kelompok masyarakat,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b1k4,Korban luka-luka akibat perkelahian massal: Antar kelompok masyarakat,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b1k5,Penyebab perkelahian massal antar kelompok masyarakat,categorical,"1:Harta;2:Kekuasaan;4:Asmara;8:Ideologi/kepercayaan;16:Keramaian (olah raga, hiburan, dll.);32:Ketidakpuasan atas kebijakan/pelayanan;64:Lainnya;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+13:KEAMANAN,r1301b2k2,Jumlah kejadian perkelahian massal: Kelompok masyarakat antar desa/kelurahan,numeric,numeric,questionnaire_label+dta
+13:KEAMANAN,r1301b2k3,Korban meninggal akibat perkelahian massal: Kelompok masyarakat antar desa/kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b2k4,Korban luka-luka akibat perkelahian massal: Kelompok masyarakat antar desa/kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b2k5,Penyebab perkelahian massal kelompok masyarakat antar desa kelurahan,categorical,"1:Harta;2:Kekuasaan;4:Asmara;8:Ideologi/kepercayaan;16:Keramaian (olah raga, hiburan, dll.);32:Ketidakpuasan atas kebijakan/pelayanan;64:Lainnya;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+13:KEAMANAN,r1301b3k2,Jumlah kejadian perkelahian massal: Kelompok masyarakat dengan aparat keamanan,numeric,numeric,questionnaire_label+dta
+13:KEAMANAN,r1301b3k3,Korban meninggal akibat perkelahian massal: Kelompok masyarakat dengan aparat keamanan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b3k4,Korban luka-luka akibat perkelahian massal: Kelompok masyarakat dengan aparat keamanan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b3k5,Penyebab perkelahian massal kelompok masyarakat dengan aparat keamanan,categorical,"1:Harta;2:Kekuasaan;4:Asmara;8:Ideologi/kepercayaan;16:Keramaian (olah raga, hiburan, dll.);32:Ketidakpuasan atas kebijakan/pelayanan;64:Lainnya;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+13:KEAMANAN,r1301b4k2,Jumlah kejadian perkelahian massal: Kelompok masyarakat dengan aparat pemerintah,numeric,numeric,questionnaire_label+dta
+13:KEAMANAN,r1301b4k3,Korban meninggal akibat perkelahian massal: Kelompok masyarakat dengan aparat pemerintah,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b4k4,Korban luka-luka akibat perkelahian massal: Kelompok masyarakat dengan aparat pemerintah,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b4k5,Penyebab perkelahian massal kelompok masyarakat dengan aparat pemerintah,categorical,"1:Harta;2:Kekuasaan;4:Asmara;8:Ideologi/kepercayaan;16:Keramaian (olah raga, hiburan, dll.);32:Ketidakpuasan atas kebijakan/pelayanan;64:Lainnya;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+13:KEAMANAN,r1301b5k2,Jumlah kejadian perkelahian massal: Pelajar/mahasiswa,numeric,numeric,questionnaire_label+dta
+13:KEAMANAN,r1301b5k3,Korban meninggal akibat perkelahian massal: Pelajar/mahasiswa,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b5k4,Korban luka-luka akibat perkelahian massal: Pelajar/mahasiswa,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b5k5,Penyebab perkelahian massal pelajar mahasiswa,categorical,"1:Harta;2:Kekuasaan;4:Asmara;8:Ideologi/kepercayaan;16:Keramaian (olah raga, hiburan, dll.);32:Ketidakpuasan atas kebijakan/pelayanan;64:Lainnya;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+13:KEAMANAN,r1301b6k2,Jumlah kejadian perkelahian massal: Antar suku,numeric,numeric,questionnaire_label+dta
+13:KEAMANAN,r1301b6k3,Korban meninggal akibat perkelahian massal: Antar suku,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b6k4,Korban luka-luka akibat perkelahian massal: Antar suku,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b6k5,Penyebab perkelahian massal antar suku,categorical,"1:Harta;2:Kekuasaan;4:Asmara;8:Ideologi/kepercayaan;16:Keramaian (olah raga, hiburan, dll.);32:Ketidakpuasan atas kebijakan/pelayanan;64:Lainnya;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+13:KEAMANAN,r1301b7k2,Jumlah kejadian perkelahian massal: Lainnya,numeric,numeric,questionnaire_label+dta
+13:KEAMANAN,r1301b7k3,Korban meninggal akibat perkelahian massal: Lainnya,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b7k4,Korban luka-luka akibat perkelahian massal: Lainnya,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1301b7k5,Penyebab perkelahian massal lainnya,categorical,"1:Harta;2:Kekuasaan;4:Asmara;8:Ideologi/kepercayaan;16:Keramaian (olah raga, hiburan, dll.);32:Ketidakpuasan atas kebijakan/pelayanan;64:Lainnya;[multi-select: value is the sum of the codes chosen]",questionnaire_vision+dta_bitmask
+13:KEAMANAN,r1302a,"Perkelahian massal yang paling sering terjadi di desa kelurahan (R1301b kolom (2) yang isiannya paling besar), apakah dapat diselesaikan didamaikan?",categorical,"1:Ya, semuanya;2:Ya, sebagian;3:Tidak",questionnaire_vision+dta
+13:KEAMANAN,r1302b,Upaya penyelesaian perkelahian massal dilakukan oleh: (Pilihan boleh lebih dari satu),string,-,layout_label+dta
+13:KEAMANAN,r1303a01k3,Tindak kejahatan yang terjadi selama setahun terakhir: Pencurian,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a01k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Pencurian,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a02k3,Tindak kejahatan yang terjadi selama setahun terakhir: Pencurian dengan kekerasan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a02k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Pencurian dengan kekerasan,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a03k3,Tindak kejahatan yang terjadi selama setahun terakhir: Penipuan/penggelapan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a03k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Penipuan/penggelapan,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a04k3,Tindak kejahatan yang terjadi selama setahun terakhir: Penganiayaan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a04k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Penganiayaan,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a05k3,Tindak kejahatan yang terjadi selama setahun terakhir: Pembakaran,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a05k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Pembakaran,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a06k3,Tindak kejahatan yang terjadi selama setahun terakhir: Perkosaan/kejahatan terhadap kesusilaan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a06k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Perkosaan/kejahatan terhadap kesusilaan,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a07k3,Tindak kejahatan yang terjadi selama setahun terakhir: Penyalahgunaan/peredaran narkoba,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a07k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Penyalahgunaan/peredaran narkoba,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a08k3,Tindak kejahatan yang terjadi selama setahun terakhir: Perjudian,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a08k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Perjudian,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a09k3,Tindak kejahatan yang terjadi selama setahun terakhir: Pembunuhan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a09k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Pembunuhan,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a10k3,Tindak kejahatan yang terjadi selama setahun terakhir: Perdagangan orang (trafficking),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a10k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Perdagangan orang (trafficking),categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303a11k3,Tindak kejahatan yang terjadi selama setahun terakhir: Korupsi,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1303a11k4,Kecenderungan tindak kejahatan dibanding setahun yang lalu: Korupsi,categorical,1:Menurun;2:Sama saja;3:Meningkat,questionnaire_vision+dta
+13:KEAMANAN,r1303b,Tindak kejahatan yang paling sering terjadi,categorical,1:Pencurian;2:Pencurian dengan kekerasan;3:Penipuan/penggelapan;4:Penganiayaan;5:Pembakaran;6:Perkosaan/kejahatan terhadap kesusilaan;7:Penyalahgunaan/peredaran narkoba;8:Perjudian;9:Pembunuhan;10:Perdagangan orang (trafficking);11:Korupsi,questionnaire_vision+dta
+13:KEAMANAN,r1304a,Kegiatan warga untuk menjaga keamanan lingkungan: Pembangunan/pemeliharaan pos keamanan lingkungan,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+13:KEAMANAN,r1304b,Kegiatan warga untuk menjaga keamanan lingkungan: Pembentukan/pengaturan regu keamanan,categorical,3:Ya;4:Tidak,questionnaire_vision+dta
+13:KEAMANAN,r1304c,Kegiatan warga untuk menjaga keamanan lingkungan: Penambahan jumlah anggota hansip/linmas,categorical,5:Ya;6:Tidak,questionnaire_vision+dta
+13:KEAMANAN,r1304d,Kegiatan warga untuk menjaga keamanan lingkungan: Pelaporan tamu yang menginap lebih dari 24 jam ke aparat lingkungan,categorical,7:Ya;8:Tidak,questionnaire_vision+dta
+13:KEAMANAN,r1304e,Kegiatan warga untuk menjaga keamanan lingkungan: Pengaktifan sistem keamanan lingkungan berasal dari inisiatif warga,categorical,1:Ya;2:Tidak,questionnaire_vision+dta
+13:KEAMANAN,r1305,Jumlah anggota linmas hansip di desa kelurahan (orang),numeric,numeric,layout_label+dta
+13:KEAMANAN,r1306a,Keberadaan pos polisi (termasuk kantor polisi),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1306b1,Jumlah pos polisi (termasuk kantor polisi) yang digunakan,numeric,numeric,layout_label+dta
+13:KEAMANAN,r1306b2,Jumlah pos polisi (termasuk kantor polisi) yang tidak digunakan,numeric,numeric,layout_label+dta
+13:KEAMANAN,r1306c1,Perkiraan jarak ke pos polisi (termasuk kantor polisi) terdekat (km),numeric,numeric,layout_label+dta
+13:KEAMANAN,r1306c2,Kemudahan untuk mencapai pos polisi (termasuk kantor polisi) terdekat,categorical,1:Sangat mudah;2:Mudah;3:Sulit;4:Sangat sulit,questionnaire_vision+dta
+13:KEAMANAN,r1307ak2,Jumlah korban bunuh diri laki-laki (termasuk usaha bunuh diri) yang terjadi di desa kelurahan selama setahun terakhir (orang),numeric,numeric,layout_label+dta
+13:KEAMANAN,r1307ak3,Jumlah korban bunuh diri perempuan (termasuk usaha bunuh diri) yang terjadi di desa kelurahan selama setahun terakhir (orang),numeric,numeric,layout_label+dta
+13:KEAMANAN,r1307bk2,Jumlah korban pembunuhan laki-laki yang terjadi di desa kelurahan selama setahun terakhir (orang),numeric,numeric,layout_label+dta
+13:KEAMANAN,r1307bk3,Jumlah korban pembunuhan perempuan yang terjadi di desa kelurahan selama setahun terakhir (orang),numeric,numeric,layout_label+dta
+13:KEAMANAN,r1308a,Keberadaan lokasi berkumpul anak jalanan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1308b,Keberadaan tempat mangkal tinggal gelandangan pengemis,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+13:KEAMANAN,r1309,Keberadaan lokalisasi lokasi tempat mangkal Pekerja Seks Komersial (PSK),categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+14:KEUANGAN DAN ASET DESA,r1401a,Keberadaan sistem informasi desa,categorical,"1:Ada, diperbaharui;2:Ada, tidak diperbaharui;3:Tidak ada",questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1401b_bln,Terakhir sistem informasi desa diperbaharui bulan,numeric,numeric,questionnaire_vision+dta_count
+14:KEUANGAN DAN ASET DESA,r1401b_thn,Terakhir sistem informasi desa diperbaharui tahun,numeric,numeric,questionnaire_vision+dta_count
+14:KEUANGAN DAN ASET DESA,r1401c,Pembangunan sistem keuangan desa,categorical,"1:Ada, diperbaharui;2:Ada, tidak diperbaharui;3:Tidak ada",questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402a,Jumlah Badan Usaha Milik Desa (BUMDes),numeric,numeric,layout_label+dta
+14:KEUANGAN DAN ASET DESA,r1402b,Tanah kas desa ulayat,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402c,Tambatan Perahu,categorical,3:Ada;4:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402d,"Pasar desa (pasar hewan, pelelangan ikan, pelelangan hasil pertanian, dll.)",categorical,5:Ada;6:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402e,"Bangunan milik desa (balai desa, balai rakyat, dll.)",categorical,7:Ada;8:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402f,Hutan milik desa,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402g,Mata air milik desa,categorical,3:Ada;4:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402h,Tempat wisata pemandian umum,categorical,5:Ada;6:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1402i,Aset desa lainnya,categorical,7:Ada;8:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1403a1,Rencana Pembangunan Jangka Menengah Desa (RPJM Desa),categorical,1:Ada;2:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1403a2_1,Periode RPJM Desa yang berlaku mulai,numeric,numeric,questionnaire_vision+dta_count
+14:KEUANGAN DAN ASET DESA,r1403a2_2,Periode RPJM Desa yang berlaku hingga,numeric,numeric,questionnaire_vision+dta_count
+14:KEUANGAN DAN ASET DESA,r1403b,Rencana Kerja Pemerintah Desa (RKP Desa) tahun 2021,categorical,3:Ada;4:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1403c,Jumlah peraturan desa tahun 2020,string,-,layout_label+dta
+14:KEUANGAN DAN ASET DESA,r1403d,Jumlah peraturan kepala desa tahun 2020,string,-,layout_label+dta
+14:KEUANGAN DAN ASET DESA,r1404a,Keberadaan kerjasama antar desa tahun 2020,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1404b,Keberadaan kerjasama desa dengan pihak ketiga tahun 2020,categorical,3:Ada;4:Tidak ada,questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1405,Keberadaan pendamping lokal desa,categorical,"1:Ada, aktif;2:Ada, tidak aktif;3:Tidak ada",questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1406a,Keberadaan kader pembangunan manusia (KPM),categorical,"1:Ada, aktif;2:Ada, tidak aktif;3:Tidak ada",questionnaire+dta
+14:KEUANGAN DAN ASET DESA,r1406b,"Jika ada, apakah ada KPM yang mendapatkan pembinaan dari pemerintah kabupaten kota",categorical,1:Ada;2:Tidak ada,questionnaire+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501ak2,Penyaluran dana desa BLT (Tiga bulan pertama),categorical,1:Ada;2:Tidak ada,questionnaire+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501ak3,Jumlah keluarga yang menerima BLT (Tiga bulan pertama),string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501ak4,Nilai BLT (Tiga bulan pertama) setiap keluarga,string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501ak5,Persentase jumlah dana BLT (Tiga bulan pertama) terhadap total dana desa,string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501bk2,Penyaluran dana desa BLT (Tiga bulan kedua),categorical,1:Ada;2:Tidak ada,questionnaire+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501bk3,Jumlah keluarga yang menerima BLT (Tiga bulan kedua),string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501bk4,Nilai BLT (Tiga bulan kedua) setiap keluarga,string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501bk5,Persentase jumlah dana BLT (Tiga bulan kedua) terhadap total dana desa,string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501ck2,Penyaluran dana desa padat karya tunai desa,categorical,1:Ada;2:Tidak ada,questionnaire+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501ck3,Jumlah keluarga yang menerima padat karya tunai desa,string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1501ck5,Persentase jumlah dana padat karya tunai desa terhadap total dana desa,string,-,layout_label+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_1,Paket layanan terkait stunting di desa selama tahun 2020: Kegiatan posyandu,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_1a,Paket layanan terkait stunting di desa selama tahun 2020: Pemberian Makanan Tambahan (PMT)/penyuluhan,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_1b,Paket layanan terkait stunting di desa selama tahun 2020: Pelatihan kader,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_1c,Paket layanan terkait stunting di desa selama tahun 2020: Insentif kader,categorical,7:Ada;8:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_1d,Paket layanan terkait stunting di desa selama tahun 2020: Lain-lain,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_2,Paket layanan terkait stunting di desa selama tahun 2020: Kelas ibu hamil,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_3,Paket layanan terkait stunting di desa selama tahun 2020: Kelas ibu balita,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_4,Paket layanan terkait stunting di desa selama tahun 2020: PMT ibu hamil Kurang Energi Kronis (KEK)/Resiko Tinggi (RESTI) dari keluarga miskin,categorical,7:Ada;8:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_5,Paket layanan terkait stunting di desa selama tahun 2020: Akses air minum aman,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_6,Paket layanan terkait stunting di desa selama tahun 2020: Akses jamban sehat,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_7,Paket layanan terkait stunting di desa selama tahun 2020: Jaminan Kesehatan untuk ibu hamil dari keluarga miskin,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_8,Paket layanan terkait stunting di desa selama tahun 2020: Jaminan Kesehatan untuk anak baduta dari keluarga miskin,categorical,7:Ada;8:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_9,Paket layanan terkait stunting di desa selama tahun 2020: Akta kelahiran untuk bayi dari keluarga miskin,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_10,Paket layanan terkait stunting di desa selama tahun 2020: Kelas pengasuhan,categorical,3:Ada;4:Tidak ada,questionnaire_vision+dta
+15:PERLINDUNGAN SOSIAL DAN STUNTING,r1502_11,Paket layanan terkait stunting di desa selama tahun 2020: Pemanfaatan pekarangan keluarga dan tanah desa,categorical,5:Ada;6:Tidak ada,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601ak2,Keberadaan : Kepala Desa Lurah,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601ak3,Umur Kepala Desa Lurah,string,-,layout_label+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601ak4,Jenis kelamin Kepala Desa Lurah,categorical,1:Laki-laki;2:Perempuan,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601ak5,Pendidikan tertinggi yang ditamatkan Kepala Desa Lurah,categorical,1:Tidak pernah sekolah;2:Tidak tamat SD/Sederajat;3:Tamat SD/Sederajat;4:SMP/Sederajat;5:SMU/Sederajat;6:Akademi/DIII;7:Diploma IV/S1;8:S2;9:S3,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601bk2,Keberadaan : Sekretaris Desa Sekretaris Kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601bk3,Umur Sekretaris Desa Sekretaris Kelurahan,string,-,layout_label+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601bk4,Jenis kelamin Sekretaris Desa Sekretaris Kelurahan,categorical,1:Laki-laki;2:Perempuan,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1601bk5,Pendidikan tertinggi yang ditamatkan Sekretaris Desa Sekretaris Kelurahan,categorical,1:Tidak pernah sekolah;2:Tidak tamat SD/Sederajat;3:Tamat SD/Sederajat;4:SMP/Sederajat;5:SMU/Sederajat;6:Akademi/DIII;7:Diploma IV/S1;8:S2;9:S3,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1602a,Jumlah aparatur pemerintahan: Sekretariat Desa,string,-,layout_label+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1602b,Jumlah aparatur pemerintahan: Pelaksana Teknis,string,-,layout_label+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1602c,"Jumlah aparatur pemerintahan: Pelaksana Kewilayahan (kadus, rt, rw, dll.)",numeric,numeric,layout_label+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1602d,"Jumlah aparatur pemerintahan: Pegawai desa lainnya (hansip, dll)",numeric,numeric,layout_label+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1603a,Keberadaan Badan Permusyawaratan Desa Lembaga Musyawarah Kelurahan,categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1603b,"Jika R1603a terisi ada, maka keberadaan anggota perempuan",categorical,1:Ada;2:Tidak ada,questionnaire_vision+dta
+16:KETERANGAN APARATUR PEMERINTAHAN DESA/KELURAHAN,r1603c,Jumlah kegiatan musyawarah desa kelurahan yang dilakukan selama tahun 2020,string,-,layout_label+dta

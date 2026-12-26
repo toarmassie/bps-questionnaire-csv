@@ -1,0 +1,5 @@
+.DS_Store
+# Microdata must never be committed here
+*.dta
+*.sav
+*.dbf

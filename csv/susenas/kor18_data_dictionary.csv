@@ -1,0 +1,360 @@
+module,var_name,label,type,values
+rt,r101,Provinsi,categorical,-
+rt,r102,Kabupaten/Kota,categorical,-
+rt,r105,Klasifikasi Desa/Kelurahan,categorical,1:Perkotaan;2:Perdesaan
+rt,nuinfort,Nama dan No. urut pemberi informasi Blok XIV. Akses terhadap Makanan,numeric,-
+rt,r1401,"Selama setahun terakhir, apakah Anda/ART lainnya khawatir tidak akan memiliki cukup makanan untuk disantap karena kurangnya uang atau sumber daya lainnya?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,r1402,"Selama setahun terakhir, apakah ada saat di mana Anda/ART lainnya tidak dapat menyantap makanan sehat dan bergizi karena kurangnya uang atau sumber daya lainnya?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,r1403,"Selama setahun terakhir, apakah Anda/ART lainnya hanya menyantap sedikit jenis makanan karena tidak memiliki uang atau sumber daya lainnya?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,r1404,"Selama setahun terakhir, apakah Anda/ART lainnya pernah melewatkan makan pada suatu hari tertentu karena tidak memiliki uang atau sumber daya lain yang cukup untuk mendapatkan makanan?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,r1405,"Selama setahun terakhir, apakah Anda/ART lainnya makan lebih sedikit daripada seharusnya karena kurangnya uang atau sumber daya lainnya?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,r1406,"Selama setahun terakhir, apakah rumah tangga kehabisan makanan karena kurangnya uang atau sumber daya lainnya?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,r1407,"Selama setahun terakhir, apakah Anda/ART lainnya merasa lapar tapi tidak makan karena kurangnya uang atau sumber daya lainnya untuk mendapatkan makanan?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,r1408,"Selama setahun terakhir, apakah Anda/ART lainnya tidak makan seharian karena kurangnya uang atau sumber daya lainnya?",categorical,1:Ya;5:Tidak;8:Tidak tahu;9:Menolak menjawab
+rt,nuinfort1,Nama dan No. urut pemberi informasi Blok XV. Keterangan Perumahan,numeric,-
+rt,r1501a,"A. Berapa jumlah rumah tangga yang tinggal di dalam bangunan sensus/rumah ini? (Isikan 7, jika terdapat 7 rumah tangga atau lebih)",numeric,0-7
+rt,r1501b,"B. Berapa jumlah keluarga yang tinggal di dalam bangunan sensus/rumah ini? (Isikan 7, jika terdapat 7 keluarga atau lebih)",numeric,0-7
+rt,r1502,Apa status kepemilikan bangunan tempat tinggal yang ditempati?,categorical,1:Milik sendiri;2:Kontrak/sewa;3:Bebas sewa;4:Dinas;5:Lainnya
+rt,r1503,Apa jenis bukti kepemilikan tanah bangunan tempat tinggal ini?,categorical,"1:Sertifikat Hak Milik (SHM) atas nama ART;2:SHM bukan atas nama ART dengan perjanjian pemanfaatan tertulis;3:SHM bukan atas nama ART tanpa perjanjian pemanfaatan tertulis;4:Sertifikat selain SHM (SHGB, SHSRS);5:Surat bukti lainnya (Girik, Letter C, dll);6:Tidak punya"
+rt,r1504,Berapa luas lantai rumah bangunan tempat tinggal? (Bulatkan dalam meter persegi),numeric,numeric
+rt,r1505,"Apakah kepala rumah tangga/pasangannya/anaknya memiliki rumah lain, selain rumah yang ditempati saat ini?",categorical,1:Ya;5:Tidak
+rt,r1506,"Berapa jumlah ruang tidur di rumah tangga ini? (Isikan 7, jika terdapat 7 ruangan atau lebih)",numeric,0-7
+rt,r1507,Apakah bahan bangunan utama atap rumah terluas?,categorical,1:Beton;2:Genteng;3:Asbes;4:Seng;5:Bambu;6:Kayu/sirap;7:Jerami/ijuk/daun-daunan/rumbia;8:Lainnya
+rt,r1508,Apakah bahan bangunan utama dinding rumah terluas?,categorical,1:Tembok;2:Plesteran anyaman bambu/kawat;3:Kayu/papan;4:Anyaman bambu;5:Batang kayu;6:Bambu;7:Lainnya
+rt,r1509,Apakah bahan bangunan utama lantai rumah terluas?,categorical,1:Marmer/granit;2:Keramik;3:Parket/vinil/karpet;4:Ubin/tegel/teraso;5:Kayu/papan;6:Semen/bata merah;7:Bambu;8:Tanah;9:Lainnya
+rt,r1510a,A. Apakah memiliki fasilitas tempat buang air besar dan siapa saja yang menggunakan?,categorical,"1:Ada, digunakan hanya ART sendiri;2:Ada, digunakan bersama ART rumah tangga tertentu;3:Ada di MCK umum/siapapun menggunakan;4:Ada, ART tidak menggunakan;5:Tidak ada fasilitas"
+rt,r1510b,"B. (Jika 1510.A = 1 atau 2), Apakah jenis kloset yang digunakan?",categorical,1:Leher angsa;2:Plengsengan dengan tutup;3:Plengsengan tanpa tutup;4:Cemplung/cubluk
+rt,r1510c,"C. (Jika 1510.B = 1), Berapa jumlah kloset leher angsa yang dimiliki rumah tangga? (Isikan 7, jika terdapat 7 buah atau lebih)",numeric,0-7
+rt,r1510d,D. Dimanakah tempat pembuangan akhir tinja?,categorical,1:Tangki septik;2:IPAL;3:Kolam/sawah/sungai/danau/laut;4:Lubang tanah;5:Pantai/tanah lapang/kebun;6:Lainnya
+rt,r1510e,E. Sudah berapa lama tangki septik ini dibuat/dibangun? (tahun),numeric,numeric;98:Tidak tahu
+rt,r1510f,"F. Dalam 5 tahun terakhir, berapa kali tangki septik ini dikosongkan/dilakukan penyedotan? (Isikan 6, jika 6 kali atau lebih)",categorical,"1-6:jumlah kali (Isikan 6, jika 6 kali atau lebih);7:Tidak pernah;8:Tidak tahu"
+rt,r1511a,A. Apa sumber air utama yang digunakan rumah tangga untuk minum?,categorical,1:Air kemasan bermerk;2:Air isi ulang;3:Leding;4:Sumur bor/pompa;5:Sumur terlindung;6:Sumur tak terlindung;7:Mata air terlindung;8:Mata air tak terlindung;9:Air permukaan seperti (sungai/danau/waduk/kolam/irigasi);10:Air hujan;11:Lainnya
+rt,r1511b,"B. [Jika 1511.A = 4, 5, 6, 7, atau 8 (sumur/pompa/mata air)], Berapa jarak ke tempat penampungan limbah/kotoran/tinja terdekat?",categorical,1:< 10 m;2:>= 10 m;8:Tidak tahu
+rt,r1512a,A. Di manakah lokasi sumber/fasilitas air minum tersebut?,categorical,1:Di rumah/kawasan dalam pagar rumah;2:Di luar kawasan pagar rumah
+rt,r1512b,B. Berapa jarak dari rumah ke sumber/fasilitas air minum? (meter),numeric,numeric;998:Tidak tahu
+rt,r1512c,C. Berapa lama waktu yang dibutuhkan untuk mengambil air ke sumber/fasilitas air sampai kembali lagi ke rumah? (menit),numeric,numeric;998:Tidak tahu
+rt,r1513,"Dalam setahun terakhir, apakah rumah tangga pernah mengalami kekurangan air minum untuk kebutuhan rumah tangga selama minimal 24 jam?",categorical,1:Ya;5:Tidak;8:Tidak tahu
+rt,r1514a,Bagaimana kondisi fisik air baku untuk minum menurut Anda? A. Keruh,categorical,1:Ya;5:Tidak
+rt,r1514b,Bagaimana kondisi fisik air baku untuk minum menurut Anda? B. Berwarna,categorical,1:Ya;5:Tidak
+rt,r1514c,Bagaimana kondisi fisik air baku untuk minum menurut Anda? C. Berasa,categorical,1:Ya;5:Tidak
+rt,r1514d,Bagaimana kondisi fisik air baku untuk minum menurut Anda? D. Berbusa,categorical,1:Ya;5:Tidak
+rt,r1514e,Bagaimana kondisi fisik air baku untuk minum menurut Anda? E. Berbau,categorical,1:Ya;5:Tidak
+rt,r1515,Bagaimanakah biasanya cara memperoleh air minum?,categorical,1:Membeli;5:Tidak membeli
+rt,r1516a,A. Apa sumber air utama yang digunakan rumah tangga untuk memasak/mandi/cuci/dll?,categorical,1:Air kemasan bermerk;2:Air isi ulang;3:Leding;4:Sumur bor/pompa;5:Sumur terlindung;6:Sumur tak terlindung;7:Mata air terlindung;8:Mata air tak terlindung;9:Air permukaan seperti (sungai/danau/waduk/kolam/irigasi);10:Air hujan;11:Lainnya
+rt,r1516b,"B. [Jika 1516.A = 4, 5, 6, 7, atau 8 (sumur/pompa/mata air)] Berapa jauh jarak ke tempat penampungan limbah/kotoran/tinja terdekat?",categorical,1:< 10 m;2:>= 10 m;8:Tidak tahu
+rt,r1517a,A. Bolehkah saya melihat tempat di mana anggota rumah tangga Anda biasa mencuci tangan?,categorical,"1:Ya, di dalam rumah;2:Ya, di luar rumah;3:Tidak ada tempat cuci tangan;4:Tidak diizinkan melihat"
+rt,r1517b,"B. Amati ketersediaan air di tempat mencuci tangan! Verifikasi dengan memeriksa kran/pompa atau baskom, ember, wadah air atau sejenisnya.",categorical,1:Tersedia air mengalir;2:Tersedia air tidak mengalir;3:Tidak tersedia air
+rt,r1517c,"C. Cek ketersediaan sabun, deterjen, atau cairan antiseptik di tempat mencuci tangan!",categorical,1:Tersedia sabun khusus cuci tangan;2:Tersedia cairan antiseptik;3:Tersedia sabun mandi;4:Tersedia sabun cuci pakaian/deterjen;5:Tersedia sabun cuci piring;6:Tidak ada
+rt,r1518a,A. Apakah sumber utama penerangan rumah tangga ini?,categorical,1:Listrik PLN dengan meteran;2:Listrik PLN tanpa meteran;3:Listrik non PLN;4:Bukan listrik
+rt,r1518b1,B. Berapa daya terpasang di rumah ini? (Isikan daya untuk setiap meteran yang terpasang) Meteran 1,categorical,1:450 watt;2:900 watt;3:1.300 watt;4:2.200 watt;5:> 2.200 watt;8:Tidak tahu
+rt,r1518b2,B. Berapa daya terpasang di rumah ini? (Isikan daya untuk setiap meteran yang terpasang) Meteran 2,categorical,1:450 watt;2:900 watt;3:1.300 watt;4:2.200 watt;5:> 2.200 watt;8:Tidak tahu
+rt,r1518b3,B. Berapa daya terpasang di rumah ini? (Isikan daya untuk setiap meteran yang terpasang) Meteran 3,categorical,1:450 watt;2:900 watt;3:1.300 watt;4:2.200 watt;5:> 2.200 watt;8:Tidak tahu
+rt,r1519,Apakah jenis bahan bakar utama yang digunakan untuk memasak?,categorical,"1:Listrik;2:Elpiji 5,5 kg/blue gaz;3:Elpiji 12 kg;4:Elpiji 3 kg;5:Gas kota;6:Biogas;7:Minyak tanah;8:Briket;9:Arang;10:Kayu bakar;11:Lainnya;0:Tidak memasak di rumah"
+rt,r1520,"Dalam setahun terakhir, apakah rumah Bapak/Ibu pernah tergenang air lebih tinggi dari lutut orang dewasa (lebih dari 30 cm) setelah 2 (dua) jam hujan berhenti?",categorical,1:Ya;5:Tidak
+rt,r1601,"Dalam 4 bulan terakhir, apakah rumah tangga pernah membeli/menerima beras miskin (Raskin)/beras sejahtera (Rastra)?",categorical,1:Ya;5:Tidak
+rt,r1602a_k2,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: A. Berapa jumlah Raskin/Rastra yang dibeli (Kg)? Bulan Februari 2018",numeric,numeric
+rt,r1602a_k3,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: A. Berapa jumlah Raskin/Rastra yang dibeli (Kg)? Bulan Januari 2018",numeric,numeric
+rt,r1602a_k4,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: A. Berapa jumlah Raskin/Rastra yang dibeli (Kg)? Bulan Desember 2017",numeric,numeric
+rt,r1602a_k5,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: A. Berapa jumlah Raskin/Rastra yang dibeli (Kg)? Bulan November 2017",numeric,numeric
+rt,r1602b_k2,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: B. Berapa rupiah total yang dibayar? Bulan Februari 2018",numeric,numeric
+rt,r1602b_k3,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: B. Berapa rupiah total yang dibayar? Bulan Januari 2018",numeric,numeric
+rt,r1602b_k4,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: B. Berapa rupiah total yang dibayar? Bulan Desember 2017",numeric,numeric
+rt,r1602b_k5,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penerimaan Raskin/Rastra: B. Berapa rupiah total yang dibayar? Bulan November 2017",numeric,numeric
+rt,r1603,"Terakhir kali rumah tangga menerima Raskin/Rastra, bagaimana kualitas Raskin/Rastra yang diterima/dibeli?",categorical,1:Sangat baik;2:Baik;3:Cukup;4:Buruk;5:Sangat buruk
+rt,r1604,Apakah rumah tangga Bapak/Ibu pernah menjadi penerima Bantuan Pangan Non Tunai (BPNT)?,categorical,1:Ya;5:Tidak
+rt,r1605a_k2,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penggunaan BPNT: A. Apakah Bapak/Ibu mengetahui berapa nilai bantuan yang diterima? Bulan Februari 2018",categorical,"1:Ya, tuliskan;8:Tidak Tahu"
+rt,r1605a_k3,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penggunaan BPNT: A. Apakah Bapak/Ibu mengetahui berapa nilai bantuan yang diterima? Bulan Januari 2018",categorical,"1:Ya, tuliskan;8:Tidak Tahu"
+rt,r1605a_k4,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penggunaan BPNT: A. Apakah Bapak/Ibu mengetahui berapa nilai bantuan yang diterima? Bulan Desember 2017",categorical,"1:Ya, tuliskan;8:Tidak Tahu"
+rt,r1605a_k5,"Dalam 4 bulan terakhir, sebutkan informasi pembelian/penggunaan BPNT: A. Apakah Bapak/Ibu mengetahui berapa nilai bantuan yang diterima? Bulan November 2017",categorical,"1:Ya, tuliskan;8:Tidak Tahu"
+rt,r1605a1_k2,Nilai bantuan BPNT yang diterima (Rp). Bulan Februari 2018,numeric,numeric
+rt,r1605a1_k3,Nilai bantuan BPNT yang diterima (Rp). Bulan Januari 2018,numeric,numeric
+rt,r1605a1_k4,Nilai bantuan BPNT yang diterima (Rp). Bulan Desember 2017,numeric,numeric
+rt,r1605a1_k5,Nilai bantuan BPNT yang diterima (Rp). Bulan November 2017,numeric,numeric
+rt,r1605b_k2,B. Apakah BPNT tersebut digunakan untuk membeli bahan pangan? Bulan Februari 2018,categorical,1:Ya;5:Tidak
+rt,r1605b_k3,B. Apakah BPNT tersebut digunakan untuk membeli bahan pangan? Bulan Januari 2018,categorical,1:Ya;5:Tidak
+rt,r1605b_k4,B. Apakah BPNT tersebut digunakan untuk membeli bahan pangan? Bulan Desember 2017,categorical,1:Ya;5:Tidak
+rt,r1605b_k5,B. Apakah BPNT tersebut digunakan untuk membeli bahan pangan? Bulan November 2017,categorical,1:Ya;5:Tidak
+rt,r1605cib_2,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Februari 2018 - Beras (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cib_3,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Januari 2018 - Beras (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cib_4,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Desember 2017 - Beras (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cib_5,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan November 2017 - Beras (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605c2b_2,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Februari 2018 - Beras (ii) Berapa kuantitas bahan pangan yang dibeli (Kg),numeric,numeric
+rt,r1605c2b_3,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Januari 2018 - Beras (ii) Berapa kuantitas bahan pangan yang dibeli (Kg),numeric,numeric
+rt,r1605c2b_4,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Desember 2017 - Beras (ii) Berapa kuantitas bahan pangan yang dibeli (Kg),numeric,numeric
+rt,r1605c2b_5,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan November 2017 - Beras (ii) Berapa kuantitas bahan pangan yang dibeli (Kg),numeric,numeric
+rt,r1605cit_2,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Februari 2018 - Telur (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cit_3,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Januari 2018 - Telur (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cit_4,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Desember 2017 - Telur (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cit_5,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan November 2017 - Telur (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605c2t_2,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Februari 2018 - Telur (ii) Berapa kuantitas bahan pangan yang dibeli (Butir),numeric,numeric
+rt,r1605c2t_3,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Januari 2018 - Telur (ii) Berapa kuantitas bahan pangan yang dibeli (Butir),numeric,numeric
+rt,r1605c2t_4,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Desember 2017 - Telur (ii) Berapa kuantitas bahan pangan yang dibeli (Butir),numeric,numeric
+rt,r1605c2t_5,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan November 2017 - Telur (ii) Berapa kuantitas bahan pangan yang dibeli (Butir),numeric,numeric
+rt,r1605cil_2,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Februari 2018 - Lainnya (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cil_3,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Januari 2018 - Lainnya (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cil_4,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Desember 2017 - Lainnya (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605cil_5,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan November 2017 - Lainnya (i) Berapa total rupiah yang dibelanjakan (Rp),numeric,numeric
+rt,r1605c2l_2,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Februari 2018 - Lainnya (ii) Berapa kuantitas bahan pangan yang dibeli,numeric,numeric
+rt,r1605c2l_3,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Januari 2018 - Lainnya (ii) Berapa kuantitas bahan pangan yang dibeli,numeric,numeric
+rt,r1605c2l_4,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan Desember 2017 - Lainnya (ii) Berapa kuantitas bahan pangan yang dibeli,numeric,numeric
+rt,r1605c2l_5,C. Apa jenis bahan pangan yang dibeli menggunakan BPNT? Bulan November 2017 - Lainnya (ii) Berapa kuantitas bahan pangan yang dibeli,numeric,numeric
+rt,r1605d_k2,D. Di mana tempat membeli bahan pangan tersebut? Bulan Februari 2018,categorical,1:e-warong KUBE PKH;2:Kios/warung/toko agen bank;3:Rumah Pangan Kita;4:Kantor kelurahan/desa/Kecamatan;5:Kantor bank;6:Lainnya
+rt,r1605d_k3,D. Di mana tempat membeli bahan pangan tersebut? Bulan Januari 2018,categorical,1:e-warong KUBE PKH;2:Kios/warung/toko agen bank;3:Rumah Pangan Kita;4:Kantor kelurahan/desa/Kecamatan;5:Kantor bank;6:Lainnya
+rt,r1605d_k4,D. Di mana tempat membeli bahan pangan tersebut? Bulan Desember 2017,categorical,1:e-warong KUBE PKH;2:Kios/warung/toko agen bank;3:Rumah Pangan Kita;4:Kantor kelurahan/desa/Kecamatan;5:Kantor bank;6:Lainnya
+rt,r1605d_k5,D. Di mana tempat membeli bahan pangan tersebut? Bulan November 2017,categorical,1:e-warong KUBE PKH;2:Kios/warung/toko agen bank;3:Rumah Pangan Kita;4:Kantor kelurahan/desa/Kecamatan;5:Kantor bank;6:Lainnya
+rt,r1605e_k2,E. Berapa jauh jarak tempat membeli bahan pangan tersebut dari rumah? Bulan Februari 2018 (Km),numeric,numeric
+rt,r1605e_k3,E. Berapa jauh jarak tempat membeli bahan pangan tersebut dari rumah? Bulan Januari 2018 (Km),numeric,numeric
+rt,r1605e_k4,E. Berapa jauh jarak tempat membeli bahan pangan tersebut dari rumah? Bulan Desember 2017 (Km),numeric,numeric
+rt,r1605e_k5,E. Berapa jauh jarak tempat membeli bahan pangan tersebut dari rumah? Bulan November 2017 (Km),numeric,numeric
+rt,r1605f_k2,"F. Jika membeli beras [1605.C nilai (Rp) dan kuantitas (Kg) beras != 0], bagaimana kualitas beras yang dibeli? Bulan Februari 2018",categorical,1:Sangat baik;2:Baik;3:Cukup;4:Buruk;5:Sangat buruk
+rt,r1605f_k3,"F. Jika membeli beras [1605.C nilai (Rp) dan kuantitas (Kg) beras != 0], bagaimana kualitas beras yang dibeli? Bulan Januari 2018",categorical,1:Sangat baik;2:Baik;3:Cukup;4:Buruk;5:Sangat buruk
+rt,r1605f_k4,"F. Jika membeli beras [1605.C nilai (Rp) dan kuantitas (Kg) beras != 0], bagaimana kualitas beras yang dibeli? Bulan Desember 2017",categorical,1:Sangat baik;2:Baik;3:Cukup;4:Buruk;5:Sangat buruk
+rt,r1605f_k5,"F. Jika membeli beras [1605.C nilai (Rp) dan kuantitas (Kg) beras != 0], bagaimana kualitas beras yang dibeli? Bulan November 2017",categorical,1:Sangat baik;2:Baik;3:Cukup;4:Buruk;5:Sangat buruk
+rt,r1606i_k2,"Selama bulan Agustus 2016 - Februari 2017, berapa jumlah Program Indonesia Pintar (PIP) yang diterima? i. PIP SD/sederajat - Jumlah ART yang menerima",numeric,numeric
+rt,r1606i_k3,"Selama bulan Agustus 2016 - Februari 2017, berapa jumlah Program Indonesia Pintar (PIP) yang diterima? i. PIP SD/sederajat - Jumlah uang yang diterima (Rupiah)",numeric,numeric
+rt,r1606ii_k2,"Selama bulan Agustus 2016 - Februari 2017, berapa jumlah Program Indonesia Pintar (PIP) yang diterima? ii. PIP SMP/sederajat - Jumlah ART yang menerima",numeric,numeric
+rt,r1606ii_k3,"Selama bulan Agustus 2016 - Februari 2017, berapa jumlah Program Indonesia Pintar (PIP) yang diterima? ii. PIP SMP/sederajat - Jumlah uang yang diterima (Rupiah)",numeric,numeric
+rt,r1606iiik2,"Selama bulan Agustus 2016 - Februari 2017, berapa jumlah Program Indonesia Pintar (PIP) yang diterima? iii. PIP SM/sederajat - Jumlah ART yang menerima",numeric,numeric
+rt,r1606iiik3,"Selama bulan Agustus 2016 - Februari 2017, berapa jumlah Program Indonesia Pintar (PIP) yang diterima? iii. PIP SM/sederajat - Jumlah uang yang diterima (Rupiah)",numeric,numeric
+rt,r1607a,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang memiliki atau menerima jaminan sosial? (lingkari kode 1 jika ""ya"", kode 5 bila ""tidak"") A. Jaminan pensiun/veteran",categorical,1:Ya;5:Tidak
+rt,r1607b,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang memiliki atau menerima jaminan sosial? (lingkari kode 1 jika ""ya"", kode 5 bila ""tidak"") B. Jaminan hari tua",categorical,1:Ya;5:Tidak
+rt,r1607c,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang memiliki atau menerima jaminan sosial? (lingkari kode 1 jika ""ya"", kode 5 bila ""tidak"") C. Asuransi Kecelakaan kerja",categorical,1:Ya;5:Tidak
+rt,r1607d,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang memiliki atau menerima jaminan sosial? (lingkari kode 1 jika ""ya"", kode 5 bila ""tidak"") D. Jaminan/asuransi kematian",categorical,1:Ya;5:Tidak
+rt,r1607e,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang memiliki atau menerima jaminan sosial? (lingkari kode 1 jika ""ya"", kode 5 bila ""tidak"") E. Pesangon pemutusan hubungan kerja (PHK)",categorical,1:Ya;5:Tidak
+rt,r1608,Apakah rumah tangga ini menerima Kartu Perlindungan Sosial (KPS)/Kartu Keluarga Sejahtera (KKS)?,categorical,"1:Ya, dapat menunjukkan kartu;2:Ya, tidak dapat menunjukkan kartu;5:Tidak"
+rt,r1609,Apakah rumah tangga Anda pernah menjadi penerima Program Keluarga Harapan (PKH)?,categorical,1:Ya;5:Tidak
+rt,r1610a,A. Apakah rumah tangga Anda memiliki kartu PKH?,categorical,"1:Ya, dapat menunjukkan kartu;2:Ya, tidak dapat menunjukkan kartu;5:Tidak"
+rt,r1610b,B. Apakah saat ini rumah tangga Anda masih tercatat/menjadi penerima PKH?,categorical,1:Ya;5:Tidak;8:Tidak tahu
+rt,r1610c,C. Di mana rumah tangga Anda menerima bantuan PKH?,categorical,1:Kantor Pos;2:ATM;3:Kantor Bank;4:Agen Bank;5:Lainnya
+rt,r1611,"Dalam setahun terakhir, apakah rumah tangga Bapak/Ibu pernah menerima bantuan/bantuan sosial/subsidi dari pemerintah daerah?",categorical,1:Ya;5:Tidak
+rt,r1612a,A. Apakah rumah tangga Anda menerima bantuan sosial dari pemerintah daerah berupa bantuan tunai rutin?,categorical,1:Ya;5:Tidak
+rt,r1612a_i,Bantuan yang Diterima Setahun Terakhir (Rp): (i) Bantuan tunai rutin untuk anak,numeric,numeric
+rt,r1612a_ii,Bantuan yang Diterima Setahun Terakhir (Rp): (ii) Bantuan tunai rutin untuk lansia,numeric,numeric
+rt,r1612a_iii,Bantuan yang Diterima Setahun Terakhir (Rp): (iii) Bantuan tunai rutin untuk penyandang disabilitas,numeric,numeric
+rt,r1612a_iv,Bantuan yang Diterima Setahun Terakhir (Rp): (iv) Bantuan tunai rutin lainnya,numeric,numeric
+rt,r1612b,B. Apakah rumah tangga Anda menerima bantuan sosial dari pemerintah daerah berupa bantuan tunai tidak rutin?,categorical,1:Ya;5:Tidak
+rt,r1612b_i,Bantuan yang Diterima Setahun Terakhir (Rp): (i) Bantuan tunai tidak rutin,numeric,numeric
+rt,r1612c,C. Apakah rumah tangga Anda menerima bantuan sosial dari pemerintah daerah berupa bantuan tidak tunai?,categorical,1:Ya;5:Tidak
+rt,r1701a,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? A. Kredit Usaha Rakyat (KUR)",categorical,1:Ya;5:Tidak
+rt,r1701b,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? B. Kredit dari Bank Umum selain KUR",categorical,1:Ya;5:Tidak
+rt,r1701c,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? C. Kredit dari Bank Perkreditan Rakyat (BPR)",categorical,1:Ya;5:Tidak
+rt,r1701d,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? D. Kredit dari koperasi",categorical,1:Ya;5:Tidak
+rt,r1701e,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? E. Perorangan (dengan bunga)",categorical,1:Ya;5:Tidak
+rt,r1701f,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? F. Pegadaian",categorical,1:Ya;5:Tidak
+rt,r1701g,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? G. Perusahaan Leasing",categorical,1:Ya;5:Tidak
+rt,r1701h,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? H. Kelompok usaha bersama (KUBE/KUB)",categorical,1:Ya;5:Tidak
+rt,r1701i,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? I. Badan Usaha Milik Desa (BUMDes)",categorical,1:Ya;5:Tidak
+rt,r1701j,"Dalam setahun terakhir, apakah ada anggota rumah tangga yang menerima kredit? J. Lainnya",categorical,1:Ya;5:Tidak
+rt,r1801a,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) A. Tabung gas 5,5 kg atau lebih",categorical,1:Ya;5:Tidak
+rt,r1801b,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) B. Lemari es/kulkas",categorical,1:Ya;5:Tidak
+rt,r1801c,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) C. AC",categorical,1:Ya;5:Tidak
+rt,r1801d,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) D. Pemanas air (water heater)",categorical,1:Ya;5:Tidak
+rt,r1801e,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) E. Telepon rumah (PSTN)",categorical,1:Ya;5:Tidak
+rt,r1801f,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) F. Komputer/Laptop",categorical,1:Ya;5:Tidak
+rt,r1801g,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) G. Emas/perhiasan (minimal 10 gram)",categorical,1:Ya;5:Tidak
+rt,r1801h,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) H. Sepeda motor",categorical,1:Ya;5:Tidak
+rt,r1801i,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) I. Perahu",categorical,1:Ya;5:Tidak
+rt,r1801j,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) J. Perahu motor",categorical,1:Ya;5:Tidak
+rt,r1801k,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) K. Mobil",categorical,1:Ya;5:Tidak
+rt,r1801l,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) L. Televisi Layar Datar (minimal 30 inch)",categorical,1:Ya;5:Tidak
+rt,r1801m,"Apakah rumah tangga ini memiliki barang-barang sebagai berikut? (lingkari kode 1 jika memiliki, kode 5 bila tidak) M. Tanah/lahan",categorical,1:Ya;5:Tidak
+rt,r1802,"(Jika 1801.L = 1), Berapa jumlah televisi layar datar (minimal 30 inch) yang dimiliki rumah tangga? (Buah)",numeric,numeric
+rt,r1803a,"Jika memiliki tanah/lahan (1801.M = 1), siapa pemilik tanah/lahan tersebut? KRT",categorical,A:KRT
+rt,r1803b,"Jika memiliki tanah/lahan (1801.M = 1), siapa pemilik tanah/lahan tersebut? Pasangan KRT",categorical,B:Pasangan KRT
+rt,r1803c,"Jika memiliki tanah/lahan (1801.M = 1), siapa pemilik tanah/lahan tersebut? Anak",categorical,C:Anak
+rt,r1803d,"Jika memiliki tanah/lahan (1801.M = 1), siapa pemilik tanah/lahan tersebut? ART lainnya",categorical,D:ART lainnya
+rt,r1901a,A. Apakah sumber terbesar pembiayaan di rumah tangga ini?,categorical,"1:ART yang bekerja;2:Kiriman uang/barang;3:Investasi (deposito, royalti, saham, bunga bank, dan sejenisnya);4:Pensiunan"
+rt,r1901b,"B. (Jika 1901.A = 1), Siapakah ART yang menanggung pembiayaan terbesar? (No. urut ART)",numeric,-
+rt,r1901c,"C. (Jika 1901.A = 2), Apabila menerima kiriman uang/barang darimanakah sumber utamanya?",categorical,1:Orang tua;2:Anak;3:Famili lain;4:Lainnya
+rt,r203,Hasil pendataan rumah tangga,categorical,1:Terisi lengkap
+rt,r301,Banyaknya anggota rumah tangga,numeric,numeric
+rt,r302,Banyaknya anggota rumah tangga berumur 0-4 tahun,numeric,numeric
+rt,r303,Banyaknya anggota rumah tangga berumur 5 tahun ke atas,numeric,numeric
+rt,r304,Banyaknya anggota rumah tangga berumur 10 tahun ke atas,numeric,numeric
+rt,r305,Banyaknya perempuan berumur 10-54 tahun berstatus pernah kawin,numeric,numeric
+rt,catatan,Blok Catatan (isian teks bebas dari petugas),categorical,-
+rt,fwt,Penimbang (weight),numeric,numeric
+rt,exp_cap,"Pengeluaran per kapita sebulan (Rp) - variabel turunan, bukan pertanyaan kuesioner",numeric,numeric
+rt,kabu,Kode gabungan provinsi dan kabupaten/kota (pengenal wilayah),categorical,-
+rt,wi,Pengenal sampel (wilayah),numeric,-
+rt,wi2,Pengenal sampel,numeric,-
+rt,wi3,Pengenal sampel,numeric,-
+rt,urut,Nomor urut rumah tangga (pengenal),numeric,-
+individu,r101,Provinsi,categorical,-
+individu,r102,Kabupaten/Kota,categorical,-
+individu,r105,Klasifikasi Desa/Kelurahan,categorical,1:Perkotaan;2:Perdesaan
+individu,r401,No. urut ART,numeric,-
+individu,r403,Apakah hubungan (nama) dengan kepala rumah tangga?,categorical,"1:KRT;2:Istri/suami;3:Anak kandung/tiri;4:Anak angkat;5:Menantu;6:Cucu;7:Orang tua/mertua;8:Pembantu/sopir;9:Lainnya (famili lain, orang yang tidak ada hubungan famili dengan KRT)"
+individu,r404,Apakah status perkawinan (nama)?,categorical,1:Belum kawin;2:Kawin;3:Cerai hidup;4:Cerai mati
+individu,r405,Apakah (nama) laki-laki atau perempuan?,categorical,1:Laki-laki;2:Perempuan
+individu,r406a,Kapan (nama) dilahirkan? Tanggal (DD),numeric,1-31
+individu,r406b,Kapan (nama) dilahirkan? Bulan (MM),numeric,1-12
+individu,r406c,Kapan (nama) dilahirkan? Tahun (YYYY),numeric,numeric
+individu,r407,"Berapakah umur (nama)? Umur harus diisi. Jika >= 97 tahun, tulis '97' (Dalam tahun)",numeric,0-97
+individu,r408,Jika berstatus kawin (404 = 2) Apakah suami/istri (nama) biasanya tinggal di rumah tangga ini?,categorical,1:Ya;5:Tidak
+individu,r409,"Jika berstatus pernah kawin (404 = 2, 3, atau 4) Pada umur berapa (nama) melangsungkan perkawinan pertama?",numeric,numeric
+individu,r410,No. urut ART pemberi informasi,numeric,-
+individu,r501,Apakah (nama) mempunyai Nomor Induk Kependudukan?,categorical,1:Ya;5:Tidak
+individu,r503,Sumber Data Nomor Induk Kependudukan,categorical,1:KK;2:KTP;3:Lainnya
+individu,r601,No. Urut Ibu Kandung (Lihat Blok IV) (Isikan 00 bila ibu kandung tidak tinggal di rumah tangga ini),numeric,numeric;0:ibu kandung tidak tinggal di rumah tangga ini
+individu,r602,Dimanakah tempat lahir (nama)? Provinsi/Negara (Kode tempat diisi oleh pengawas),categorical,-
+individu,r603,Dimanakah tempat lahir (nama)? Kabupaten/Kota (Kode tempat diisi oleh pengawas),categorical,-
+individu,r604,Dimanakah tempat tinggal (nama) 5 tahun yang lalu (Maret 2013)? Provinsi/Negara (Kode tempat diisi oleh pengawas),categorical,-
+individu,r605,Dimanakah tempat tinggal (nama) 5 tahun yang lalu (Maret 2013)? Kabupaten/Kota (Kode tempat diisi oleh pengawas),categorical,-
+individu,r606,Apakah (nama) memiliki akta kelahiran dari kantor catatan sipil? Boleh saya melihatnya?,categorical,"1:Ya, dapat ditunjukkan;2:Ya, tidak dapat ditunjukkan;5:Tidak memiliki;8:Tidak tahu"
+individu,r607,Apakah (nama) sedang/pernah mengikuti pendidikan prasekolah?,categorical,1:Masih mengikuti pendidikan prasekolah tahun ajaran ini (2017/2018);2:Pernah mengikuti pendidikan prasekolah tahun ajaran ini (2017/2018);3:Pernah mengikuti pendidikan prasekolah sebelum tahun ajaran 2017/2018;4:Tidak/belum pernah mengikuti pendidikan prasekolah
+individu,r608,"Jika pernah/masih (607 = 1, 2 atau 3), apa jenis pendidikan prasekolahnya?",categorical,"1:Taman Kanak-kanak;2:Bustanul Athfal/Raudatul Athfal;3:PAUD terintegrasi BKB/Taman Posyandu, PAUD-TAAM, PAUD-PAK, PAUD-BIA, TKQ, dll;4:Kelompok Bermain;5:Taman Penitipan Anak"
+individu,r609,Apakah (nama) dapat membaca dan menulis kalimat sederhana dalam bahasa sehari-hari dengan menggunakan: Huruf Latin/Alfabet?,categorical,1:Ya;5:Tidak
+individu,r610,Apakah (nama) dapat membaca dan menulis kalimat sederhana dalam bahasa sehari-hari dengan menggunakan: Huruf Arab/Hijaiyah?,categorical,1:Ya;5:Tidak
+individu,r611,"Apakah (nama) dapat membaca dan menulis kalimat sederhana dalam bahasa sehari-hari dengan menggunakan: Huruf lainnya? (Contoh: Jawa, Kanji, Cina, dll)",categorical,1:Ya;5:Tidak
+individu,r612,Apakah (nama) bersekolah? (termasuk mengikuti program paket A/B/C),categorical,1:Tidak/belum pernah bersekolah;2:Masih bersekolah;3:Tidak bersekolah lagi
+individu,r613,Apa jenjang pendidikan tertinggi yang sedang/pernah diikuti (nama)?,categorical,1:Paket A;2:SDLB;3:SD;4:MI;5:Paket B;6:SMP LB;7:SMP;8:MTs;9:Paket C;10:SMLB;11:SMA;12:MA;13:SMK;14:MAK;15:D1/D2;16:D3;17:D4;18:S1;19:S2;20:S3
+individu,r614,Apa tingkat/kelas tertinggi yang sedang/pernah diduduki (nama)?,categorical,1-7:tingkat/kelas;8:Tamat & Lulus
+individu,r615,Apa ijazah/STTB tertinggi yang dimiliki (nama)?,categorical,1:Tidak punya ijazah SD;2:Paket A;3:SDLB;4:SD;5:MI;6:Paket B;7:SMP LB;8:SMP;9:MTs;10:Paket C;11:SMLB;12:SMA;13:MA;14:SMK;15:MAK;16:D1/D2;17:D3;18:D4;19:S1;20:S2;21:S3
+individu,r616,"Dalam setahun terakhir, apakah (nama) memiliki Kartu Indonesia Pintar (KIP)?",categorical,"1:Ya, dapat ditunjukkan;2:Ya, tidak dapat ditunjukkan;5:Tidak"
+individu,r617,"Dalam setahun terakhir, apakah (nama) memperoleh Program Indonesia Pintar (PIP)?",categorical,1:Ya;5:Tidak
+individu,r618,Apakah (nama) bersekolah pada tahun ajaran sebelumnya (2016/2017)?,categorical,1:Tidak/belum pernah bersekolah;2:Masih bersekolah;3:Tidak bersekolah lagi
+individu,r619,Apa jenjang pendidikan yang diikuti (nama) waktu itu?,categorical,1:Paket A;2:SDLB;3:SD;4:MI;5:Paket B;6:SMP LB;7:SMP;8:MTs;9:Paket C;10:SMLB;11:SMA;12:MA;13:SMK;14:MAK;15:D1/D2;16:D3;17:D4;18:S1;19:S2;20:S3
+individu,r620,Apa tingkat/kelas yang diduduki (nama) waktu itu?,categorical,1-7:tingkat/kelas;8:Tamat & Lulus
+individu,r701,"Sejak 1 Januari - 31 Desember 2017, apakah (nama) pernah menjadi korban kejahatan pencurian, penganiayaan, pencurian dengan kekerasan, pelecehan seksual, atau lainnya?",categorical,1:Ya;5:Tidak
+individu,r702,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Pencurian - Jumlah kejadian",numeric,numeric
+individu,r703,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Pencurian - Jumlah kejadian yang dilaporkan ke polisi",numeric,numeric
+individu,r704,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Penganiayaan - Jumlah kejadian",numeric,numeric
+individu,r705,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Penganiayaan - Jumlah kejadian yang dilaporkan ke polisi",numeric,numeric
+individu,r706,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Pencurian dengan kekerasan - Jumlah kejadian",numeric,numeric
+individu,r707,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Pencurian dengan kekerasan - Jumlah kejadian yang dilaporkan ke polisi",numeric,numeric
+individu,r708,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Pelecehan seksual - Jumlah kejadian",numeric,numeric
+individu,r709,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Pelecehan seksual - Jumlah kejadian yang dilaporkan ke polisi",numeric,numeric
+individu,r710,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Lainnya - Jumlah kejadian",numeric,numeric
+individu,r711,"Jika 701 = 1, Berapa kali (nama) menjadi korban kejahatan dan berapa kejadian yang dilaporkan ke polisi? Lainnya - Jumlah kejadian yang dilaporkan ke polisi",numeric,numeric
+individu,r712,"(Jika 703, 705, 707, 709, atau 711 > 0) Berapa kejadian dalam penanganan polisi?",numeric,numeric
+individu,r713,"Dalam 3 bulan terakhir, apakah (nama) menggunakan telepon seluler (HP)/nirkabel?",categorical,1:Ya;5:Tidak
+individu,r714,"Dalam 3 bulan terakhir, apakah (nama) memiliki/menguasai telepon seluler (HP)/nirkabel?",categorical,1:Ya;5:Tidak
+individu,r715,"Dalam 3 bulan terakhir, apakah (nama) menggunakan komputer (PC/desktop, laptop/notebook, tablet)?",categorical,1:Ya;5:Tidak
+individu,r716,"Dalam 3 bulan terakhir, apakah (nama) pernah menggunakan internet (termasuk Facebook, Twitter, BBM, Whats App)?",categorical,1:Ya;5:Tidak
+individu,r717,"Apakah (nama) memiliki rekening tabungan baik atas nama sendiri atau bersama-sama di lembaga keuangan (perbankan, koperasi)?",categorical,1:Ya;5:Tidak
+individu,r801_a,"Selama seminggu terakhir, apa saja kegiatan yang dilakukan (nama)? (Pilihan jawaban harus dibacakan) Bekerja",categorical,A:Bekerja
+individu,r801_b,"Selama seminggu terakhir, apa saja kegiatan yang dilakukan (nama)? (Pilihan jawaban harus dibacakan) Sekolah",categorical,B:Sekolah
+individu,r801_c,"Selama seminggu terakhir, apa saja kegiatan yang dilakukan (nama)? (Pilihan jawaban harus dibacakan) Mengurus rumah tangga",categorical,C:Mengurus rumah tangga
+individu,r801_d,"Selama seminggu terakhir, apa saja kegiatan yang dilakukan (nama)? (Pilihan jawaban harus dibacakan) Lainnya selain kegiatan pribadi",categorical,D:Lainnya selain kegiatan pribadi
+individu,r801_x,"Selama seminggu terakhir, apa saja kegiatan yang dilakukan (nama)? (Pilihan jawaban harus dibacakan) Tidak melakukan kegiatan",categorical,X:Tidak melakukan kegiatan
+individu,r802,"Dari kegiatan yang dilakukan selama seminggu terakhir, kegiatan apakah yang menggunakan waktu terbanyak?",categorical,1:Bekerja;2:Sekolah;3:Mengurus rumah tangga;4:Lainnya selain kegiatan pribadi
+individu,r803,"Jika tidak bekerja (801 pilihan A tidak dilingkari) Selama seminggu terakhir, apakah (nama) mempunyai pekerjaan/usaha, tetapi sementara tidak bekerja?",categorical,1:Ya;5:Tidak
+individu,r804,"Selama seminggu terakhir, apa lapangan usaha atau bidang pekerjaan utama dari tempat pekerjaan (nama)? (Kode lapangan usaha atau bidang pekerjaan utama diisi oleh pengawas)",categorical,"1:Pertanian tanaman padi dan palawija;2:Hortikultura;3:Perkebunan;4:Perikanan;5:Peternakan;6:Kehutanan dan pertanian lainnya;7:Pertambangan dan penggalian;8:Industri pengolahan;9:Pengadaan listrik, gas, uap/air panas, dan udara dingin;10:Pengelolaan air, pengelolaan air limbah, pengelolaan dan daur ulang sampah, dan aktivitas remediasi;11:Konstruksi;12:Perdagangan besar dan eceran, reparasi dan perawatan mobil dan sepeda motor;13:Pengangkutan dan pergudangan;14:Penyediaan akomodasi dan penyediaan makan minum;15:Informasi dan komunikasi;16:Aktivitas keuangan dan asuransi;17:Real estate;18:Aktivitas profesional, ilmiah, dan teknis;19:Aktivitas penyewaan dan sewa guna tanpa hak opsi, ketenagakerjaan, agen perjalanan, dan penunjang usaha lainnya;20:Administrasi pemerintahan, pertahanan, dan jaminan sosial wajib;21:Pendidikan;22:Aktivitas kesehatan manusia dan aktivitas sosial;23:Kesenian, hiburan, dan rekreasi;24:Aktivitas jasa lainnya;25:Aktivitas rumah tangga sebagai pemberi kerja;26:Aktivitas badan internasional dan badan ekstra internasional lainnya"
+individu,r805,"Selama seminggu terakhir, apa status/kedudukan (nama) dalam pekerjaan utama? (Jika (803 = 1), 805 tidak boleh berkode 5 atau 6)",categorical,1:Berusaha sendiri;2:Berusaha dibantu buruh tidak tetap/buruh tidak dibayar;3:Berusaha dibantu buruh tetap/buruh dibayar;4:Buruh/karyawan/pegawai;5:Pekerja bebas;6:Pekerja keluarga atau tidak dibayar
+individu,r806,"Selama seminggu terakhir, berapa jumlah jam kerja dari pekerjaan utama? (Jam)",numeric,numeric
+individu,r807,"Selama seminggu terakhir, berapa jumlah jam kerja dari seluruh pekerjaan? (Jam)",numeric,numeric
+individu,r808,"Selama seminggu terakhir, apakah (nama) sedang mencari pekerjaan?",categorical,1:Ya;5:Tidak
+individu,r809,"Selama seminggu terakhir, apakah (nama) sedang mempersiapkan usaha baru?",categorical,1:Ya;5:Tidak
+individu,r810,"Jika 808 = 5 dan 809 = 5, Apakah alasan utama (nama) tidak mencari pekerjaan/mempersiapkan usaha baru?",categorical,"1:Putus asa: Merasa tidak mungkin mendapatkan pekerjaan (alasan bagi mereka yang berkali-kali mencari pekerjaan, tetapi tidak berhasil mendapatkan pekerjaan sehingga ia merasa tidak mungkin mendapatkan pekerjaan atau mereka yang merasa karena situasi/kondisi/iklim/musim tidak mungkin mendapatkan pekerjaan yang diinginkan);2:Sudah diterima bekerja, tetapi belum mulai bekerja;3:Sedang bersekolah;4:Mengurus rumah tangga;5:Sudah mempunyai pekerjaan/usaha;6:Merasa sudah cukup;7:Tidak mampu melakukan pekerjaan;8:Lainnya (tuliskan pada tempat yang tersedia)"
+individu,r810_lainn,"Jika 808 = 5 dan 809 = 5, Apakah alasan utama (nama) tidak mencari pekerjaan/mempersiapkan usaha baru? Kode 8 Lainnya, tuliskan alasan responden (isian teks)",categorical,-
+individu,r811,"Jika ada penawaran pekerjaan, apakah (nama) masih mau menerima?",categorical,1:Ya;5:Tidak
+individu,r901,Isikan kode 1 jika Umur >= 2 atau kode 0 jika Umur < 2,categorical,1:Umur >= 2;0:Umur < 2
+individu,r902,Apakah (nama) mengalami kesulitan/gangguan penglihatan?,categorical,"1:Ya, sama sekali tidak bisa melihat;2:Ya, banyak kesulitan;3:Ya, sedikit kesulitan;4:Tidak mengalami kesulitan"
+individu,r903,Apakah (nama) mengalami kesulitan/gangguan pendengaran?,categorical,"1:Ya, sama sekali tidak bisa mendengar;2:Ya, banyak kesulitan;3:Ya, sedikit kesulitan;4:Tidak mengalami kesulitan"
+individu,r904,Apakah (nama) mengalami kesulitan/gangguan berjalan atau naik tangga?,categorical,"1:Ya, sepenuhnya membutuhkan bantuan orang lain;2:Ya, membutuhkan alat bantu;3:Ya, sedikit kesulitan;4:Tidak mengalami kesulitan"
+individu,r905,Apakah (nama) mengalami kesulitan menggunakan dan menggerakkan tangan/jari?,categorical,"1:Ya, sama sekali tidak bisa menggunakan/menggerakkan;2:Ya, banyak kesulitan;3:Ya, sedikit kesulitan;4:Tidak mengalami kesulitan"
+individu,r906,Apakah (nama) mengalami kesulitan/gangguan dalam hal mengingat atau konsentrasi?,categorical,"1:Ya, selalu mengalami kesulitan;2:Ya, seringkali mengalami kesulitan;3:Ya, sedikit mengalami kesulitan;4:Tidak mengalami kesulitan"
+individu,r907,Apakah (nama) mengalami kesulitan dalam mengendalikan perilaku dan atau emosional?,categorical,"1:Ya, selalu mengalami kesulitan;2:Ya, seringkali mengalami kesulitan;3:Ya, sedikit mengalami kesulitan;4:Tidak mengalami kesulitan"
+individu,r908,Apakah (nama) mengalami kesulitan/gangguan berbicara dan atau memahami/berkomunikasi dengan orang lain?,categorical,"1:Ya, sama sekali tidak bisa memahami/dipahami/berkomunikasi;2:Ya, banyak mengalami kesulitan;3:Ya sedikit mengalami kesulitan;4:Tidak mengalami kesulitan"
+individu,r909,"Apakah (nama) mengalami kesulitan/gangguan untuk mengurus diri sendiri? (seperti mandi, makan, berpakaian, buang air besar, buang air kecil)",categorical,"1:Ya, sama sekali tidak bisa mengurus diri sendiri;2:Ya, banyak mengalami kesulitan;3:Ya, sedikit mengalami kesulitan;4:Tidak mengalami kesulitan"
+individu,r1001_a,Jaminan kesehatan apa saja yang dimiliki (nama)? BPJS Kesehatan Penerima bantuan iuran (PBI),categorical,A:BPJS Kesehatan Penerima bantuan iuran (PBI)
+individu,r1001_b,Jaminan kesehatan apa saja yang dimiliki (nama)? Non PBI,categorical,B:Non PBI
+individu,r1001_c,Jaminan kesehatan apa saja yang dimiliki (nama)? Jamkesda,categorical,C:Jamkesda
+individu,r1001_d,Jaminan kesehatan apa saja yang dimiliki (nama)? Asuransi swasta,categorical,D:Asuransi swasta
+individu,r1001_e,Jaminan kesehatan apa saja yang dimiliki (nama)? Perusahaan/kantor,categorical,E:Perusahaan/kantor
+individu,r1001_x,Jaminan kesehatan apa saja yang dimiliki (nama)? Tidak punya,categorical,X:Tidak punya
+individu,r1002,"Dalam sebulan terakhir, apakah (nama) mempunyai keluhan kesehatan (panas, batuk, pilek, diare, pusing, penyakit kronis, dsb.)?",categorical,1:Ya;5:Tidak
+individu,r1003,"Apakah keluhan kesehatan tersebut mengakibatkan terganggunya pekerjaan, sekolah, atau kegiatan sehari-hari?",categorical,1:Ya;5:Tidak
+individu,r1004,"Dalam sebulan terakhir, apakah (nama) pernah mengobati sendiri?",categorical,1:Ya;5:Tidak
+individu,r1005,"Dalam sebulan terakhir, apakah (nama) pernah berobat jalan?",categorical,1:Ya;5:Tidak
+individu,r1006,Apa alasan utama (nama) tidak berobat jalan?,categorical,1:Tidak punya biaya berobat;2:Tidak ada biaya transpor;3:Tidak ada sarana transportasi;4:Waktu tunggu pelayanan lama;5:Mengobati sendiri;6:Tidak ada yang mendampingi;7:Merasa tidak perlu;8:Lainnya
+individu,r1007_a,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? RS Pemerintah",categorical,A:RS Pemerintah
+individu,r1007_b,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? RS Swasta",categorical,B:RS Swasta
+individu,r1007_c,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? Praktik dokter/bidan",categorical,C:Praktik dokter/bidan
+individu,r1007_d,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? Klinik/Praktik dokter bersama",categorical,D:Klinik/Praktik dokter bersama
+individu,r1007_e,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? Puskesmas/Pustu",categorical,E:Puskesmas/Pustu
+individu,r1007_f,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? UKBM (Poskesdes, Polindes, Posyandu, Balai Pengobatan)",categorical,"F:UKBM (Poskesdes, Polindes, Posyandu, Balai Pengobatan)"
+individu,r1007_g,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? Praktik pengobatan tradisional/alternatif",categorical,G:Praktik pengobatan tradisional/alternatif
+individu,r1007_h,"Dalam sebulan terakhir, di mana saja tempat (nama) berobat jalan? Lainnya",categorical,H:Lainnya
+individu,r1008_a,Jaminan kesehatan apa saja yang digunakan (nama) untuk berobat jalan? BPJS Kesehatan Penerima bantuan iuran (PBI),categorical,A:BPJS Kesehatan Penerima bantuan iuran (PBI)
+individu,r1008_b,Jaminan kesehatan apa saja yang digunakan (nama) untuk berobat jalan? Non PBI,categorical,B:Non PBI
+individu,r1008_c,Jaminan kesehatan apa saja yang digunakan (nama) untuk berobat jalan? Jamkesda,categorical,C:Jamkesda
+individu,r1008_d,Jaminan kesehatan apa saja yang digunakan (nama) untuk berobat jalan? Asuransi swasta,categorical,D:Asuransi swasta
+individu,r1008_e,Jaminan kesehatan apa saja yang digunakan (nama) untuk berobat jalan? Perusahaan/kantor,categorical,E:Perusahaan/kantor
+individu,r1008_x,Jaminan kesehatan apa saja yang digunakan (nama) untuk berobat jalan? Tidak menggunakan,categorical,X:Tidak menggunakan
+individu,r1009,"Dalam setahun terakhir, apakah (nama) pernah dirawat inap?",categorical,1:Ya;5:Tidak
+individu,r1010_a,"Dalam setahun terakhir, di mana saja tempat (nama) dirawat inap? RS Pemerintah",categorical,A:RS Pemerintah
+individu,r1010_b,"Dalam setahun terakhir, di mana saja tempat (nama) dirawat inap? RS Swasta",categorical,B:RS Swasta
+individu,r1010_c,"Dalam setahun terakhir, di mana saja tempat (nama) dirawat inap? Praktik dokter/bidan",categorical,C:Praktik dokter/bidan
+individu,r1010_d,"Dalam setahun terakhir, di mana saja tempat (nama) dirawat inap? Klinik/Praktik dokter bersama",categorical,D:Klinik/Praktik dokter bersama
+individu,r1010_e,"Dalam setahun terakhir, di mana saja tempat (nama) dirawat inap? Puskesmas/Pustu",categorical,E:Puskesmas/Pustu
+individu,r1010_f,"Dalam setahun terakhir, di mana saja tempat (nama) dirawat inap? Praktik pengobatan tradisional/alternatif",categorical,F:Praktik pengobatan tradisional/alternatif
+individu,r1010_g,"Dalam setahun terakhir, di mana saja tempat (nama) dirawat inap? Lainnya",categorical,G:Lainnya
+individu,r1011,"Dalam setahun terakhir, berapa hari (nama) dirawat inap? (Hari)",numeric,numeric
+individu,r1012_a,Jaminan kesehatan apa saja yang digunakan (nama) untuk rawat inap? BPJS Kesehatan Penerima bantuan iuran (PBI),categorical,A:BPJS Kesehatan Penerima bantuan iuran (PBI)
+individu,r1012_b,Jaminan kesehatan apa saja yang digunakan (nama) untuk rawat inap? Non PBI,categorical,B:Non PBI
+individu,r1012_c,Jaminan kesehatan apa saja yang digunakan (nama) untuk rawat inap? Jamkesda,categorical,C:Jamkesda
+individu,r1012_d,Jaminan kesehatan apa saja yang digunakan (nama) untuk rawat inap? Asuransi swasta,categorical,D:Asuransi swasta
+individu,r1012_e,Jaminan kesehatan apa saja yang digunakan (nama) untuk rawat inap? Perusahaan/kantor,categorical,E:Perusahaan/kantor
+individu,r1012_x,Jaminan kesehatan apa saja yang digunakan (nama) untuk rawat inap? Tidak menggunakan,categorical,X:Tidak menggunakan
+individu,r1101,"Isikan kode 1 jika 1001 berkode A, B, atau C (memiliki JKN/Jamkesda). Lainnya kode 0",categorical,"1:memiliki JKN/Jamkesda (1001 berkode A, B, atau C);0:lainnya"
+individu,r1102,"Dalam setahun terakhir, apakah (nama) pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan?",categorical,1:Ya;5:Tidak
+individu,r1103_a,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Tidak mengalami keluhan kesehatan,categorical,A:Tidak mengalami keluhan kesehatan
+individu,r1103_b,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Mengobati sendiri,categorical,B:Mengobati sendiri
+individu,r1103_c,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Tidak tahu cara memanfaatkan jaminan kesehatan,categorical,C:Tidak tahu cara memanfaatkan jaminan kesehatan
+individu,r1103_d,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Kartu JKN tidak aktif,categorical,D:Kartu JKN tidak aktif
+individu,r1103_e,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Prosedur/persyaratan sulit dipenuhi,categorical,E:Prosedur/persyaratan sulit dipenuhi
+individu,r1103_f,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Tidak ada faskes yang mudah dijangkau dari rumah responden,categorical,F:Tidak ada faskes yang mudah dijangkau dari rumah responden
+individu,r1103_g,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Tidak ada petugas pemberi pelayanan jaminan kesehatan,categorical,G:Tidak ada petugas pemberi pelayanan jaminan kesehatan
+individu,r1103_h,"Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Tidak ada biaya (transport, dll)",categorical,"H:Tidak ada biaya (transport, dll)"
+individu,r1103_i,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Waktu tunggu pelayanan lama/antri panjang,categorical,I:Waktu tunggu pelayanan lama/antri panjang
+individu,r1103_j,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Menggunakan asuransi selain JKN/Jamkesda,categorical,J:Menggunakan asuransi selain JKN/Jamkesda
+individu,r1103_k,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk pemeriksaan kesehatan? Lainnya,categorical,K:Lainnya
+individu,r1104,"Dalam setahun terakhir, apakah (nama) pernah ditolak periksa kesehatan menggunakan JKN/Jamkesda?",categorical,1:Ya;5:Tidak
+individu,r1105_a,Apakah alasan (nama) mengalami penolakan periksa kesehatan menggunakan JKN/Jamkesda tersebut? Tidak memenuhi prosedur,categorical,A:Tidak memenuhi prosedur
+individu,r1105_b,Apakah alasan (nama) mengalami penolakan periksa kesehatan menggunakan JKN/Jamkesda tersebut? Tidak sesuai jadwal pelayanan,categorical,B:Tidak sesuai jadwal pelayanan
+individu,r1105_c,Apakah alasan (nama) mengalami penolakan periksa kesehatan menggunakan JKN/Jamkesda tersebut? Jenis pelayanan yang diminta tidak dicakup,categorical,C:Jenis pelayanan yang diminta tidak dicakup
+individu,r1105_d,Apakah alasan (nama) mengalami penolakan periksa kesehatan menggunakan JKN/Jamkesda tersebut? Tidak ada tenaga medis yang dibutuhkan sebagai pemberi layanan,categorical,D:Tidak ada tenaga medis yang dibutuhkan sebagai pemberi layanan
+individu,r1105_e,Apakah alasan (nama) mengalami penolakan periksa kesehatan menggunakan JKN/Jamkesda tersebut? Tidak ada obat,categorical,E:Tidak ada obat
+individu,r1105_f,Apakah alasan (nama) mengalami penolakan periksa kesehatan menggunakan JKN/Jamkesda tersebut? Tidak memiliki pemeriksaan penunjang,categorical,F:Tidak memiliki pemeriksaan penunjang
+individu,r1105_g,Apakah alasan (nama) mengalami penolakan periksa kesehatan menggunakan JKN/Jamkesda tersebut? Lainnya,categorical,G:Lainnya
+individu,r1106,"Dalam setahun terakhir, apakah (nama) pernah memanfaatkan JKN/Jamkesda untuk rawat inap?",categorical,1:Ya;5:Tidak
+individu,r1107_a,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Tidak mengalami gangguan kesehatan yang membutuhkan rawat inap,categorical,A:Tidak mengalami gangguan kesehatan yang membutuhkan rawat inap
+individu,r1107_b,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Tidak tahu cara memanfaatkan jaminan kesehatan,categorical,B:Tidak tahu cara memanfaatkan jaminan kesehatan
+individu,r1107_c,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Prosedur/persyaratan sulit dipenuhi,categorical,C:Prosedur/persyaratan sulit dipenuhi
+individu,r1107_d,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Kartu JKN tidak aktif,categorical,D:Kartu JKN tidak aktif
+individu,r1107_e,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Tidak ada faskes yang mudah dijangkau dari rumah,categorical,E:Tidak ada faskes yang mudah dijangkau dari rumah
+individu,r1107_f,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Tidak ada petugas pemberi pelayanan jaminan kesehatan,categorical,F:Tidak ada petugas pemberi pelayanan jaminan kesehatan
+individu,r1107_g,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Tidak ada biaya transportasi & akomodasi,categorical,G:Tidak ada biaya transportasi & akomodasi
+individu,r1107_h,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Waktu tunggu pelayanan lama/antri panjang,categorical,H:Waktu tunggu pelayanan lama/antri panjang
+individu,r1107_i,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Menggunakan asuransi selain JKN/Jamkesda,categorical,I:Menggunakan asuransi selain JKN/Jamkesda
+individu,r1107_j,Apakah alasan (nama) tidak pernah memanfaatkan JKN/Jamkesda untuk rawat inap? Lainnya,categorical,J:Lainnya
+individu,r1108,"Dalam setahun terakhir, apakah (nama) pernah ditolak rawat inap menggunakan JKN/Jamkesda?",categorical,1:Ya;5:Tidak
+individu,r1109_a,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Tidak memenuhi prosedur,categorical,A:Tidak memenuhi prosedur
+individu,r1109_b,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Tidak sesuai jadwal pelayanan,categorical,B:Tidak sesuai jadwal pelayanan
+individu,r1109_c,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Jenis pelayanan yang diminta tidak dicakup,categorical,C:Jenis pelayanan yang diminta tidak dicakup
+individu,r1109_d,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Tidak ada tenaga medis yang dibutuhkan sebagai pemberi layanan,categorical,D:Tidak ada tenaga medis yang dibutuhkan sebagai pemberi layanan
+individu,r1109_e,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Tidak ada obat,categorical,E:Tidak ada obat
+individu,r1109_f,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Tidak memiliki pemeriksaan penunjang,categorical,F:Tidak memiliki pemeriksaan penunjang
+individu,r1109_g,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Tidak ada kamar,categorical,G:Tidak ada kamar
+individu,r1109_h,Apakah alasan (nama) mengalami penolakan rawat inap menggunakan JKN/Jamkesda tersebut? Lainnya,categorical,H:Lainnya
+individu,nuinfowpk,Nama dan no. urut pemberi informasi (Wanita Pernah Kawin umur 10-54 tahun),numeric,-
+individu,r1201,Apakah (nama) pernah melahirkan anak lahir hidup?,categorical,1:Ya;5:Tidak
+individu,r1202,Kapan melahirkan anak lahir hidup yang terakhir?,categorical,1:2 tahun yang lalu atau kurang;2:Lebih dari 2 tahun yang lalu
+individu,r1203a,A. Dimana (nama) melahirkan (nama anak lahir hidup yang terakhir)?,categorical,"1:RS Pemerintah/RS Swasta/RSIA;2:Rumah bersalin/Klinik;3:Puskesmas;4:Pustu;5:Praktik nakes;6:Polindes/Poskesdes;7:Rumah;8:Lainnya, tuliskan"
+individu,r1203a_lai,"A. Dimana (nama) melahirkan (nama anak lahir hidup yang terakhir)? Lainnya, tuliskan (isian teks)",categorical,-
+individu,r1203b,"B. Siapa yang menolong proses kelahiran terakhir? (Probing: Jika responden menjawab tidak ada yang menolong, tanyakan apakah ada orang dewasa yang menemani pada saat melahirkan?)",categorical,1:Dokter kandungan;2:Dokter umum;3:Bidan;4:Perawat;5:Dukun beranak/paraji;6:Lainnya;7:Tidak ada
+individu,r1203c,C. Berapa berat (nama anak lahir hidup yang terakhir) ketika dilahirkan?,categorical,"1:< 2,5 kg;2:>= 2,5 kg;5:Tidak ditimbang;8:Tidak tahu"
+individu,r1301,Apakah (nama/pasangan) pernah/sedang menggunakan alat KB atau cara tradisional untuk menunda atau mencegah kehamilan?,categorical,"1:Ya, pernah;2:Ya, sedang;5:Tidak"
+individu,r1302,"Alat KB atau cara tradisional apa yang sedang digunakan? (Jika (nama) menyebutkan lebih dari satu, lingkari kode terkecil)",categorical,"1:Sterilisasi wanita/tubektomi/MOW;2:Sterilisasi pria/vasektomi/MOP;3:IUD/AKDR/spiral;4:Suntikan;5:Susuk KB/implan;6:Pil;7:Kondom pria/karet KB;8:Intravag/kondom wanita/diafragma;9:Metode menyusui alami;10:Pantang berkala/kalender;11:Lainnya, tuliskan"
+individu,r1302_lain,"Alat KB atau cara tradisional apa yang sedang digunakan? Lainnya, tuliskan (isian teks)",categorical,-
+individu,catatan,Blok Catatan (isian teks bebas dari petugas),categorical,-
+individu,fwt,Penimbang (weight),numeric,numeric
+individu,exp_cap,"Pengeluaran per kapita sebulan (Rp) - variabel turunan, bukan pertanyaan kuesioner",numeric,numeric
+individu,kabu,Kode gabungan provinsi dan kabupaten/kota (pengenal wilayah),categorical,-
+individu,wi,Pengenal sampel (wilayah),numeric,-
+individu,wi1,Pengenal sampel (nks),numeric,-
+individu,wi2,Pengenal sampel,numeric,-
+individu,wi3,Pengenal sampel,numeric,-
+individu,urut,Nomor urut rumah tangga (pengenal),numeric,-

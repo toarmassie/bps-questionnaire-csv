@@ -1,0 +1,72 @@
+module,var_name,label,type,values,source
+I:KETERANGAN TEMPAT,b1p01,Province,numeric,-,layout+dta
+I:KETERANGAN TEMPAT,b1p02,District/City,numeric,-,layout+dta
+I:KETERANGAN TEMPAT,b1p03,kecamatan,numeric,10-740,dta_label_only
+I:KETERANGAN TEMPAT,b1p04,desa,numeric,1-913,dta_label_only
+I:KETERANGAN TEMPAT,b1p05,Urban/Rural,categorical,1:perkotaan;2:pedesaan,metadata+dta
+I:KETERANGAN TEMPAT,b1p07,Sample code number (NKS),numeric,-,layout+dta
+I:KETERANGAN TEMPAT,b1p10,nomor urut rumahtangga sampel,categorical,1:1;2:2;3:3;4:4;5:5;6:6;7:7;8:8;9:9;10:10;11:11;12:12;13:13;14:14;15:15;16:16,metadata+dta
+0:IDENTITAS & RANCANGAN SAMPEL,no,nomor art,numeric,-,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,hub,hubungan dengan krt,categorical,1:kepala rt;2:istri/suami;3:anak;4:menantu;5:cucu;6:orang tua/mertua;7:famili lain;8:pembantu rt;9:lainnya,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,jk,Sex,categorical,1:laki-laki;2:perempuan,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,umur,Age,numeric,10-98,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,statk,Marital Status,categorical,1:belum kawin;2:kawin;3:cerai hidup;4:cerai mati,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,sek,School participation,categorical,1:Tidak/belum pernah bersekolah;2:Masih bersekolah;3:Tidak bersekolah lagi,questionnaire+dta
+0:IDENTITAS & RANCANGAN SAMPEL,noart,nomor urut art,numeric,-,dta_label_only
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,pemberi,Information giver,numeric,0-18,questionnaire+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p1a,Educational attainment,categorical,1:tdk/blm sekolah;2:tdk/blm tamat sd;3:sd;4:sltp umum/smp;5:sltp kejuruan;6:slta umum/smu;7:slta kejuruan/smk;8:diploma i/ii;9:akademi/diploma iii;10:universitas,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p1bb,Major/Field of study,categorical,"1:agama dan ilmu ketuhanan;2:administrasi/manajemen bisnis;3:administrasi/manajemen keuangan;4:administrasi pemerintahan;5:administrasi/manajemen perkantoran;6:arsitektur dan perencanaan kota;7:bahasa dan sastra;8:ekonomi;9:hukum dan kehakiman;10:humanisme/humaniora;11:ilmu pengetahuan alam (ipa);12:ilmu sosial dan politik (ips);13:kedokteran dan kesehatan;14:kehutanan;15:kesenian dan seni rupa;16:komunikasi masa dan dokumentasi;17:matematika dan ilmu komputer;18:pelayanan jasa;19:perikanan;20:pertanian;21:pertukangan, kerajinan dan industri;22:peternakan;23:psikologi;24:teknik/teknologi;25:transportasi dan komunikasi;26:kependidikan dan keguruan;27:lainnya;37:ipa;38:ips;39:fisika;40:biologi;41:bahasa dan sastra;42:stm listrik,mesin,grafika,tekstil,penerbangan dan lainnya;43:smea ekonomi, akuntansi dan tata niaga;44:smkk tata boga, tata busana dan tata graha;45:smk perhotelan, pariwisata, perawat dan lainnya;50:tidak ada isian",metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p1c,Ever participated in work trainings/courses and received certificate,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p1d1,1st training/course,categorical,1:jahit menjahit;2:bordir;3:tataboga;9:aneka kejuruan lainnya;11:batu;12:kayu;13:beton;19:bangunan lainnya;21:perusahaan;22:rumah tangga;29:listrik lainnya;41:tv;42:ac;43:radio;44:komputer;49:elektro lainnya;51:las;52:mesin industri;53:bubut;59:teknologi mekanik lainnya;61:motor;62:mobil;63:motor tempel;69:otomotif lainnya;71:pariwisata;81:pertanian;91:logam;99:lainnya,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p1d2,2nd training/course,categorical,1:jahit menjahit;2:bordir;3:tataboga;9:aneka kejuruan lainnya;11:batu;12:kayu;13:beton;19:bangunan lainnya;21:perusahaan;22:rumah tangga;29:listrik lainnya;41:tv;42:ac;43:radio;44:komputer;49:elektro lainnya;51:las;52:mesin industri;53:bubut;59:teknologi mekanik lainnya;61:motor;62:mobil;63:motor tempel;69:otomotif lainnya;71:pariwisata;81:pertanian;91:logam;99:lainnya,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p2a1,bekerja seminggu yang lalu,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p2a2,sekolah seminggu yang lalu,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p2a3,mengurus rt seminggu yang lalu,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p2a4,kegiatan lainnya seminggu yang lalu,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p2b,kegiatan terbanyak seminggu yang lalu,categorical,1:bekerja;2:sekolah;3:mengurus rumahtangga;4:lainnya,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p3,Temporarily not working,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p4,Seeking for a job,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p5,sdg memprsiapkan usaha/kerja,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p6a,jumlah hari kerja seluruhnya seminggu yang lalu,numeric,0-7,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p6b,jumlah jam kerja seluruh pekerjaan seminggu yang lalu,numeric,0-98,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p7,lapangan usaha/bidang pekerjaan utama,categorical,"[KBLI 2005 code, 5 digits, leading zero not stored - code list not included]",dta_content
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p8,jenis/jabatan pekerjaan utama,categorical,"[KBJI 2002 code, 4 digits, leading zero not stored - code list not included]",dta_content
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p9,jumlah jam kerja utama,numeric,0-98,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p10a,mempunyai jaminan sosial,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p10b,Social security or insurance owned,categorical,1:atas keinginan sendiri;2:dari tempat bekerja;3:mempunyai 1 dan 2,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p11a,status pekerjaan utama,categorical,1:berusaha sendiri;2:berusaha dibantu buruh tidak tetap/brh tdk dibayar;3:berusaha dibantu buruh tetap/brh dibayar;4:buruh/karyawan;5:pek bebas pertanian;6:pek bebas non tani;7:pek tak dibayar,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p11b,Total paid worker/employee/laborer,numeric,1-98,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p12a,pendapatan bersih sebulan,numeric,numeric,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p12b,Total work days needed for Q12.a,numeric,0-31,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p13a,upah/gaji berupa uang,numeric,numeric,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p13b,upah/gaji berupa barang,numeric,numeric,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p14,anggota serikat pekerja,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p15a,First time working/opening business,categorical,1:31 ags 2006 / sebelumnya;2:1 sept 2006 / sesudahnya,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p15bln,First time working/opening business (month),numeric,1-12,questionnaire+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p15thn,First time working/opening business (year),categorical,6:2006;7:2007,dta_content
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p15b,Period of job seeking/establishing a new business/firm (in months),numeric,0-98,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p16a1,propinsi tpt kerja,categorical,11:nanggroe aceh darussalam;12:sumatera utara;13:sumatera barat;14:riau;15:jambi;16:sumatera selatan;17:bengkulu;18:lampung;19:bangka belitung;21:kepulauan riau;31:dki jakarta;32:jawa barat;33:jawa tengah;34:di yogyakarta;35:jawa timur;36:banten;51:bali;52:nusa tenggara barat;53:nusa tenggara timur;61:kalimantan barat;62:kalimantan tengah;63:kalimantan selatan;64:kalimantan timur;71:sulawesi utara;72:sulawesi tengah;73:sulawesi selatan;74:sulawesi tenggara;75:gorontalo;76:sulbar;81:maluku;82:maluku utara;91:papua barat;94:papua;96:luar negri,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p16a2,kab tpt kerja,numeric,-,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p16b,pp setiap hari (komuter),categorical,1:setiap hari;2:setiap minggu;3:setiap bulan,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p17,mempunyai pekerjaan tambahan,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p18,lapangan pekerjaan tambahan,categorical,"[KBLI 2005 code, 5 digits, leading zero not stored - code list not included]",dta_content
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p19,Main reason seeking for a job/establishing a new business/firm,categorical,1:tamat/tdk sekolah;2:tg jawab cari nafkah;3:menambah penghadilan;4:pek kurang sesuai;5:phk/usaha terhenti;6:lainnya,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20a,Efforts to find a new job/establishing a new business/firm: Registering at the j,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20b,Efforts to find a new job/establishing a new business/firm: Applying directly to,categorical,3:ya;4:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20c,Efforts to find a new job/establishing a new business/firm: Applying through adv,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20d,Efforts to find a new job/establishing a new business/firm: Applying through rel,categorical,3:ya;4:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20e,Efforts to find a new job/establishing a new business/firm: Obtaining capital/eq,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20f,Efforts to find a new job/establishing a new business/firm: Looking for location,categorical,3:ya;4:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20g,Efforts to find a new job/establishing a new business/firm: Applying for permits,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p20h,Efforts to find a new job/establishing a new business/firm: Others,categorical,3:ya;4:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p21,Number of months seeking for a job/establishing a new business/firm,numeric,0-98,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p22,Job being sought/business being established (full time/part time),categorical,1:pekerjaan purna waktu;2:pekerjaan paruh waktu,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p23,Main reason not seeking for a job or establishing a new business/firm,categorical,1:putus asa:merasa tdk mungkin mendapat pekerjaan;2:sudah bekerja tapi belum mulai bekerja;3:sekolah;4:mengurus rumahtangga;5:sudah punya pekerjaan;6:sudah cukup;7:tidak mampu bekerja;8:lainnya,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p24,"If offered a job, would accept or not",categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p25,Ever have a job/business before,categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p26,"Quit or moved into another job after August 31, 2006",categorical,1:ya;2:tidak,metadata+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p27,lapangan pekerjaan sebelum berhenti,categorical,"[KBLI 2005 code, 5 digits, leading zero not stored - code list not included]",dta_content
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,b4p28,status pekerjaan sebelum berhenti,categorical,1:berusaha sendiri;2:berusaha dibantu buruh tidak tetap/brh tdk dibayar;3:berusaha dibantu buruh tetap/brh dibayar;4:buruh/karyawan;5:pek bebas pertanian;6:pek bebas non tani;7:pek tak dibayar,metadata+dta
+0:IDENTITAS & RANCANGAN SAMPEL,weight,Individual Weight,numeric,1-3011,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,kji,Type of occupation: KJI,categorical,"1:tenaga profesional, teknisi dan tenaga lain ybdi;2:tenaga kepemimpinan dan ketatalaksanaan;3:pejabat pelaksana, tenaga tata usaha dan tenaga ybdi;4:tenaga usaha penjualan;5:tenaga usaha jasa;6:t u tani, kebun, ternak, ikan, hutann dan perburuan;10:x/00. lainnya;789:7/8/9. tenaga produksi op alat angkutan dan pekerja kasar",metadata+dta
+V:KETERANGAN KETENAGAKERJAAN,klui,Type of industry/line of business: KLUI,categorical,1:pertanian;2:pertambangan;3:industri;4:lga;5:bangunan;6:perdagangan;7:angkutan;8:keuangan;9:jasa,metadata+dta

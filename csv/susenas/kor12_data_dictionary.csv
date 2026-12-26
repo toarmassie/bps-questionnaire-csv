@@ -1,0 +1,213 @@
+module,var_name,label,type,values
+rt,urut,Nomor urut rumah tangga (key variable for merge data),categorical,-
+rt,b1r1,Blok I. Keterangan Tempat R.1: Provinsi,categorical,-
+rt,b1r2,Blok I. Keterangan Tempat R.2: Kabupaten/Kota,categorical,-
+rt,b1r5,Blok I. Keterangan Tempat R.5: Klasifikasi desa/kelurahan,categorical,1:Perkotaan;2:Perdesaan
+rt,b1r8,Blok I. Keterangan Tempat R.8: Nomor urut sampel rumah tangga,numeric,-
+rt,b1r11,Blok I. Keterangan Tempat R.11: Hasil kunjungan,categorical,1:Berhasil;2:Menolak;3:Tidak dapat ditemui
+rt,b2r1,Blok II. Ringkasan R.1: Banyaknya anggota rumah tangga,numeric,numeric
+rt,b2r2,Blok II. Ringkasan R.2: Banyaknya anggota rumah tangga umur 0 - 4 tahun,numeric,numeric
+rt,b2r3,Blok II. Ringkasan R.3: Banyaknya anggota rumah tangga umur 5 tahun ke atas,numeric,numeric
+rt,b2r4,Blok II. Ringkasan R.4: Banyaknya anggota rumah tangga umur 10 tahun ke atas,numeric,numeric
+rt,b2r5,Blok II. Ringkasan R.5: Banyaknya anggota rumah tangga umur 10 tahun ke atas yang bekerja selama 3 bulan terakhir,numeric,numeric
+rt,b4br1,Blok IV.B: Adakah Pembantu/Satpam/Sopir yang mendapat makan tetapi tidak menginap?,categorical,1:Ada;2:Tidak
+rt,b4br1a,"Blok IV.B: Jika ada, isikan jumlahnya: Pembantu (orang)",numeric,numeric
+rt,b4br1b,"Blok IV.B: Jika ada, isikan jumlahnya: Satpam (orang)",numeric,numeric
+rt,b4br1c,"Blok IV.B: Jika ada, isikan jumlahnya: Sopir (orang)",numeric,numeric
+rt,b4br1d,"Blok IV.B: Jika ada, isikan jumlahnya: Lainnya (orang)",numeric,numeric
+rt,b6r1,Blok VI. Keterangan Perumahan R.1: Bangunan sensus yang ditempati merupakan:,categorical,1:Bangunan tempat tinggal;2:Bangunan campuran
+rt,b6r2,Blok VI. Keterangan Perumahan R.2: Banyaknya rumah tangga dalam bangunan sensus,categorical,1:Satu rumah tangga;2:Lebih dari satu rumah tangga
+rt,b6r3,Blok VI. Keterangan Perumahan R.3: Status penguasaan bangunan tempat tinggal yang ditempati:,categorical,1:Milik sendiri;2:Kontrak;3:Sewa;4:Bebas sewa milik orang lain;5:Bebas sewa milik orang tua/sanak/saudara;6:Dinas;7:Lainnya
+rt,b6r4,Blok VI. Keterangan Perumahan R.4: [Jika R.3=1 (milik sendiri)] Status tanah tempat tinggal:,categorical,1:Hak milik;2:Hak guna bangunan;3:Hak pakai;4:Lainnya
+rt,b6r5,Blok VI. Keterangan Perumahan R.5: Jenis atap terluas:,categorical,1:Beton;2:Genteng;3:Sirap;4:Seng;5:Asbes;6:Ijuk/rumbia;7:Lainnya
+rt,b6r6,Blok VI. Keterangan Perumahan R.6: Jenis dinding terluas:,categorical,1:Tembok;2:Kayu;3:Bambu;4:Lainnya
+rt,b6r7,Blok VI. Keterangan Perumahan R.7: Jenis lantai terluas:,categorical,1:Marmer/keramik/granit;2:Tegel/teraso;3:Semen;4:Kayu;5:Tanah;6:Lainnya
+rt,b6r8,Blok VI. Keterangan Perumahan R.8: Luas lantai (m2),numeric,numeric
+rt,b6r9a,Blok VI. Keterangan Perumahan R.9.a: Sumber air minum utama:,categorical,1:Air kemasan bermerk;2:Air isi ulang;3:Leding meteran;4:Leding eceran;5:Sumur bor/pompa;6:Sumur terlindung;7:Sumur tak terlindung;8:Mata air terlindung;9:Mata air tak terlindung;10:Air sungai;11:Air hujan;12:Lainnya
+rt,b6r9b,Blok VI. Keterangan Perumahan R.9.b: [Jika R.9.a = 05 s.d. 09 (pompa/sumur/mata air)] Jarak ke tempat penampungan limbah/kotoran/tinja terdekat:,categorical,1:< 10 m;2:>= 10 m;3:Tidak tahu
+rt,b6r10,"Blok VI. Keterangan Perumahan R.10: [Jika R.9.a = 03, 05 s.d. 12] Penggunaan fasilitas air minum:",categorical,1:Sendiri;2:Bersama;3:Umum;4:Tidak ada
+rt,b6r11,Blok VI. Keterangan Perumahan R.11: Cara memperoleh air minum:,categorical,1:Membeli;2:Langganan;3:Tidak membeli
+rt,b6r12a,Blok VI. Keterangan Perumahan R.12.a: Sumber air untuk mandi/cuci,categorical,1:Air kemasan bermerk;2:Air isi ulang;3:Leding meteran;4:Leding eceran;5:Sumur bor/pompa;6:Sumur terlindung;7:Sumur tak terlindung;8:Mata air terlindung;9:Mata air tak terlindung;10:Air sungai;11:Air hujan;12:Lainnya
+rt,b6r12b,Blok VI. Keterangan Perumahan R.12.b: Air tersebut diperoleh dengan cara,categorical,1:Membeli;2:Langganan;3:Tidak membeli
+rt,b6r13a,Blok VI. Keterangan Perumahan R.13.a: Penggunaan fasilitas tempat buang air besar:,categorical,1:Sendiri;2:Bersama;3:Umum;4:Tidak ada
+rt,b6r13b,Blok VI. Keterangan Perumahan R.13.b: Jenis kloset:,categorical,1:Leher angsa;2:Plengsengan;3:Cemplung/cubluk;4:Tidak pakai
+rt,b6r13c,Blok VI. Keterangan Perumahan R.13.c: Tempat pembuangan akhir tinja:,categorical,1:Tangki/SPAL;2:Kolam/sawah;3:Sungai/danau/laut;4:Lubang tanah;5:Pantai/tanah lapang/kebun;6:Lainnya
+rt,b6r14a,Blok VI. Keterangan Perumahan R.14.a: Sumber penerangan:,categorical,1:Listrik PLN;2:Listrik non PLN;3:Petromak/aladin;4:Pelita/sentir/obor;5:Lainnya
+rt,b6r14b,Blok VI. Keterangan Perumahan R.14.b: [Jika listrik PLN (R.14.a = 1)] Daya terpasang:,categorical,1:450 watt;2:900 watt;3:1.300 watt;4:2.200 watt;5:> 2.200 watt;6:Tanpa meteran
+rt,b6r15,Blok VI. Keterangan Perumahan R.15: Bahan bakar/energi utama untuk memasak:,categorical,1:Listrik;2:Gas/elpiji;3:Gas kota;4:Minyak tanah;5:Arang;6:Briket;7:Kayu;8:Lainnya
+rt,b7r1a,Blok VII.A. Program Pengentasan Kemiskinan R.1.a: Apakah ada anggota rumah tangga yang mendapatkan pelayanan kesehatan gratis selama 6 bulan terakhir?,categorical,1:Ya;2:Tidak
+rt,b7r1b,"Blok VII.A. Program Pengentasan Kemiskinan R.1.b: Jika ""Ya"" (R.1.a=1), kartu/surat yang digunakan:",categorical,1:Jamkesmas;2:Kartu Sehat;3:Surat Miskin/SKTM;4:Lainnya
+rt,b7r1bl,Blok VII.A. Program Pengentasan Kemiskinan R.1.b: Kartu/surat yang digunakan - Lainnya (isian teks),categorical,-
+rt,b7r2a,Blok VII.A. Program Pengentasan Kemiskinan R.2.a: Apakah rumah tangga pernah membeli/mendapat beras miskin (raskin) selama 3 bulan terakhir?,categorical,1:Ya;2:Tidak
+rt,b7r2b,"Blok VII.A. Program Pengentasan Kemiskinan R.2.b: Jika ""Ya"" (R.2.a = 1), berapa kg beras miskin (raskin) yang terakhir dibeli? (kg)",numeric,numeric
+rt,b7r2c,Blok VII.A. Program Pengentasan Kemiskinan R.2.c: Berapa rupiah per kg yang dibayar oleh rumah tangga untuk membeli beras miskin (raskin) yang terakhir? (Rp),numeric,numeric
+rt,b7r3a1,"Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Apakah ada anggota rumah tangga yang menerima kredit usaha dalam setahun terakhir? [Isikan kode 1 bila ya, kode 2 bila tidak] 1. Program Nasional Pemberdayaan Masyarakat (PNPM) Mandiri",categorical,1:Ya;2:Tidak
+rt,b7r3a2,"Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Apakah ada anggota rumah tangga yang menerima kredit usaha dalam setahun terakhir? [Isikan kode 1 bila ya, kode 2 bila tidak] 2. Program pemerintah lainnya",categorical,1:Ya;2:Tidak
+rt,b7r3a3,"Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Apakah ada anggota rumah tangga yang menerima kredit usaha dalam setahun terakhir? [Isikan kode 1 bila ya, kode 2 bila tidak] 3. Kredit Usaha Rakyat (KUR)",categorical,1:Ya;2:Tidak
+rt,b7r3a4,"Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Apakah ada anggota rumah tangga yang menerima kredit usaha dalam setahun terakhir? [Isikan kode 1 bila ya, kode 2 bila tidak] 4. Program Bank selain KUR",categorical,1:Ya;2:Tidak
+rt,b7r3a5,"Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Apakah ada anggota rumah tangga yang menerima kredit usaha dalam setahun terakhir? [Isikan kode 1 bila ya, kode 2 bila tidak] 5. Program Koperasi",categorical,1:Ya;2:Tidak
+rt,b7r3a6,"Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Apakah ada anggota rumah tangga yang menerima kredit usaha dalam setahun terakhir? [Isikan kode 1 bila ya, kode 2 bila tidak] 6. Perorangan",categorical,1:Ya;2:Tidak
+rt,b7r3a7,"Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Apakah ada anggota rumah tangga yang menerima kredit usaha dalam setahun terakhir? [Isikan kode 1 bila ya, kode 2 bila tidak] 7. Lainnya",categorical,1:Ya;2:Tidak
+rt,b7r3a7l,Blok VII.A. Program Pengentasan Kemiskinan R.3.a: Kredit usaha - 7. Lainnya (isian teks),categorical,-
+rt,b7r3b,"Blok VII.A. Program Pengentasan Kemiskinan R.3.b: Jika kredit usaha yang diterima lebih dari 1 jenis, mana yang terbesar? (Tuliskan salah satu kode kredit usaha, 1 s.d. 7 dari Rincian 3.a)",categorical,1:Program Nasional Pemberdayaan Masyarakat (PNPM) Mandiri;2:Program pemerintah lainnya;3:Kredit Usaha Rakyat (KUR);4:Program Bank selain KUR;5:Program Koperasi;6:Perorangan;7:Lainnya
+rt,b7r4a,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] a. Sepeda",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4b,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] b. Sepeda motor",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4c,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] c. Perahu",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4d,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] d. TV kabel",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4e,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] e. AC",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4f,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] f. Pemanas air (Water heater)",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4g,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] g. Tabung gas 12 kg atau lebih",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4h,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] h. Lemari es/kulkas",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4i,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] i. Perahu motor",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r4j,"Blok VII.B. Aset dan Jaminan R.4: Apakah rumah tangga ini memiliki barang-barang sebagai berikut? [Isikan kode 1 jika memiliki, kode 2 jika tidak memiliki] j. Mobil",categorical,1:Memiliki;2:Tidak memiliki
+rt,b7r5a,"Blok VII.B. Aset dan Jaminan R.5.a: Dalam sebulan terakhir, apakah penghasilan rumah tangga ini cukup untuk memenuhi kebutuhan sehari-hari?",categorical,1:Ya;2:Tidak
+rt,b7r5ba,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] a. Menggunakan uang simpanan",categorical,1:Ya;2:Tidak
+rt,b7r5bb,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] b. Menjual barang milik sendiri",categorical,1:Ya;2:Tidak
+rt,b7r5bc,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] c. Meminjam dari saudara/famili",categorical,1:Ya;2:Tidak
+rt,b7r5bd,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] d. Meminjam dari teman, tetangga",categorical,1:Ya;2:Tidak
+rt,b7r5be,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] e. Meminjam dari tukang kredit",categorical,1:Ya;2:Tidak
+rt,b7r5bf,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] f. Meminjam tunai dari bank",categorical,1:Ya;2:Tidak
+rt,b7r5bg,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] g. Meminjam dari koperasi",categorical,1:Ya;2:Tidak
+rt,b7r5bh,"Blok VII.B. Aset dan Jaminan R.5.b: Jika ""tidak"" (R.5.A=2), dari mana rumah tangga ini memenuhi kekurangannya? [Isikan kode 1 bila ya, kode 2 bila tidak] h. Menggadaikan barang",categorical,1:Ya;2:Tidak
+rt,b7r6a,"Blok VII.B. Aset dan Jaminan R.6: Apakah tersedia jaminan pembiayaan/asuransi kesehatan untuk keperluan berobat jalan/rawat inap di bawah ini? [Isikan kode 1 jika ya, kode 2 jika tidak] a. JPK PNS/Veteran/Pensiun (Askes)",categorical,1:Ya;2:Tidak
+rt,b7r6b,"Blok VII.B. Aset dan Jaminan R.6: Apakah tersedia jaminan pembiayaan/asuransi kesehatan untuk keperluan berobat jalan/rawat inap di bawah ini? [Isikan kode 1 jika ya, kode 2 jika tidak] b. JPK Jamsostek",categorical,1:Ya;2:Tidak
+rt,b7r6c,"Blok VII.B. Aset dan Jaminan R.6: Apakah tersedia jaminan pembiayaan/asuransi kesehatan untuk keperluan berobat jalan/rawat inap di bawah ini? [Isikan kode 1 jika ya, kode 2 jika tidak] c. Asuransi Kesehatan Swasta",categorical,1:Ya;2:Tidak
+rt,b7r6d,"Blok VII.B. Aset dan Jaminan R.6: Apakah tersedia jaminan pembiayaan/asuransi kesehatan untuk keperluan berobat jalan/rawat inap di bawah ini? [Isikan kode 1 jika ya, kode 2 jika tidak] d. Tunjangan/penggantian biaya oleh perusahaan",categorical,1:Ya;2:Tidak
+rt,b7r6e,"Blok VII.B. Aset dan Jaminan R.6: Apakah tersedia jaminan pembiayaan/asuransi kesehatan untuk keperluan berobat jalan/rawat inap di bawah ini? [Isikan kode 1 jika ya, kode 2 jika tidak] e. JPK MM/Kartu Sehat/JPK Gakin/Kartu Miskin/Kartu Jamkesmas",categorical,1:Ya;2:Tidak
+rt,b7r6f,"Blok VII.B. Aset dan Jaminan R.6: Apakah tersedia jaminan pembiayaan/asuransi kesehatan untuk keperluan berobat jalan/rawat inap di bawah ini? [Isikan kode 1 jika ya, kode 2 jika tidak] f. Dana Sehat",categorical,1:Ya;2:Tidak
+rt,b7r6g,"Blok VII.B. Aset dan Jaminan R.6: Apakah tersedia jaminan pembiayaan/asuransi kesehatan untuk keperluan berobat jalan/rawat inap di bawah ini? [Isikan kode 1 jika ya, kode 2 jika tidak] g. JPKM/JPK Lain",categorical,1:Ya;2:Tidak
+rt,b8r1,Blok VIII. Teknologi Komunikasi dan Informasi R.1: Apakah di rumah tangga ini ada telepon rumah?,categorical,1:Ya;2:Tidak
+rt,b8r2a,Blok VIII. Teknologi Komunikasi dan Informasi R.2.a: Apakah ada anggota rumah tangga yang menguasai telepon seluler (HP)?,categorical,1:Ya;2:Tidak
+rt,b8r2b,Blok VIII. Teknologi Komunikasi dan Informasi R.2.b: [Jika (R2.a = 1)] Banyaknya anggota rumah tangga yang menguasai nomor HP yang aktif (orang),numeric,numeric
+rt,b8r2c,Blok VIII. Teknologi Komunikasi dan Informasi R.2.c: Jumlah nomor HP aktif yang dikuasai seluruh anggota rumah tangga (nomor),numeric,numeric
+rt,b8r3a,"Blok VIII. Teknologi Komunikasi dan Informasi R.3: Apakah di rumah tangga ini ada komputer? [Isikan kode 1 bila ya, kode 2 bila tidak] a. Desktop/Personal Computer (PC)",categorical,1:Ya;2:Tidak
+rt,b8r3b,"Blok VIII. Teknologi Komunikasi dan Informasi R.3: Apakah di rumah tangga ini ada komputer? [Isikan kode 1 bila ya, kode 2 bila tidak] b. Laptop/Notebook",categorical,1:Ya;2:Tidak
+rt,b9r1a,Blok IX. Sumber Penghasilan Rumah Tangga R.1.a: Sumber penghasilan terbesar rumah tangga (pilih dari anggota ruta dengan penghasilan terbesar): Lapangan Usaha (Kode lihat Blok V.D Rincian 30),categorical,"1:Pertanian tanaman padi & palawija;2:Hortikultura;3:Perkebunan;4:Perikanan;5:Peternakan;6:Kehutanan & pertanian lainnya;7:Pertambangan & penggalian;8:Industri pengolahan;9:Listrik & gas;10:Konstruksi/bangunan;11:Perdagangan;12:Hotel dan rumah makan;13:Transportasi dan pergudangan;14:Informasi dan komunikasi;15:Keuangan dan asuransi;16:Jasa pendidikan;17:Jasa kesehatan;18:Jasa kemasyarakatan, pemerintahan, & perorangan;19:Lainnya"
+rt,b9r1b,Blok IX. Sumber Penghasilan Rumah Tangga R.1.b: Status Pekerjaan:,categorical,0:Penerima pendapatan;1:Buruh/karyawan;2:Pengusaha
+rt,kabu,Kode gabungan provinsi dan kabupaten/kota (pengenal wilayah),categorical,-
+rt,exp_cap,"Rata-rata pengeluaran per kapita sebulan (Rp) - variabel turunan, bukan pertanyaan kuesioner",numeric,numeric
+rt,wert,Penimbang rumah tangga,numeric,numeric
+rt,expend,"Pengeluaran rumah tangga sebulan (Rp) - variabel turunan, bukan pertanyaan kuesioner",numeric,numeric
+individu,urut,Nomor urut rumah tangga (key variable for merge data),categorical,-
+individu,b1r1,Blok I. Keterangan Tempat R.1: Provinsi,categorical,-
+individu,b1r2,Blok I. Keterangan Tempat R.2: Kabupaten/Kota,categorical,-
+individu,b1r5,Blok I. Keterangan Tempat R.5: Klasifikasi desa/kelurahan,categorical,1:Perkotaan;2:Perdesaan
+individu,b1r8,Blok I. Keterangan Tempat R.8: Nomor urut sampel rumah tangga,numeric,-
+individu,nart,Blok IV.A Kolom (1): No. urut anggota rumah tangga,numeric,-
+individu,hb,Blok IV.A Kolom (3): Hubungan dengan kepala rumah tangga [Kode],categorical,1:Kepala ruta;2:Istri/suami;3:Anak;4:Menantu;5:Cucu;6:Orang tua/mertua;7:Famili lain;8:Pembantu rt;9:Lainnya
+individu,jk,Blok IV.A Kolom (4): Jenis Kelamin,categorical,1:Laki-laki;2:Perempuan
+individu,umur,Blok IV.A Kolom (5): Umur (Tahun),numeric,numeric
+individu,kwn,Blok IV.A Kolom (6): Status perkawinan [Kode],categorical,1:Belum kawin;2:Kawin;3:Cerai hidup;4:Cerai mati
+individu,jahat1,Blok IV.A Kolom (7): Apakah menjadi korban kejahatan dalam setahun terakhir? [Kode jenis kejahatan],categorical,"1:Ya, Pencurian;2:Ya, Perampokan;3:Ya, Pembunuhan;4:Ya, Penipuan;5:Ya, Perkosaan;6:Ya, Lainnya;7:Tidak"
+individu,jahat2,"Blok IV.A Kolom (8): Jika Kol. (7) berkode 1 sd 6, Apakah dilaporkan ke Polisi?",categorical,1:Ya;2:Tidak
+individu,pergi1,"Blok IV.A Kolom (9): Berapa kali bepergian selama 3 bulan kalender? Jika tidak bepergian isikan ""00""",numeric,numeric;0:tidak bepergian
+individu,pergi2,Blok IV.A Kolom (10): Jika bepergian (Kol. (9) != 00) Tujuan utama bepergian yang terakhir [Kode],categorical,1:Berlibur/rekreasi;2:Profesi/bisnis;3:Misi/pertemuan/kongres;4:Pendidikan/pelatihan;5:Kesehatan;6:Berziarah/keagamaan;7:Mengunjungi teman/keluarga;8:Olahraga/kesenian;9:Lainnya
+individu,pergi3,Blok IV.A Kolom (11): Provinsi tujuan utama pada bepergian yang terakhir [Kode],categorical,11:Aceh;12:Sumatera Utara;13:Sumatera Barat;14:Riau;15:Jambi;16:Sumatera Selatan;17:Bengkulu;18:Lampung;19:Bangka Belitung;21:Kepulauan Riau;31:DKI Jakarta;32:Jawa Barat;33:Jawa Tengah;34:DI Yogyakarta;35:Jawa Timur;36:Banten;51:Bali;52:Nusa Tenggara Barat;53:Nusa Tenggara Timur;61:Kalimantan Barat;62:Kalimantan Tengah;63:Kalimantan Selatan;64:Kalimantan Timur;71:Sulawesi Utara;72:Sulawesi Tengah;73:Sulawesi Selatan;74:Sulawesi Tenggara;75:Gorontalo;76:Sulawesi Barat;81:Maluku;82:Maluku Utara;91:Papua Barat;94:Papua
+individu,akte1,Blok IV.A Kolom (12): Anggota ruta berumur 0-17 tahun. Apakah mempunyai akte kelahiran dari kantor catatan sipil? Boleh saya melihatnya? [Kode],categorical,"1:Ya, dapat ditunjukkan;2:Ya, Tidak dapat ditunjukkan;3:Tidak punya;4:Tidak tahu"
+individu,akte2,"Blok IV.A Kolom (13): Jika Kol. (12) berkode 3 atau 4 (tidak punya/TT), Apa alasan utamanya [Jawaban jangan dibacakan!] [Kode]",categorical,1:Biaya mahal/tidak ada biaya;2:Perjalanan jauh;3:Tidak tahu kelahiran harus dicatat;4:Tidak tahu cara mengurusnya;5:Tidak merasa perlu;6:Lainnya
+individu,praskl1,Blok IV.A Kolom (14): Anggota ruta berumur 0-6 tahun. Apakah pernah mengikuti pendidikan pra sekolah?,categorical,"1:Ya, pernah;2:Ya, sedang;3:Tidak"
+individu,praskl2,"Blok IV.A Kolom (15): Jika Kol. (14) berkode 1 atau 2, jenis pendidikan pra sekolah [Kode]",categorical,"1:TK/BA/RA;2:Kelompok Bermain;3:Taman Penitipan Anak;4:Pos PAUD/PAUD terintegrasi BKB/Posyandu;5:Satuan PAUD Sejenis lainnya (PAUD-TAAM, PAUD-PAK, PAUD-BIA, TKQ, & PAUD Lembaga lainnya)"
+individu,praskl3,Blok IV.A Kolom (16): Anggota ruta berumur 3-6 tahun dan Kolom 14 berkode 1 atau 2. Apakah mengikuti pendidikan pra sekolah dalam 3 bulan terakhir?,categorical,1:Ya;2:Tidak
+individu,praskl4,"Blok IV.A Kolom (17): Jika Kol. (16) berkode 1, Sarana angkutan yang biasa digunakan untuk sekolah [Kode]",categorical,1:Tanpa kendaraan;2:Sepeda;3:Sepeda motor pribadi;4:Becak/dokar;5:Kendaraan umum dg rute tertentu;6:Kendaraan bermotor umum lainnya;7:Mobil pribadi;8:Sepeda motor dinas;9:Mobil dinas;10:Lainnya
+individu,b5_tl1,"Blok V: Tempat lahir, Provinsi/negara (Diisi editor)",categorical,-
+individu,b5_tl2,"Blok V: Tempat lahir, Kabupaten/kota (Diisi editor)",categorical,-
+individu,b5_tt1,"Blok V: Tempat tinggal 5 tahun yang lalu, Provinsi/negara (Diisi editor) [Isikan ""00"" bila anggota ruta berumur 00-04 tahun]",categorical,-
+individu,b5_tt2,"Blok V: Tempat tinggal 5 tahun yang lalu, Kabupaten/kota (Diisi editor) [Isikan ""00"" bila anggota ruta berumur 00-04 tahun]",categorical,-
+individu,b5_ibu,Blok V: No. Urut ibu kandung [Isikan 00 bila ibu kandung tidak tinggal di ruta ini],numeric,numeric;0:ibu kandung tidak tinggal di rumah tangga ini
+individu,b5_info,"Blok V: Pemberi informasi, No. Urut",numeric,-
+individu,b5r1a,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] a. Panas",categorical,1:Ada;2:Tidak ada
+individu,b5r1b,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] b. Batuk",categorical,1:Ada;2:Tidak ada
+individu,b5r1c,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] c. Pilek",categorical,1:Ada;2:Tidak ada
+individu,b5r1d,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] d. Asma/napas sesak/cepat",categorical,1:Ada;2:Tidak ada
+individu,b5r1e,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] e. Diare/buang-buang air",categorical,1:Ada;2:Tidak ada
+individu,b5r1f,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] f. Sakit kepala berulang",categorical,1:Ada;2:Tidak ada
+individu,b5r1g,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] g. Sakit gigi",categorical,1:Ada;2:Tidak ada
+individu,b5r1h,"Blok V.A. Keterangan Kesehatan R.1: Apakah dalam 1 bulan terakhir mempunyai keluhan kesehatan seperti di bawah ini? [Isikan kode 1 bila ada, kode 2 bila tidak ada] h. Lainnya (misalnya: Campak, telinga berair/congek, sakit kuning/liver, kejang-kejang, lumpuh, pikun, kecelakaan, dll.)",categorical,1:Ada;2:Tidak ada
+individu,b5r2,"Blok V.A. Keterangan Kesehatan R.2: Kalau ada keluhan, apakah menyebabkan terganggunya pekerjaan, sekolah, atau kegiatan sehari-hari?",categorical,1:Ya;2:Tidak
+individu,b5r3,Blok V.A. Keterangan Kesehatan R.3: Lamanya terganggu (hari),numeric,numeric
+individu,b5r4a,Blok V.A. Keterangan Kesehatan R.4.a: Apakah pernah mengobati sendiri dalam 1 bulan terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r4b1,"Blok V.A. Keterangan Kesehatan R.4.b: Jenis obat/cara pengobatan yang digunakan: [Isikan kode 1 bila ya, kode 2 bila tidak] 1. Tradisional",categorical,1:Ya;2:Tidak
+individu,b5r4b2,"Blok V.A. Keterangan Kesehatan R.4.b: Jenis obat/cara pengobatan yang digunakan: [Isikan kode 1 bila ya, kode 2 bila tidak] 2. Modern",categorical,1:Ya;2:Tidak
+individu,b5r4b3,"Blok V.A. Keterangan Kesehatan R.4.b: Jenis obat/cara pengobatan yang digunakan: [Isikan kode 1 bila ya, kode 2 bila tidak] 3. Lainnya",categorical,1:Ya;2:Tidak
+individu,b5r5,Blok V.A. Keterangan Kesehatan R.5: Apakah pernah berobat jalan dalam 1 bulan terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r6a,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] a. RS Pemerintah (kali),numeric,numeric
+individu,b5r6b,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] b. RS Swasta (kali),numeric,numeric
+individu,b5r6c,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] c. Praktek dokter/poliklinik (kali),numeric,numeric
+individu,b5r6d,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] d. Puskesmas/Pustu (kali),numeric,numeric
+individu,b5r6e,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] e. Praktek nakes (kali),numeric,numeric
+individu,b5r6f,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] f. Praktek batra (kali),numeric,numeric
+individu,b5r6g,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] g. Dukun bersalin (kali),numeric,numeric
+individu,b5r6h,Blok V.A. Keterangan Kesehatan R.6: Berapa kali berobat jalan selama 1 bulan terakhir: [Isikan frekuensi berobat jalan untuk setiap fasilitas] h. Lainnya (kali),numeric,numeric
+individu,b5r7,Blok V.A. Keterangan Kesehatan R.7: Apakah pernah berobat jalan dalam 6 bulan terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r8,Blok V.A. Keterangan Kesehatan R.8: Apakah pernah rawat inap dalam 1 tahun terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r9a,Blok V.A. Keterangan Kesehatan R.9: Lamanya hari rawat inap (dalam hari): a. RS Pemerintah,numeric,numeric
+individu,b5r9b,Blok V.A. Keterangan Kesehatan R.9: Lamanya hari rawat inap (dalam hari): b. RS Swasta,numeric,numeric
+individu,b5r9c,Blok V.A. Keterangan Kesehatan R.9: Lamanya hari rawat inap (dalam hari): c. Puskesmas,numeric,numeric
+individu,b5r9d,Blok V.A. Keterangan Kesehatan R.9: Lamanya hari rawat inap (dalam hari): d. Praktek nakes,numeric,numeric
+individu,b5r9e,Blok V.A. Keterangan Kesehatan R.9: Lamanya hari rawat inap (dalam hari): e. Praktek batra,numeric,numeric
+individu,b5r9f,Blok V.A. Keterangan Kesehatan R.9: Lamanya hari rawat inap (dalam hari): f. Lainnya,numeric,numeric
+individu,b5r10a,Blok V.B. Kesehatan Balita R.10.a: Umur dalam bulan [Jika isian != 00 ke R.11] (bulan),numeric,0-59
+individu,b5r10b,Blok V.B. Kesehatan Balita R.10.b: [Jika R.10.a = 00] Umur dalam hari (hari),numeric,numeric
+individu,b5r11a,Blok V.B. Kesehatan Balita R.11: Siapa yang menolong proses kelahiran? [Isikan kode jawaban langsung ke kotak] a. Pertama,categorical,1:Dokter;2:Bidan;3:Tenaga paramedis lain;4:Dukun bersalin;5:Famili/keluarga;6:Lainnya
+individu,b5r11b,Blok V.B. Kesehatan Balita R.11: Siapa yang menolong proses kelahiran? [Isikan kode jawaban langsung ke kotak] b. Terakhir,categorical,1:Dokter;2:Bidan;3:Tenaga paramedis lain;4:Dukun bersalin;5:Famili/keluarga;6:Lainnya
+individu,b5r12a,"Blok V.B. Kesehatan Balita R.12: Berapa kali sudah mendapat imunisasi? [Isikan 0, bila belum pernah diimunisasi] a. BCG (kali)",numeric,numeric;0:belum pernah diimunisasi
+individu,b5r12b,"Blok V.B. Kesehatan Balita R.12: Berapa kali sudah mendapat imunisasi? [Isikan 0, bila belum pernah diimunisasi] b. DPT (kali)",numeric,numeric;0:belum pernah diimunisasi
+individu,b5r12c,"Blok V.B. Kesehatan Balita R.12: Berapa kali sudah mendapat imunisasi? [Isikan 0, bila belum pernah diimunisasi] c. Polio (kali)",numeric,numeric;0:belum pernah diimunisasi
+individu,b5r12d,"Blok V.B. Kesehatan Balita R.12: Berapa kali sudah mendapat imunisasi? [Isikan 0, bila belum pernah diimunisasi] d. Campak/Morbili (kali)",numeric,numeric;0:belum pernah diimunisasi
+individu,b5r12e,"Blok V.B. Kesehatan Balita R.12: Berapa kali sudah mendapat imunisasi? [Isikan 0, bila belum pernah diimunisasi] e. Hepatitis B (kali)",numeric,numeric;0:belum pernah diimunisasi
+individu,b5r13a,Blok V.B. Kesehatan Balita R.13.a: Apakah pernah diberi Air Susu Ibu (ASI)?,categorical,1:Ya;2:Tidak
+individu,b5r13b1,"Blok V.B. Kesehatan Balita R.13.b: [Jika ""Ya"" (R.13.a=1)] Lama pemberian ASI: [Isikan dalam ""hari"" bila umur < 1 bulan dan dalam ""bulan"" bila umur >= 1 bulan] 1. Lama pemberian ASI",numeric,numeric
+individu,b5r13b2,"Blok V.B. Kesehatan Balita R.13.b: [Jika ""Ya"" (R.13.a=1)] Lama pemberian ASI: [Isikan dalam ""hari"" bila umur < 1 bulan dan dalam ""bulan"" bila umur >= 1 bulan] 2. ASI saja",numeric,numeric
+individu,b5r13b3,"Blok V.B. Kesehatan Balita R.13.b: [Jika ""Ya"" (R.13.a=1)] Lama pemberian ASI: [Isikan dalam ""hari"" bila umur < 1 bulan dan dalam ""bulan"" bila umur >= 1 bulan] 3. ASI dengan makanan pendamping",numeric,numeric
+individu,b5r14,Blok V.C. Keterangan Pendidikan R.14: Partisipasi bersekolah:,categorical,1:Tidak/belum pernah bersekolah;2:Masih bersekolah;3:Tidak bersekolah lagi
+individu,b5r15,Blok V.C. Keterangan Pendidikan R.15: Jenjang dan jenis pendidikan tertinggi yang pernah/sedang diduduki:,categorical,1:SD/SDLB;2:M. Ibtidaiyah;3:Paket A;4:SMP/SMPLB;5:M. Tsanawiyah;6:Paket B;7:SMA/SMLB;8:M. Aliyah;9:SMK;10:Paket C;11:D1/D2;12:D3/Sarjana Muda;13:D4/S1;14:S2/S3
+individu,b5r16,Blok V.C. Keterangan Pendidikan R.16: Tingkat/kelas tertinggi yang pernah/sedang diduduki:,categorical,1:Kelas 1;2:Kelas 2;3:Kelas 3;4:Kelas 4;5:Kelas 5;6:Kelas 6;7:Kelas 7;8:Tamat
+individu,b5r17,Blok V.C. Keterangan Pendidikan R.17: Ijazah/STTB tertinggi yang dimiliki:,categorical,1:Tidak Punya Ijazah SD;2:SD/SDLB;3:M. Ibtidaiyah;4:Paket A;5:SMP/SMPLB;6:M. Tsanawiyah;7:Paket B;8:SMA/SMLB;9:M. Aliyah;10:SMK;11:Paket C;12:D1/D2;13:D3/Sarjana Muda;14:D4/S1;15:S2/S3
+individu,b5r18a,Blok V.C. Keterangan Pendidikan R.18.a: Mengikuti pendidikan dalam 3 bulan terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r18b,"Blok V.C. Keterangan Pendidikan R.18.b: [Jika Ya, (R.18.a=1)] Apa sarana angkutan yang biasa digunakan untuk sekolah?",categorical,1:Tanpa kendaraan;2:Sepeda;3:Sepeda motor pribadi;4:Becak/dokar;5:Kendaraan umum dg rute tertentu;6:Kendaraan bermotor umum lainnya;7:Mobil pribadi;8:Sepeda motor dinas;9:Mobil dinas;10:Lainnya
+individu,b5r19a,"Blok V.C. Keterangan Pendidikan R.19: Dapat membaca dan menulis [Isikan kode 1 bila ya, kode 2 bila tidak] a. Huruf Latin",categorical,1:Ya;2:Tidak
+individu,b5r19b,"Blok V.C. Keterangan Pendidikan R.19: Dapat membaca dan menulis [Isikan kode 1 bila ya, kode 2 bila tidak] b. Huruf Arab",categorical,1:Ya;2:Tidak
+individu,b5r19c,"Blok V.C. Keterangan Pendidikan R.19: Dapat membaca dan menulis [Isikan kode 1 bila ya, kode 2 bila tidak] c. Huruf lainnya",categorical,1:Ya;2:Tidak
+individu,b5r20,Blok V.C. Keterangan Pendidikan R.20: Apakah pernah mengakses internet dalam 3 bulan terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r21a,"Blok V.C R.21: Jika ""Ya"" (R.20 = 1) Lokasi/media untuk mengakses internet [Isikan kode 1 bila ya, kode 2 bila tidak] 1. Rumah sendiri",categorical,1:Ya;2:Tidak
+individu,b5r21b,"Blok V.C R.21: Jika ""Ya"" (R.20 = 1) Lokasi/media untuk mengakses internet [Isikan kode 1 bila ya, kode 2 bila tidak] 2. Warnet",categorical,1:Ya;2:Tidak
+individu,b5r21c,"Blok V.C R.21: Jika ""Ya"" (R.20 = 1) Lokasi/media untuk mengakses internet [Isikan kode 1 bila ya, kode 2 bila tidak] 3. Kantor",categorical,1:Ya;2:Tidak
+individu,b5r21d,"Blok V.C R.21: Jika ""Ya"" (R.20 = 1) Lokasi/media untuk mengakses internet [Isikan kode 1 bila ya, kode 2 bila tidak] 4. Sekolah",categorical,1:Ya;2:Tidak
+individu,b5r21e,"Blok V.C R.21: Jika ""Ya"" (R.20 = 1) Lokasi/media untuk mengakses internet [Isikan kode 1 bila ya, kode 2 bila tidak] 5. HP/Ponsel",categorical,1:Ya;2:Tidak
+individu,b5r21f,"Blok V.C R.21: Jika ""Ya"" (R.20 = 1) Lokasi/media untuk mengakses internet [Isikan kode 1 bila ya, kode 2 bila tidak] 6. Lainnya (mis: Modem portable)",categorical,1:Ya;2:Tidak
+individu,b5r22,Blok V.C R.22: Untuk anggota ruta berumur 5-24 tahun tidak/belum pernah sekolah atau tidak bersekolah lagi [R.14 = 1 atau 3]. Alasan tidak/belum pernah bersekolah atau tidak bersekolah lagi:,categorical,1:Tidak ada biaya;2:Bekerja/mencari nafkah;3:Menikah/mengurus ruta;4:Merasa pendidikan cukup;5:Belum cukup umur;6:Malu karena ekonomi;7:Sekolah jauh;8:Cacat;9:Menunggu pengumuman;10:Tidak diterima;11:Lainnya
+individu,b5r23a,Blok V.C R.23: [Jika R.14 = 3] Kapan berhenti bersekolah? Bulan [Isikan '00' dan '0000' bila berhenti sebelum tahun 2002],numeric,numeric;0:berhenti bersekolah sebelum tahun 2002
+individu,b5r23b,Blok V.C R.23: [Jika R.14 = 3] Kapan berhenti bersekolah? Tahun [Isikan '00' dan '0000' bila berhenti sebelum tahun 2002],numeric,numeric;0:berhenti bersekolah sebelum tahun 2002
+individu,b5r24a1,Blok V.D. Ketenagakerjaan R.24.a: Apakah melakukan kegiatan seperti di bawah ini selama seminggu terakhir? 1. Bekerja,categorical,1:Ya;2:Tidak
+individu,b5r24a2,Blok V.D. Ketenagakerjaan R.24.a: Apakah melakukan kegiatan seperti di bawah ini selama seminggu terakhir? 2. Sekolah,categorical,1:Ya;2:Tidak
+individu,b5r24a3,Blok V.D. Ketenagakerjaan R.24.a: Apakah melakukan kegiatan seperti di bawah ini selama seminggu terakhir? 3. Mengurus ruta,categorical,1:Ya;2:Tidak
+individu,b5r24a4,"Blok V.D. Ketenagakerjaan R.24.a: Apakah melakukan kegiatan seperti di bawah ini selama seminggu terakhir? 4. Lainnya selain kegiatan pribadi (misal: olah raga, kursus, piknik, dan kegiatan sosial (berorganisasi, kerja bakti))",categorical,1:Ya;2:Tidak
+individu,b5r24b,"Blok V.D. Ketenagakerjaan R.24.b: Dari kegiatan 1 s.d. 4 di atas yang menyatakan ""Ya"", kegiatan apakah yang menggunakan waktu terbanyak selama seminggu terakhir?",categorical,1:Bekerja;2:Sekolah;3:Mengurus ruta;4:Lainnya selain kegiatan pribadi
+individu,b5r25,"Blok V.D. Ketenagakerjaan R.25: Apakah mempunyai pekerjaan/usaha, tetapi sementara tidak bekerja selama seminggu terakhir?",categorical,1:Ya;2:Tidak
+individu,b5r26,Blok V.D. Ketenagakerjaan R.26: Apakah sedang mencari pekerjaan atau mempersiapkan suatu usaha selama seminggu terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r27a,Blok V.D. Ketenagakerjaan R.27.a: Apakah bekerja dalam 3 bulan terakhir?,categorical,1:Ya;2:Tidak
+individu,b5r27b,"Blok V.D. Ketenagakerjaan R.27.b: [Jika ""Ya"" (R.27.a = 1)] Sarana angkutan yang biasa digunakan untuk bekerja?",categorical,1:Tanpa kendaraan;2:Sepeda;3:Sepeda motor pribadi;4:Becak/dokar;5:Kendaraan umum dg rute tertentu;6:Kendaraan bermotor umum lainnya;7:Mobil pribadi;8:Sepeda motor dinas;9:Mobil dinas;10:Lainnya
+individu,b5r28a,Blok V.D. Ketenagakerjaan R.28.a: Hanya untuk anggota ruta yang bekerja [R.24.a.1 = 1 atau R.25 = 1]. Jumlah hari kerja selama seminggu terakhir (hari),numeric,numeric
+individu,b5r28b,Blok V.D. Ketenagakerjaan R.28.b: Jumlah jam kerja dari seluruh pekerjaan seminggu terakhir (jam),numeric,numeric
+individu,b5r29,Blok V.D. Ketenagakerjaan R.29: Berapa pendapatan bersih (uang dan barang) yang biasanya diterima selama sebulan dari pekerjaan utama (Rp),numeric,numeric
+individu,b5r30,Blok V.D. Ketenagakerjaan R.30: Apa lapangan usaha atau bidang pekerjaan (utama) dari tempat pekerjaan (nama) selama seminggu terakhir?,categorical,"1:Pertanian tanaman padi & palawija;2:Hortikultura;3:Perkebunan;4:Perikanan;5:Peternakan;6:Kehutanan & pertanian lainnya;7:Pertambangan & penggalian;8:Industri pengolahan;9:Listrik & gas;10:Konstruksi/bangunan;11:Perdagangan;12:Hotel dan rumah makan;13:Transportasi dan pergudangan;14:Informasi dan komunikasi;15:Keuangan dan asuransi;16:Jasa pendidikan;17:Jasa kesehatan;18:Jasa kemasyarakatan, pemerintahan, & perorangan;19:Lainnya"
+individu,b5r31,Blok V.D. Ketenagakerjaan R.31: Status/kedudukan dalam pekerjaan utama selama seminggu terakhir:,categorical,1:Berusaha sendiri;2:Berusaha dibantu buruh tidak tetap/buruh tidak dibayar;3:Berusaha dibantu buruh tetap/buruh dibayar;4:Buruh/karyawan/pegawai;5:Pekerja bebas;6:Pekerja keluarga atau tidak dibayar
+individu,b5r32,Blok V.E. Fertilitas & Keluarga Berencana R.32: Umur pada saat perkawinan pertama (tahun),numeric,numeric
+individu,b5r33,Blok V.E. Fertilitas & Keluarga Berencana R.33: Jumlah tahun dalam ikatan perkawinan (tahun),numeric,numeric
+individu,b5r34a1,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: a. A.K. lahir hidup - Laki-laki (orang),numeric,numeric
+individu,b5r34a2,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: a. A.K. lahir hidup - Perempuan (orang),numeric,numeric
+individu,b5r34a3,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: a. A.K. lahir hidup - Laki-laki + Perempuan (orang),numeric,numeric
+individu,b5r34b1,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: b. A.K. masih hidup - Laki-laki (orang),numeric,numeric
+individu,b5r34b2,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: b. A.K. masih hidup - Perempuan (orang),numeric,numeric
+individu,b5r34b3,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: b. A.K. masih hidup - Laki-laki + Perempuan (orang),numeric,numeric
+individu,b5r34c1,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: c. A.K. sudah meninggal - Laki-laki (orang),numeric,numeric
+individu,b5r34c2,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: c. A.K. sudah meninggal - Perempuan (orang),numeric,numeric
+individu,b5r34c3,Blok V.E. Fertilitas & Keluarga Berencana R.34: Jumlah anak kandung (A.K.) yang dilahirkan: c. A.K. sudah meninggal - Laki-laki + Perempuan (orang),numeric,numeric
+individu,b5r35,Blok V.E. Fertilitas & Keluarga Berencana R.35: Penggunaan/pemakaian alat/cara KB:,categorical,1:Sedang menggunakan;2:Tidak menggunakan lagi;3:Tidak pernah menggunakan
+individu,b5r36,Blok V.E. Fertilitas & Keluarga Berencana R.36: [Jika sedang menggunakan (R.35=1)] Alat/cara KB yang sedang digunakan/dipakai:,categorical,1:MOW/tubektomi;2:MOP/vasektomi;3:AKDR/IUD/spiral;4:Suntikan KB;5:Susuk KB/norplan/implanon/alwalit;6:Pil KB;7:Kondom/karet KB;8:Intravag/tisue;9:Kondom wanita;10:Cara tradisional
+individu,b5r37,Blok V.E. Fertilitas & Keluarga Berencana R.37: [Bagi yang tidak ber-KB (R.35 = 2 atau 3)] Apakah (masih) ingin punya anak?,categorical,"1:Ya, segera (< 2 tahun);2:Ya, kemudian (>= 2 tahun);3:Tidak"
+individu,b5r38,Blok V.E. Fertilitas & Keluarga Berencana R.38: Alasan utama tidak ber-KB:,categorical,"1:Alasan fertilitas (mandul, menopause, puasa kumpul, tradisi, ingin punya anak);2:Tidak setuju KB;3:Tidak tahu alat/cara KB;4:Takut efek samping alat/cara KB;5:Tidak tahu;6:Lainnya"
+individu,b5r38l,Blok V.E. Fertilitas & Keluarga Berencana R.38: Alasan utama tidak ber-KB - 6. Lainnya (isian teks),categorical,-
+individu,kabu,Kode gabungan provinsi dan kabupaten/kota (pengenal wilayah),categorical,-
+individu,exp_cap,"Rata-rata pengeluaran per kapita sebulan (Rp) - variabel turunan, bukan pertanyaan kuesioner",numeric,numeric
+individu,weind,Penimbang penduduk,numeric,numeric

@@ -1,0 +1,112 @@
+module,var_name,label,type,values,source
+I:KETERANGAN TEMPAT,b1p01,PROPINSI,numeric,-,layout+dta
+I:KETERANGAN TEMPAT,b1p02,KABUPATEN/KOTAMADYA,numeric,-,layout+dta
+I:KETERANGAN TEMPAT,b1p05,DAERAH,categorical,1:Perkotaan;2:Pedesaan,layout+dta
+II:KETERANGAN RUMAH TANGGA,b2p01,JUMLAH ANGGOTA RUMAHTANGGA,numeric,1-20,layout+dta
+II:KETERANGAN RUMAH TANGGA,b2p02,JUMLAH ART 10 THN KE ATAS,numeric,1-19,layout+dta
+0:IDENTITAS & RANCANGAN SAMPEL,nprop,NPROP,string,-,dta_label_only
+0:IDENTITAS & RANCANGAN SAMPEL,nkab,NKAB,string,-,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,hub,Hubungan dengan KRT,categorical,1:KEPALA RT;2:ISTRI/SUAMI;3:ANAK;4:MENANTU;5:CUCU;6:ORANG TUA/MERTUA;7:FAMILI LAIN;8:PEMBANTU RT;9:LAINNYA,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,jk,Jenis Kelamin,categorical,1:Laki-laki;2:Perempuan,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,umur,Umur,numeric,10-98,dta_label_only
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,statk,Status perkawinan,categorical,1:Belum kawin;2:Kawin;3:Cerai Hidup;4:Cerai Mati,layout+dta
+IV:KETERANGAN ANGGOTA RUMAH TANGGA,sek,Partisipasi Sekolah,categorical,1:Tdk/blm pernah sekolah;2:Masih bersekolah;3:Tidak bersekolah lagi,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p1a,Pendidikan Tertinggi,categorical,1:TDK/BLM SEKOLAH;2:TDK/BLM TAMAT SD;3:SD;4:SMP/TSANAWIYAH;5:SMP KEJURUAN;6:SMA/ALIYAH;7:SMK;8:PROGRAM DIPLOMA I/II;9:PROGRAM DIPLOMA III;10:PROGRAM D.IV/S1;11:PROGRAM S.2/S3,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p1b,Jurusan Pendidikan,categorical,"1:Agama dan Ilmu Ketuhanan;2:Administrasi/Manajemen Bisnis;3:Administrasi/Manajemen Keuangan;4:Administrasi Pemerintahan;5:Administrasi/Manajemen Perkantoran;6:Arsitektur dan Perencanaan Kota;7:Bahasa dan Sastra;8:Ekonomi;9:Hukum dan Kehakiman;10:Humanisme/Humaniora;11:Ilmu Pengetahuan Alam (IPA);12:Ilmu Sosial dan Politik (IPS);13:Kedokteran dan Kesehatan;14:Kehutanan;15:Kesenian dan Seni Rupa;16:Komunikasi Masa dan Dokumentasi;17:Matematika dan Ilmu Komputer;18:Pelayanan Jasa;19:Perikanan;20:Pertanian;21:Pertukangan, Kerajinan dan Industri;22:Peternakan;23:Psikologi;24:Teknik/Teknologi;25:Transportasi dan Komunikasi;26:Kependidikan dan Keguruan;27:Lainnya;37:SMU IPA;38:SMU IPS;39:SMU Fisika;40:SMU Biologi;41:SMU Bahasa dan Sastra;42:STM Listrik,Mesin,Grafika,Tekstil,Penerbangan dan Lainny;43:SMEA Ekonomi, Akuntansi dan Tata Niaga;44:SMKK Tata Boga, Tata Busana dan Tata Graha;45:SMK Perhotelan, Pariwisata, Perawat dan Lainnya;50:Tidak ada isian",layout_codes_from_agustus2014+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p1c,tahun tamat pendidikan,numeric,1920-2010;9999:[kode khusus - tidak terdokumentasi],layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p1d,pelatihan/kursus,categorical,1:ya;2:Tidak,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p1e1,Kursus ke 1,categorical,1:Aneka Kejuruan - Jahit menjahit;2:Aneka Kejuruan - Bordir;3:Aneka Kejuruan - Tata Boga;11:Bangunan - Batu;12:Bangunan - Kayu;13:Bangunan - Beton;21:Listrik - Perusahaan;22:Listrik - Rumah tangga;41:Elektro - TV;42:Elektro - AC;43:Elektro - Radio;44:Elektro - Komputer;51:Teknologi Mekanik - Las;52:Teknologi Mekanik - Mesin industri;53:Teknologi Mekanik - Bubut;61:Otomotif - Motor;62:Otomotif - Mobil;63:Otomotif - Motor tempel;71:Otomotif - Pariwisata;81:Otomotif - Pertanian;91:Otomotif - Logam;92:Bahasa Inggris;93:Bahasa Mandarin;94:Bahasa Jepang;95:Bahasa Lainnya;99:Lainnya,layout_codes_from_agustus2014+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p1e2,Kursus ke 2,categorical,1:Aneka Kejuruan - Jahit menjahit;2:Aneka Kejuruan - Bordir;3:Aneka Kejuruan - Tata Boga;11:Bangunan - Batu;12:Bangunan - Kayu;13:Bangunan - Beton;21:Listrik - Perusahaan;22:Listrik - Rumah tangga;41:Elektro - TV;42:Elektro - AC;43:Elektro - Radio;44:Elektro - Komputer;51:Teknologi Mekanik - Las;52:Teknologi Mekanik - Mesin industri;53:Teknologi Mekanik - Bubut;61:Otomotif - Motor;62:Otomotif - Mobil;63:Otomotif - Motor tempel;71:Otomotif - Pariwisata;81:Otomotif - Pertanian;91:Otomotif - Logam;92:Bahasa Inggris;93:Bahasa Mandarin;94:Bahasa Jepang;95:Bahasa Lainnya;99:Lainnya,layout_codes_from_agustus2014+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p2a1,Bekerja Seminggu Yll,categorical,1:YA;2:TIDAK,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p2a2,Sekolah Seminggu YLL,categorical,1:YA;2:TIDAK,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p2a3,Mengurus RT Seminggu YLL,categorical,1:YA;2:TIDAK,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p2a4,Lainnya,categorical,1:Ya;2:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p2b,Kegiatan terbanyak,categorical,1:Bekerja;2:Sekolah;3:Mengurus Rumahtangga;4:Lainnya,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p3,Sementara tdk bekerja?,categorical,1:YA;2:TIDAK,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p4,Sdg mencari pekerjaan?,categorical,1:YA;2:TIDAK,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p5,Sdg memprsiapkan usaha/pkerja,categorical,1:Ya;2:Tidak,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p6a,Jumlah hari kerja seluruhnya,numeric,0-7,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p6b,Jumlah jam kerja seluruhnya,numeric,0-98,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p7,Lapangan pekerjaan utama,categorical,"[KBLI 2005 code, 5 digits, leading zero not stored - code list not included]",dta_content
+V:KETERANGAN KETENAGAKERJAAN,b5p8,Jenis pekerjaan utama,categorical,"[KBJI 2002 code, 4 digits, leading zero not stored - code list not included]",dta_content
+V:KETERANGAN KETENAGAKERJAAN,b5p9,Jumlah jam kerja utama,numeric,0-98,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p10a,Status Pekerjaan Utama,categorical,1:Berusaha sendiri;2:Berusaha dibantu buruh tidak tetap/brh tdk dibayar;3:Berusaha dibantu buruh tetap/brh dibayar;4:Buruh/karyawan;5:Pek bebas pertanian;6:Pek bebas non tani;7:Pek tak dibayar,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p10b,Jml buruh/karyawan dibayar,categorical,1:1 - 4 orang;2:5 - 19 orang;3:>= 20 orang,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p11a,Pendapatan bersih sebulan,numeric,numeric,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p11b,Jumlah hari kerja yg dibutuhkan,numeric,0-31,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p12a,Upah/gaji berupa uang,numeric,numeric,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p12b,Upah/gaji berupa barang,numeric,numeric,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p13thn,lama bekerja (tahun),numeric,0-99,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p13blm,Lama bekerja (bulan),numeric,0-12;99:[kode khusus - tidak terdokumentasi],layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p14ap,Propinsi tpt kerja,numeric,-,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p14ak,Kab tpt kerja,numeric,-,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p14b,PP setiap hari (komuter),categorical,1:Setiap hari;2:setiap minggu;3:Setiap bulan,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p14c,Jarak tempuh dari rumah ke tpt kerja,numeric,0-999,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p14d,Lama perjalanan dr rumah ke tpt kerja,categorical,1:<= 30 menit;2:31 - 60 menit;3:61 - 120 menit;4:>120 menit,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p14e,Jenis transportasi pp ke tpt kerja,categorical,1:Trasnportasi Umum;2:Transportasi bersama;3:Transportasi pribadi;4:Tanpa alat Transportasi,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p15a,Pertama kali bekerja,categorical,1:Agustus 2009 atau sebelumnya;2:September 2009 atau sesudahnya,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p15ab,Bulan pertama kali bekerja,numeric,1-12,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p15at,Taahun pertama kali bekerja,categorical,9:2009;10:2010,dta_content
+V:KETERANGAN KETENAGAKERJAAN,b5p15b,Lama mencari pekerjan pertama kali,numeric,0-99,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p16,Mempunyai pekerjaan tambahan,categorical,1:YA;2:TIDAK,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p17,Lapangan pekerjaan tambahan,categorical,"[KBLI 2005 code, 5 digits, leading zero not stored - code list not included]",dta_content
+V:KETERANGAN KETENAGAKERJAAN,b5p18,Alasan utama mencari pekerjaan,categorical,1:Tamat/tdk sekolah;2:Tg jawab cari nafkah;3:Menambah penghadilan;4:Pek kurang sesuai;5:Phk;6:Usaha terhenti;7:Lainnya,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_1,Upaya mendaftar BKK,categorical,1:Ya;2:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_2,Upaya menghubungi kantor,categorical,3:Ya;4:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_3,Upaya melamar melalui iklan,categorical,1:Ya;2:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_4,Upaya menghubungi keluarga,categorical,3:Ya;4:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_5,Upaya mengumpulkan modal,categorical,1:Ya;2:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_6,Upaya mencari lokasi/tpt usaha,categorical,3:Ya;4:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_7,Upaya mengurus surat ijin,categorical,1:Ya;2:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p19_8,Upaya Lainnya,categorical,3:Ya;4:Tidak,questionnaire+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p20a,Lama mencari pekerjaan (tahun),numeric,0-9,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p20b,Lama mencari pekerjaan (bulan),numeric,0-12;99:[kode khusus - tidak terdokumentasi],layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p21,Pekerjaan yang dicari,categorical,1:PEK PURNA WAKTU;2:PEK PARUH WAKTU,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p22,Alasan tidak mencari pekerjaan,categorical,1:Merasa tdk mungkin mendapat pekerjaan;2:Sudah bekerja tapi belum mulai bekerja;3:Sekolah;4:Mengurus rumahtangga;5:Sudah punya pekerjaan;6:Sudah cukup;7:Tidak mampu bekerja;8:lainnya,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p23,Masih mau menerima pekerjaan,categorical,1:YA;2:TIDAK,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p23b,Bersedia bekerja di luar negeri,categorical,1:Ya;2:Tidak,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p24,Pernah bekerja/berusaha sebelumnya,categorical,1:Ya;2:Tidak,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p25,Berhenti bekerja setelah 31 Agt 2008,categorical,1:Ya;2:Tidak,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p26,Alasan utama berhenti setelah 31 Agt 2008,categorical,1:PHK;2:Tdk ada permintaan;3:Pendapatan kurang memuaskan;4:Tdk cocok dgn linkungan kerja;5:Habis masa kerja;6:Lainnya;9:[not explained on the form],layout+dta
+V:KETERANGAN KETENAGAKERJAAN,b5p27,Lapangan usaha sebelum berhenti,categorical,"[KBLI 2005 code, 5 digits, leading zero not stored - code list not included]",dta_content
+V:KETERANGAN KETENAGAKERJAAN,b5p28,Status pekerjaan sebelum berhenti,categorical,1:Berusaha sendiri;2:Berusaha dibantu buruh tidak tetap/brh tdk dibayar;3:Berusaha dibantu buruh tetap/brh dibayar;4:Buruh/karyawan;5:Pek bebas pertanian;6:Pek bebas non tani;7:Pek tak dibayar,layout+dta
+0:IDENTITAS & RANCANGAN SAMPEL,weight,penimbang,numeric,1-1802,layout+dta
+V:KETERANGAN KETENAGAKERJAAN,klui,Klasifikasi Baku Lapangan Usaha Indonesia 1990,categorical,"1:Pertanian, Perkebunan, Kehutanan, Perburuan dan Perikanan;2:Pertambangan dan Penggalian;3:Industri;4:Listrik, Gas dan Air Minum;5:Konstruksi;6:Perdagangan, Rumah Makan dan Jasa Akomodasi;7:Transportasi, Pergudangan dan Komunikasi;8:Lmbg Keuangan, Real Estate, Ush Persewaan & Js Perusahaan;9:Jasa Kemasyarakatan, Sosial dan Perorangan",layout+dta
+V:KETERANGAN KETENAGAKERJAAN,kbji,Klasifikasi Baku Jenis Pekerjaan 2000,categorical,"1:Tenaga Profesional, Teknisi Dan Tenaga Lain Ybdi;2:Tenaga Kepemimpinan Dan Ketatalaksanaan;3:Pejabat Pelaksana, Tenaga Tata Usaha Dan Tenaga Ybdi;4:Tenaga Usaha Penjualan;5:Tenaga Usaha Jasa;6:T U Tani, Kebun, Ternak2, Ikan, Hutann Dan Perburuan;7:7/8/9. Tenaga Produksi Op Alat Angkutan Dan Pekerja Kasar;8:X/00. Lainnya",layout+dta
+X:PEUBAH TURUNAN,puk,Penduduk Usia Kerja,categorical,1:Penduduk Usia Kerja,metadata+dta
+X:PEUBAH TURUNAN,ak,Jenis Kegiatan,categorical,1:Bekerja;2:Pengangguran;4:Sekolah;5:Mengurus Rumah Tangga;6:Lainnya,layout+dta
+X:PEUBAH TURUNAN,bak,Bukan Angkatan Kerja,categorical,1:Bukan Angkatan Kerja,metadata+dta
+X:PEUBAH TURUNAN,bekerja,Penduduk Bekerja,categorical,1:Bekerja,metadata+dta
+X:PEUBAH TURUNAN,pt,Penganggur Terbuka,categorical,1:Penganggur Terbuka,metadata+dta
+X:PEUBAH TURUNAN,sp,Setengah Penganggur,categorical,1:Setengah Penganggur,metadata+dta
+X:PEUBAH TURUNAN,temp,Jenis kelamin (isi sama dengan jk),categorical,1:Laki-laki;2:Perempuan,dta_content
+X:PEUBAH TURUNAN,spt,Setengah Penganggur Terpaksa,categorical,1:Setengah Penganggur Terpaksa,metadata+dta
+X:PEUBAH TURUNAN,sps,Setengah Penganggur Sukarela,categorical,1:Setengah Penganggur Sukarela,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,sp_kat,Setengah Penganggur,categorical,1:Setengah Penganggur Terpaksa;2:Setengah Penganggur Sukarela,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,ak_kat,Kategori,categorical,1:Bekerja;2:Penganggur Terbuka,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,bak_kat,Kategori,categorical,1:Sekolah;2:Mengurus Rumah Tangga;3:Lainnya,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,pt_kk,Kategori,categorical,1:Pernah Bekerja;2:Tidak Pernah Bekerja,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,puk_kat,Kategori,categorical,1:Angkatan Kerja;2:Bukan Angkatan Kerja,metadata+dta
+X:PEUBAH TURUNAN,puk_5lmn,Kategori,categorical,1:Bekerja;2:Penganggur Terbuka;3:Sekolah;4:Mengurus Rumah Tangga;5:Lainnya,metadata+dta
+0:IDENTITAS & RANCANGAN SAMPEL,provinsi,Kabupaten,categorical,1:N A D;2:Sumatera Utara;3:Sumatera Barat;4:Riau;5:Jambi;6:Sumatera Selatan;7:Bengkulu;8:Lampung;9:Bangka-Belitung;10:Kepulauan Riau;11:DKI Jakarta;12:Jawa Barat;13:Jawa Tengah;14:D I Y;15:Jawa Timur;16:Banten;17:Bali;18:Nusa Tenggara Barat;19:Nusa Tenggara Timur;20:Kalimantan Barat;21:Kalimantan Tengah;22:Kalimantan Selatan;23:Kalimantan Timur;24:Sulawesi Utara;25:Sulawesi Tengah;26:Sulawesi Selatan;27:Sulawesi Tenggara;28:Gorontalo;29:Sulawesi Barat;30:Maluku;31:Maluku Utara;32:Papua Barat;33:Papua,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,gubps,Golongan Umur,categorical,1:15-19;2:20-24;3:25-29;4:30-34;5:35-39;6:40-44;7:45-49;8:50-54;9:55-59;10:60+,metadata+dta
+X:PEUBAH TURUNAN,gol_umur,Golongan Umur,categorical,1:15-19;2:20-24;3:25-29;4:30-34;5:35-39;6:40-44;7:45-49;8:50-54;9:55-59;10:60-64;11:65+,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,pen_bps,Pendidikan Tertinggi yang Ditamatkan,categorical,1:Tidak/Belum Pernah Bersekolah;2:Tidak/Belum Tamat SD;3:Sekolah Dasar;4:SLTP;5:SMTA Umum;6:SMTA Kejuruan;7:Diploma I/II/III/Akademi;8:Universitas,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,pend,Pendidikan Tertinggi yang Ditamatkan,categorical,1:< SD;2:SLTP;3:SMTA Umum;4:SMTA Kejuruan;5:Diploma I/II/III/Akademi;6:Universitas,metadata+dta
+0:IDENTITAS & RANCANGAN SAMPEL,daerah,Daerah,categorical,1:Perkotaan;2:Perdesaan,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,ketera,Keterampilan,categorical,0:Aneka Kejuruan;1:Bangunan;2:Listrik;4:Elektro;5:Tek Mekanik;6:Otomotif;7:Pariwisata;8:Pertanian;9:Logam;10:Lainnya,metadata+dta
+X:PEUBAH TURUNAN,lpu,Lapangan Pekerjaan Utama,categorical,"1:Pertanian, Perkebunan, Kehutanan, Perburuan dan Perikanan;2:Pertambangan dan Penggalian;3:Industri;4:Listrik, Gas dan Air Minum;5:Konstruksi;6:Perdagangan Besar, Eceran, Rumah Makan dan Jasa Akomodasi;7:Angkutan, Pergudangan dan Komunikasi;8:Keu, Asuransi, Usaha Persewa Bgnan, Tanah, dan Jasa Prsh;9:Jasa Kemasyarakatan, Sosial dan Perorangan;10:X/00",metadata+dta
+X:PEUBAH TURUNAN,spu,Status Pekerjaan Utama,categorical,1:Berusaha sendiri;2:Berusaha dibantu buruh tidak tetap/buruh tidak dibayar;3:Berusaha dibantu buruh tetap/buruh dibayar;4:Buruh/Karyawan/Pegawai;5:Pekerja bebas di pertanian;6:Pekerja bebas di non pertanian;7:Pekerja keluarga,metadata+dta
+V:KETERANGAN KETENAGAKERJAAN,kji,Klasifikasi baku jenis pekerjaan (isi sama dengan kbji),categorical,"1:Tenaga Profesional, Teknisi Dan Tenaga Lain Ybdi;2:Tenaga Kepemimpinan Dan Ketatalaksanaan;3:Pejabat Pelaksana, Tenaga Tata Usaha Dan Tenaga Ybdi;4:Tenaga Usaha Penjualan;5:Tenaga Usaha Jasa;6:T U Tani, Kebun, Ternak2, Ikan, Hutann Dan Perburuan;7:7/8/9. Tenaga Produksi Op Alat Angkutan Dan Pekerja Kasar;8:X/00. Lainnya",layout+dta
+X:PEUBAH TURUNAN,jpu,Jenis Pekerjaan Utama,categorical,"1:Tenaga Profesional, Teknisi dan yang Sejenis;2:Tenaga Kepemimpinan dan Ketatalaksanaan;3:Tenaga Tata Usaha dan yang Sejenis;4:Tenaga Usaha Penjualan;5:Tenaga Usaha Jasa;6:Tenaga Usaha Pertanian, Kehutanan, Perburuan dan Perikanan;7:Tenaga Produksi, Operator Alat Angktan dan Pekerja Kasar;8:(XX/00) Lainnya",metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,jamkert,Jam Kerja Seluruhnya,categorical,1:0*;2:1-4;3:5-9;4:10-14;5:15-19;6:20-24;7:25-34;8:35-44;9:45-54;10:55-59;11:60-74;12:75+,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,jku,Jam Kerja pada Pekerjaan Utama,categorical,1:0*;2:1-4;3:5-9;4:10-14;5:15-19;6:20-24;7:25-34;8:35-44;9:45-54;10:55-59;11:60-74;12:75+,metadata+dta
+X:PEUBAH TURUNAN,upah,Rata-Rata Upah Sebulan,numeric,numeric,dta_label_only
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,hub_kk,Hubungan dengan Kepala Keluarga,categorical,1:Kepala Rumah Tangga;2:Istri/Suami;3:Anak;4:Menantu;5:Cucu;6:Orang Tua/Mertua;7:Famili Lain;8:Pembantu RT;9:Lainnya,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,kabupten,Kode provinsi dan kabupaten/kota (b1p01 x 100 + b1p02),numeric,-,dta_content
+0:IDENTITAS & RANCANGAN SAMPEL,kab,Kabupaten/Kota,numeric,-,dta_label_only
+X:PEUBAH TURUNAN,stp45,Setengah Penganggur,categorical,1:Setengah Penganggur Terpaksa;2:Setengah Penganggur Sukarela,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,bkrj,bekerja,categorical,1:Formal;2:Informal,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,pt_kat,Upaya,categorical,"1:Mencari Pekerjaan;2:Mempersiapkan Usaha/Pekerjaan;3:Merasa tidak Mungkin Mendapatkan Pekerjaan;4:Sudah Punya Pekerjaan, tetapi Belum Mulai Bekerja",metadata+dta
+X:PEUBAH TURUNAN,trmpl,Keterampilan,categorical,1:Aneka Kejuruan;2:Konstruksi Bangunan;3:Adm. Perkantoran;4:Listrik;5:Elektro;6:Tek. Mekanik & Logam;7:Perhotelan;8:Pertanian;9:Bahasa Asing;10:Tidak Mempunyai Keterampilan,metadata+dta
+?:TIDAK TERPETAKAN KE BLOK KUESIONER,pemuda,GUP,categorical,1:15-34;2:35-54;3:55+,metadata+dta
